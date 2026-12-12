@@ -6,6 +6,7 @@ así que con las opciones por defecto muestra los mismos números.
     streamlit run tablero.py
 """
 import matplotlib.pyplot as plt          # gráficas
+import pydeck as pdk                     # mapa interactivo (viene con Streamlit)
 import numpy as np                       # cálculo numérico
 import pandas as pd                      # tablas
 import streamlit as st                   # interfaz web del tablero
@@ -25,6 +26,52 @@ def catalogo(caja: str) -> pd.DataFrame:
     t = S.limpiar(S.cargar_catalogo(caja))   # lee la copia congelada y la limpia
     t["principal"] = S.desagrupar(t)         # marca réplicas (Gardner-Knopoff)
     return t
+
+
+@st.cache_data
+def departamentos() -> dict:
+    """Solo los polígonos de los departamentos, con el Eje Cafetero marcado para pintarlo distinto."""
+    geo = S._geografia()
+    poligonos = [f for f in geo["features"] if f["geometry"]["type"] == "MultiPolygon"]
+    for f in poligonos:
+        f["properties"]["eje"] = int(f["properties"]["nombre"] in S.EJE_CAFETERO)
+    return {"type": "FeatureCollection", "features": poligonos}
+
+
+def color_rgb(hexa: str, alfa: int = 190) -> list:
+    return [int(hexa[i:i + 2], 16) for i in (1, 3, 5)] + [alfa]     # "#D7263D" -> [215, 38, 61, alfa]
+
+
+def mapa_interactivo(sismos: pd.DataFrame, umbral: float, caja: str, colombia_entera: bool) -> pdk.Deck:
+    """Mapa de Colombia con los departamentos, la caja de estudio y los sismos medidos.
+
+    Tamaño: magnitud. Color: profundidad (los mismos colores del mapa estático). Al pasar el
+    cursor sobre un sismo se ven su fecha, magnitud, profundidad y lugar.
+    """
+    d = sismos[sismos["mag"] >= umbral].copy()
+    d["clase"] = S.clase_profundidad(d["depth"]).astype(str)
+    d["color"] = d["clase"].map({c: color_rgb(h) for c, h in S.COLORES_PROFUNDIDAD.items()})
+    d["radio"] = 700 * 1.8 ** (d["mag"] - 2.5)                      # metros: cada grado de magnitud multiplica el radio por 1,8
+    d["fecha"] = d["time"].dt.strftime("%Y-%m-%d")
+    d = d[["longitude", "latitude", "mag", "depth", "place", "fecha", "clase", "color", "radio"]]
+    b = S.CAJAS[caja]
+    rectangulo = [{"contorno": [[b["minlongitud"], b["minlatitud"]], [b["maxlongitud"], b["minlatitud"]],
+                                [b["maxlongitud"], b["maxlatitud"]], [b["minlongitud"], b["maxlatitud"]]]}]
+    capas = [
+        pdk.Layer("GeoJsonLayer", departamentos(), stroked=True, filled=True, pickable=False,
+                  get_fill_color="properties.eje ? [243, 235, 211, 150] : [244, 245, 247, 40]",
+                  get_line_color=[120, 130, 140, 200], line_width_min_pixels=1),
+        pdk.Layer("PolygonLayer", rectangulo, get_polygon="contorno", filled=False, stroked=True,
+                  get_line_color=[0, 0, 0, 220], line_width_min_pixels=2),
+        pdk.Layer("ScatterplotLayer", d.sort_values("mag"), get_position=["longitude", "latitude"],
+                  get_radius="radio", get_fill_color="color", get_line_color=[255, 255, 255, 200],
+                  line_width_min_pixels=0.5, stroked=True, pickable=True, auto_highlight=True),
+    ]
+    vista = (pdk.ViewState(latitude=4.6, longitude=-74.2, zoom=4.6) if colombia_entera
+             else pdk.ViewState(latitude=4.95, longitude=-75.5, zoom=7.2))
+    ayuda = {"html": "<b>{fecha}</b> · M {mag}<br/>Profundidad: {depth} km ({clase})<br/>{place}",
+             "style": {"fontSize": "12px"}}
+    return pdk.Deck(layers=capas, initial_view_state=vista, tooltip=ayuda, map_style="light")
 
 
 # ---------------------------------------------------------------- opciones
@@ -81,6 +128,16 @@ pestanas = st.tabs(["Mapa", "Conteo anual y modelos", "Por qué no se sabe cuán
 
 # ---------------------------------------------------------------- mapa
 with pestanas[0]:
+    st.subheader("Los sismos medidos en el mapa de Colombia")
+    colombia_entera = st.toggle("Ver toda Colombia", value=False)
+    desde = st.slider("Sismos desde el año", 1930, S.ANIO_ULTIMO + 1, 1930)
+    medidos = sismos[sismos["anio"] >= desde]
+    st.pydeck_chart(mapa_interactivo(medidos, umbral, caja, colombia_entera), height=560)
+    st.caption(f"{(medidos['mag'] >= umbral).sum()} sismos de magnitud {umbral} o más desde {desde}, en la caja {caja} "
+               "(rectángulo negro). Tamaño: magnitud. Color: profundidad, como en el mapa de abajo. "
+               "Pasa el cursor sobre un punto para ver su fecha, magnitud, profundidad y lugar. "
+               "Departamentos: Natural Earth. Fondo del mapa: CARTO y OpenStreetMap.")
+    st.divider()
     izq, der = st.columns(2)
     with izq:                                                            # mapa de epicentros
         fig, ax = plt.subplots(figsize=(7, 7))
