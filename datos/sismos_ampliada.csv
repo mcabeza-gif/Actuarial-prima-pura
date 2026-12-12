@@ -1,0 +1,995 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+1917-08-30T03:24:19.570Z,3.725,-73.866,15,6.43,mw,,,,,iscgem,iscgem913645,2022-04-26T00:00:24.349Z,"8 km SSW of Cubarral, Colombia",earthquake,,25,0.47,,reviewed,iscgem,iscgem
+1917-08-31T11:36:24.560Z,3.792,-73.649,15,7.05,mw,,,,,iscgem,iscgem913647,2022-04-26T00:00:27.197Z,"5 km SE of Castilla La Nueva, Colombia",earthquake,,25,0.45,,reviewed,iscgem,iscgem
+1935-09-18T04:57:55.780Z,5.099,-76.078,15,6.07,mw,,,,,iscgem,iscgem904522,2022-04-25T21:36:06.691Z,"12 km WNW of Santuario, Colombia",earthquake,,15.4,0.51,,reviewed,iscgem,iscgem
+1942-05-22T10:30:43.540Z,4.437,-74.636,15,5.98,mw,,,,,iscgem,iscgem900292,2022-04-26T19:17:52.188Z,"2 km S of Tocaima, Colombia",earthquake,,25,0.25,,reviewed,iscgem,iscgem
+1951-12-06T14:29:22.530Z,5.685,-77.367,15.0,6.08,mw,,,,,iscgemsup,iscgemsup895015,2022-05-09T20:32:02.811Z,"11 km WSW of Nuquí, Colombia",earthquake,,7.0,0.72,,reviewed,iscgemsup,iscgemsup
+1957-05-24T02:37:50.370Z,3.7,-76.752,52.3,6.12,mw,,,,,iscgem,iscgem886586,2022-04-26T17:12:09.047Z,"8 km NW of Dagua, Colombia",earthquake,,5.2,0.26,,reviewed,iscgem,iscgem
+1962-07-30T20:18:53.510Z,5.173,-76.352,64.0,6.51,mw,,,,,iscgem,iscgem17292199,2022-04-26T16:06:14.851Z,"25 km ESE of Tadó, Colombia",earthquake,,4.7,0.2,,reviewed,iscgem,iscgem
+1966-09-04T22:14:52.980Z,4.617,-73.981,15.0,5.31,mw,,,,,iscgem,iscgem843113,2022-04-26T23:09:41.192Z,"7 km SE of Barrio San Luis, Colombia",earthquake,,25.0,0.33,,reviewed,iscgem,iscgem
+1966-10-18T18:43:36.110Z,3.596,-74.274,35.0,5.14,mw,,,,,iscgem,iscgem842616,2022-04-26T23:08:52.377Z,"28 km WNW of Lejanías, Colombia",earthquake,,5.0,0.2,,reviewed,iscgem,iscgem
+1967-11-05T14:23:53.890Z,3.075,-74.895,23.9,5.2,mw,,,,,iscgem,iscgem829110,2022-04-26T22:42:58.520Z,"19 km ESE of Baraya, Colombia",earthquake,,17.6,0.2,,reviewed,iscgem,iscgem
+1968-10-21T14:03:38.030Z,6.514,-76.618,17.8,5.11,mw,,,,,iscgem,iscgem816160,2022-04-26T22:19:10.186Z,"29 km E of Bellavista, Colombia",earthquake,,3.7,0.23,,reviewed,iscgem,iscgem
+1970-12-17T07:39:54.580Z,6.542,-77.345,13,5.26,mw,,,,,iscgem,iscgem789249,2022-04-26T21:27:47.282Z,"35 km N of Bahía Solano, Colombia",earthquake,,4.2,0.32,,reviewed,iscgem,iscgem
+1971-02-27T03:40:20.720Z,6.203,-77.284,10,5.12,mw,,,,,iscgem,iscgem787751,2022-04-26T21:23:13.129Z,"13 km E of Bahía Solano, Colombia",earthquake,,8.1,0.24,,reviewed,iscgem,iscgem
+1973-02-09T09:53:18.500Z,4.631,-76.028,84,5.0,mb,,,,,us,usp00000fg,2014-11-06T23:21:08.844Z,"6 km ENE of Toro, Colombia",earthquake,,,,,reviewed,us,us
+1973-04-03T13:54:01.800Z,4.691,-75.628,158,6.2,mb,,,,,us,usp0000176,2022-04-27T18:53:36.919Z,"3 km ENE of Filandia, Colombia",earthquake,,,,,reviewed,us,us
+1973-04-13T12:05:27.700Z,4.819,-76.38,121,4.8,mb,,,,,us,usp00001cv,2014-11-06T23:21:11.284Z,"18 km WSW of San José del Palmar, Colombia",earthquake,,,,,reviewed,us,us
+1973-04-24T18:42:31.900Z,5.162,-75.813,118,5.5,mb,,,,,us,usp00001ht,2022-04-27T18:55:14.432Z,"5 km W of Risaralda, Colombia",earthquake,,,,,reviewed,us,us
+1973-12-03T04:29:59.300Z,6.699,-77.36,76,4.1,mb,,,,,us,usp00004dn,2014-11-06T23:21:21.690Z,"52 km N of Bahía Solano, Colombia",earthquake,,,,,reviewed,us,us
+1973-12-03T05:01:10.000Z,6.674,-77.34,85,4.0,mb,,,,,us,usp00004dp,2014-11-06T23:21:21.692Z,"49 km W of Vigía del Fuerte, Colombia",earthquake,,,,,reviewed,us,us
+1973-12-11T00:41:53.600Z,3.326,-74.12,157,3.9,mb,,,,,us,usp00004gv,2014-11-06T23:21:21.811Z,"10 km SW of Mesetas, Colombia",earthquake,,,,,reviewed,us,us
+1974-02-03T20:16:25.500Z,3.103,-76.142,176,4.3,mb,,,,,us,usp000055n,2014-11-06T23:21:22.692Z,"15 km ESE of Corinto, Colombia",earthquake,,,,,reviewed,us,us
+1974-02-21T12:43:48.700Z,3.977,-74.302,66,4.9,mb,,,,,us,usp00005c5,2014-11-06T23:21:22.917Z,"20 km E of Cabrera, Colombia",earthquake,,,,,reviewed,us,us
+1974-04-29T22:20:52.200Z,4.752,-76.148,87,5.1,mb,,,,,us,usp0000653,2014-11-06T23:21:23.995Z,"4 km NW of Argelia, Colombia",earthquake,,,,,reviewed,us,us
+1974-06-02T23:03:46.200Z,5.34,-76.877,64,5.2,mb,,,,,us,usp00006mf,2022-04-27T18:18:40.062Z,"16 km W of El Cantón de San Pablo, Colombia",earthquake,,,,,reviewed,us,us
+1974-06-23T23:36:38.800Z,6.64,-73.748,49,4.9,mb,,,,,us,usp00006v8,2014-11-06T23:21:24.880Z,"26 km WSW of El Carmen de Chucurí, Colombia",earthquake,,,,,reviewed,us,us
+1974-07-07T01:53:01.800Z,4.54,-73.986,71,4.4,mb,,,,,us,usp0000715,2014-11-06T23:21:25.086Z,"7 km W of Choachí, Colombia",earthquake,,,,,reviewed,us,us
+1974-07-13T08:03:14.100Z,5.107,-76.716,40,4.2,mb,,,,,us,usp000073q,2014-11-06T23:21:25.174Z,"6 km SSW of Istmina, Colombia",earthquake,,,,,reviewed,us,us
+1974-07-16T14:07:36.600Z,6.648,-76.197,292,4.1,mb,,,,,us,usp000076a,2014-11-06T23:21:25.266Z,"14 km W of Abriaquí, Colombia",earthquake,,,,,reviewed,us,us
+1974-07-25T18:24:21.200Z,4.861,-74.144,33,4.2,mb,,,,,us,usp00007af,2014-11-06T23:21:25.416Z,"1 km S of Tenjo, Colombia",earthquake,,,,,reviewed,us,us
+1974-08-24T02:47:30.100Z,4.28,-76.855,84,5.9,mb,,,,,us,usp00007rg,2022-04-27T18:12:48.114Z,"47 km SSW of Sipí, Colombia",earthquake,,,,,reviewed,us,us
+1974-10-03T06:00:44.300Z,3.755,-77.069,82,3.5,mb,,,,,us,usp0000885,2014-11-06T23:21:26.642Z,"14 km SSW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,us
+1974-10-19T07:54:53.500Z,4.138,-75.758,75,4.4,mb,,,,,us,usp00008fq,2014-11-06T23:21:26.914Z,"19 km S of Génova, Colombia",earthquake,,,,,reviewed,us,us
+1975-04-13T01:53:30.700Z,4.813,-75.757,144,5.2,mb,,,,,us,usp0000akt,2014-11-06T23:21:29.746Z,"6 km W of Pereira, Colombia",earthquake,,,,,reviewed,us,us
+1975-04-21T08:48:53.700Z,4.616,-75.959,150,4.6,mb,,,,,us,usp0000aqt,2014-11-06T23:21:29.886Z,"4 km NNE of Obando, Colombia",earthquake,,,,,reviewed,us,us
+1975-11-05T01:58:54.400Z,6.253,-76.918,44,5.4,mb,,,,,us,usp0000dej,2022-04-27T17:26:41.030Z,"33 km S of Bellavista, Colombia",earthquake,,,,,reviewed,us,us
+1975-11-05T09:56:54.400Z,6.661,-76.779,37,4.3,mb,,,,,us,usp0000des,2014-11-06T23:21:32.498Z,"15 km ENE of Vigía del Fuerte, Colombia",earthquake,,,,,reviewed,us,us
+1975-11-05T12:39:42.100Z,6.443,-76.878,33,4.4,mb,,,,,us,usp0000dew,2014-11-06T23:21:32.500Z,"12 km S of Bellavista, Colombia",earthquake,,,,,reviewed,us,us
+1975-11-05T22:40:39.300Z,6.536,-76.911,33,4.4,mb,,,,,us,usp0000df0,2014-11-06T23:21:32.503Z,"3 km SW of Bellavista, Colombia",earthquake,,,,,reviewed,us,us
+1975-11-29T09:19:30.900Z,6.339,-76.884,17,5.0,mb,,,,,us,usp0000ds6,2022-04-27T17:29:00.327Z,"24 km S of Bellavista, Colombia",earthquake,,,,,reviewed,us,us
+1976-03-11T20:40:06.100Z,6.344,-76.011,74,5.1,mb,,,,,us,usp0000fdh,2022-04-27T17:13:39.299Z,"7 km SSW of Caicedo, Colombia",earthquake,,,,,reviewed,us,us
+1976-04-23T20:47:38.300Z,6.852,-77.185,225,3.8,mb,,,,,us,usp0000g0s,2014-11-06T23:21:34.916Z,"42 km WSW of Murindó, Colombia",earthquake,,,,,reviewed,us,us
+1976-04-27T04:57:49.900Z,4.11,-75.511,52,3.9,mb,,,,,us,usp0000g2c,2014-11-06T23:21:34.951Z,"12 km WNW of Playarrica, Colombia",earthquake,,,,,reviewed,us,us
+1976-04-30T17:35:12.000Z,5.192,-75.63,71,4.7,mb,,,,,us,usp0000g3q,2014-11-06T23:21:34.978Z,"12 km WNW of Neira, Colombia",earthquake,,,,,reviewed,us,us
+1976-05-19T04:07:15.800Z,4.464,-75.783,157,5.9,mb,,,,,us,usp0000gdv,2022-04-27T17:08:03.154Z,"1 km NNE of La Tebaida, Colombia",earthquake,,,,,reviewed,us,us
+1976-07-06T06:48:54.600Z,3.498,-76.388,132,4.5,mb,,,,,us,usp0000h72,2014-11-06T23:21:36.094Z,"10 km WSW of Palmira, Colombia",earthquake,,,,,reviewed,us,us
+1976-08-03T02:19:22.600Z,4.935,-75.975,123,4.9,mb,,,,,us,usp0000hpv,2014-11-06T23:21:36.489Z,"2 km SW of Balboa, Colombia",earthquake,,,,,reviewed,us,us
+1976-08-04T06:01:19.300Z,6.502,-76.861,62,4.6,mb,,,,,us,usp0000hqg,2014-11-06T23:21:36.504Z,"6 km SSE of Bellavista, Colombia",earthquake,,,,,reviewed,us,us
+1976-08-26T18:26:49.300Z,3.106,-77.005,181,3.8,mb,,,,,us,usp0000j29,2014-11-06T23:21:36.911Z,"38 km WNW of Suárez, Colombia",earthquake,,,,,reviewed,us,us
+1976-09-29T16:48:32.900Z,5.919,-77.377,17,5.1,mb,,,,,us,usp0000jpj,2014-11-06T23:21:37.562Z,"25 km NNW of Nuquí, Colombia",earthquake,,,,,reviewed,us,us
+1976-10-12T23:49:34.800Z,3.254,-76.972,90,4.8,mb,,,,,us,usp0000jux,2014-11-06T23:21:37.700Z,"36 km S of Buenaventura, Colombia",earthquake,,,,,reviewed,us,us
+1976-11-25T14:59:35.700Z,4.249,-75.528,197,4.8,mb,,,,,us,usp0000kfr,2014-11-06T23:21:38.363Z,"18 km SSW of Anaime, Colombia",earthquake,,,,,reviewed,us,us
+1977-03-16T16:29:00.700Z,3.62,-74.493,135,4.3,mb,,,,,us,usp0000my2,2014-11-06T23:21:40.186Z,"36 km SE of Tres Esquinas, Colombia",earthquake,,,,,reviewed,us,us
+1977-04-08T17:30:53.900Z,6.119,-77.152,104,4.7,mb,,,,,us,usp0000naa,2014-11-06T23:21:40.741Z,"30 km ESE of Bahía Solano, Colombia",earthquake,,,,,reviewed,us,us
+1977-06-27T08:30:36.200Z,5.289,-77.147,116,4.4,mb,,,,,us,usp0000pgg,2014-11-06T23:21:42.739Z,"31 km SW of Pie de Pató, Colombia",earthquake,,,,,reviewed,us,us
+1977-08-31T11:00:55.900Z,6.737,-75.307,204,4.2,mb,,,,,us,usp0000qe5,2014-11-06T23:21:43.853Z,"3 km WNW of Carolina, Colombia",earthquake,,,,,reviewed,us,us
+1977-10-13T04:09:32.000Z,5.443,-76.472,94,4.3,mb,,,,,us,usp0000r0w,2014-11-06T23:21:44.607Z,"7 km WNW of Bagadó, Colombia",earthquake,,,,,reviewed,us,us
+1977-10-26T02:49:50.900Z,6.413,-75.641,68,4.6,mb,,,,,us,usp0000r7q,2014-11-06T23:21:44.920Z,"10 km ESE of San Jerónimo, Colombia",earthquake,,,,,reviewed,us,us
+1978-12-20T05:55:17.600Z,5.243,-73.946,33,4.5,mb,,,,,us,usp0000y08,2014-11-06T23:21:55.013Z,"4 km SW of La Mesa, Colombia",earthquake,,,,,reviewed,us,us
+1979-03-27T09:09:16.900Z,3.934,-76.026,127,4.4,mb,,,,,us,usp0000zpu,2014-11-06T23:21:59.173Z,"23 km N of La Cumbre, Colombia",earthquake,,,,,reviewed,us,us
+1979-03-28T04:18:04.800Z,5.992,-73.907,121,4.8,mb,,,,,us,usp0000zqa,2014-11-06T23:21:59.202Z,"15 km W of Bolívar, Colombia",earthquake,,,,,reviewed,us,us
+1979-04-21T19:17:28.500Z,5.977,-75.133,159,3.9,mb,,,,,us,usp000106y,2014-11-06T23:22:00.382Z,"10 km NNE of El Carmen, Colombia",earthquake,,,,,reviewed,us,us
+1979-05-16T12:43:03.800Z,4.653,-75.828,164,4.8,mb,,,,,us,usp00010pb,2014-11-06T23:22:01.234Z,"5 km WSW of Alcalá, Colombia",earthquake,,,,,reviewed,us,us
+1979-05-29T12:59:01.800Z,5.224,-75.801,119,4.9,mb,,,,,us,usp00010zf,2025-12-19T22:06:31.689Z,"7 km NNW of Risaralda, Colombia",earthquake,,,,,reviewed,us,us
+1979-09-02T02:00:11.800Z,4.27,-76.412,95,4.7,mb,,,,,us,usp00012rz,2014-11-06T23:22:05.185Z,"12 km WNW of Trujillo, Colombia",earthquake,,,,,reviewed,us,us
+1979-09-06T03:57:53.600Z,4.509,-75.881,165,5.0,mb,,,,,us,usp00012th,2014-11-06T23:22:05.246Z,Colombia,earthquake,,,,,reviewed,us,us
+1979-09-11T14:02:57.800Z,4.235,-75.559,38,4.8,mb,,,,,us,usp00012wc,2022-04-27T14:54:38.992Z,"19 km SE of Pijao, Colombia",earthquake,,,,,reviewed,us,us
+1979-11-21T18:49:54.700Z,4.558,-74.743,33,4.6,mb,,,,,us,usp000144b,2014-11-06T23:22:07.645Z,"5 km W of Jerusalén, Colombia",earthquake,,,,,reviewed,us,us
+1979-11-23T23:40:29.800Z,4.805,-76.217,108,6.4,mb,,,,,us,usp000145h,2022-04-27T14:49:10.910Z,"4 km N of El Cairo, Colombia",earthquake,,,,,reviewed,us,us
+1980-02-12T08:18:50.100Z,3.781,-74.146,45.0,4.6,mb,,,,,us,usp00015dh,2014-11-06T23:24:17.695Z,"31 km NNW of Lejanías, Colombia",earthquake,,,,,reviewed,us,us
+1980-03-06T13:42:08.100Z,6.038,-74.128,62.0,4.6,mb,,,,,us,usp00015v3,2014-11-06T23:24:18.754Z,"26 km NW of La Belleza, Colombia",earthquake,,,,,reviewed,us,us
+1980-04-02T18:13:44.300Z,6.637,-73.895,108.0,4.7,mb,,,,,us,usp00016dn,2014-11-06T23:24:19.903Z,"18 km E of Puerto Parra, Colombia",earthquake,,,,,reviewed,us,us
+1980-05-25T15:43:29.400Z,5.473,-74.408,69.0,5.0,mb,,,,,us,usp00017dz,2022-04-28T01:37:44.703Z,"7 km W of Yacopí, Colombia",earthquake,,,,,reviewed,us,us
+1980-06-16T12:06:23.700Z,4.269,-73.825,49.0,4.4,mb,,,,,us,usp000188z,2014-11-06T23:24:23.425Z,"6 km N of Guayabetal, Colombia",earthquake,,,,,reviewed,us,us
+1980-06-19T23:05:34.900Z,3.626,-73.657,55.0,4.3,mb,,,,,us,usp00018c2,2014-11-06T23:24:23.531Z,"9 km SSE of San Martín, Colombia",earthquake,,,,,reviewed,us,us
+1980-06-20T01:05:15.800Z,3.633,-73.702,65.0,4.4,mb,,,,,us,usp00018c5,2014-11-06T23:24:23.534Z,"7 km S of San Martín, Colombia",earthquake,,,,,reviewed,us,us
+1980-06-25T12:04:56.900Z,4.437,-75.779,162.0,5.7,mb,,,,,us,usp00018fj,2022-04-28T01:35:33.352Z,"1 km SSE of La Tebaida, Colombia",earthquake,,,,,reviewed,us,us
+1980-07-07T16:48:44.500Z,4.274,-76.238,144.0,4.9,mb,,,,,us,usp00018qf,2014-11-06T23:24:24.114Z,"9 km SW of Bolívar, Colombia",earthquake,,,,,reviewed,us,us
+1980-11-17T01:24:56.000Z,3.994,-76.122,122.0,4.0,mb,,,,,us,usp0001auw,2014-11-06T23:24:27.382Z,"11 km E of San Pedro, Colombia",earthquake,,,,,reviewed,us,us
+1980-12-03T08:51:40.900Z,5.899,-75.698,121.0,4.6,mb,,,,,us,usp0001b4v,2014-11-06T23:24:27.870Z,"4 km SW of Fredonia, Colombia",earthquake,,,,,reviewed,us,us
+1981-02-25T20:04:30.240Z,6.891,-76.425,45.2,4.6,mb,,,,1.2,us,usp0001cds,2014-11-07T00:28:57.523Z,"21 km SW of Dabeiba, Colombia",earthquake,,6.6,,9.0,reviewed,us,us
+1981-05-13T04:38:25.330Z,3.869,-76.908,71.6,4.7,mb,,,,0.9,us,usp0001dna,2020-08-26T21:33:59.559Z,"13 km E of Buenaventura, Colombia",earthquake,,6.5,,6.0,reviewed,us,us
+1981-05-20T03:01:47.840Z,4.877,-76.322,119.1,4.6,mb,,,,0.8,us,usp0001ds5,2014-11-07T00:29:30.052Z,"9 km WSW of San José del Palmar, Colombia",earthquake,,6.8,,5.0,reviewed,us,us
+1981-07-30T07:05:01.720Z,5.063,-76.25,107.0,4.1,mb,,,,1.0,us,usp0001f0z,2014-11-07T00:29:49.922Z,"18 km N of San José del Palmar, Colombia",earthquake,,7.4,,1.0,reviewed,us,us
+1981-08-05T12:58:27.460Z,3.895,-76.409,58.4,5.0,mb,,,,0.9,us,usp0001f4b,2022-04-28T00:56:27.991Z,"4 km NW of Yotoco, Colombia",earthquake,,3.5,,56.0,reviewed,us,us
+1981-08-27T13:52:40.810Z,6.885,-76.725,33.0,4.8,ms,,,,0.9,us,usp0001fh9,2022-04-28T00:58:44.661Z,"14 km SE of Murindó, Colombia",earthquake,,,,4.0,reviewed,us,us
+1981-08-27T14:05:45.570Z,6.878,-76.619,33.0,4.7,mb,,,,0.9,us,usp0001fha,2014-11-07T00:29:58.739Z,"25 km ESE of Murindó, Colombia",earthquake,,,,6.0,reviewed,us,us
+1981-08-30T20:50:08.890Z,6.889,-76.588,33.0,4.9,mb,,,,1.2,us,usp0001fk5,2022-04-28T00:58:54.971Z,"27 km ESE of Murindó, Colombia",earthquake,,,,9.0,reviewed,us,us
+1981-12-27T10:13:32.540Z,6.708,-76.942,33.0,4.3,mb,,,,1.4,us,usp0001hpm,2014-11-07T00:30:33.675Z,"14 km NNW of Vigía del Fuerte, Colombia",earthquake,,,,2.0,reviewed,us,us
+1982-01-13T16:36:07.690Z,4.06,-77.227,80.0,4.4,mb,,,,1.1,us,usp0001j0v,2014-11-07T00:30:40.634Z,"26 km SE of Santa Genoveva de Docordó, Colombia",earthquake,,9.1,,2.0,reviewed,us,us
+1982-01-17T14:52:13.760Z,5.78,-74.168,40.3,5.2,mb,,,,1.1,us,usp0001j2q,2022-04-28T00:44:53.136Z,"13 km N of Otanche, Colombia",earthquake,,3.6,,48.0,reviewed,us,us
+1982-02-13T01:09:22.160Z,3.905,-76.365,150.5,4.4,mb,,,,1.0,us,usp0001jm9,2014-11-07T00:30:51.154Z,"5 km NNE of Yotoco, Colombia",earthquake,,17.9,,2.0,reviewed,us,us
+1982-03-08T04:16:32.730Z,3.408,-74.074,33.0,4.3,mb,,,,1.7,us,usp0001k0p,2014-11-07T00:30:58.367Z,"4 km NW of Mesetas, Colombia",earthquake,,,,3.0,reviewed,us,us
+1982-07-12T13:35:41.800Z,4.446,-73.63,16.1,4.7,mb,,,,1.3,us,usp0001ncp,2014-11-07T00:31:36.752Z,"13 km NE of El Calvario, Colombia",earthquake,,10.5,,1.0,reviewed,us,us
+1982-09-08T08:36:51.220Z,6.705,-76.628,43.1,4.3,mb,,,,0.9,us,usp0001pfc,2014-11-07T00:31:52.416Z,"32 km ENE of Vigía del Fuerte, Colombia",earthquake,,8.4,,5.0,reviewed,us,us
+1982-09-11T08:55:43.160Z,5.575,-75.703,10.0,4.4,mb,,,,1.5,us,usp0001ph8,2014-11-07T00:31:52.986Z,"7 km WNW of Caramanta, Colombia",earthquake,,,,3.0,reviewed,us,us
+1982-12-05T03:18:27.340Z,4.802,-76.338,113.2,5.0,mb,,,,0.9,us,usp0001r97,2014-11-07T00:32:18.437Z,"13 km WNW of El Cairo, Colombia",earthquake,,2.8,,48.0,reviewed,us,us
+1982-12-09T08:15:23.950Z,6.698,-77.174,33.0,4.7,mb,,,,0.9,us,usp0001rb9,2014-11-07T00:32:19.217Z,"33 km WNW of Vigía del Fuerte, Colombia",earthquake,,,,5.0,reviewed,us,us
+1983-04-10T02:01:09.430Z,4.099,-76.778,72.4,4.6,mb,,,,1.1,us,usp0001uaj,2014-11-07T00:32:58.257Z,"37 km NE of Buenaventura, Colombia",earthquake,,16.6,,1.0,reviewed,us,us
+1983-05-07T14:02:51.620Z,5.315,-75.743,141.2,4.4,mb,,,,1.1,us,usp0001v4p,2014-11-07T00:33:08.254Z,"3 km SSW of Quinchía, Colombia",earthquake,,16.2,,6.0,reviewed,us,us
+1984-01-17T04:17:16.720Z,5.842,-73.973,121.8,4.7,mb,,,,1.1,us,usp00021ap,2014-11-07T00:34:23.254Z,"2 km SSW of La Belleza, Colombia",earthquake,,4.2,,11.0,reviewed,us,us
+1984-01-25T18:46:25.440Z,3.417,-76.53,65.9,5.0,mb,,,,1.2,us,usp00021ja,2014-11-07T00:34:24.216Z,"2 km SSW of Cali, Colombia",earthquake,,7.3,,5.0,reviewed,us,us
+1984-01-28T17:04:38.820Z,6.695,-74.535,75.8,5.0,mb,,,,1.2,us,usp00021mf,2014-11-07T00:34:24.833Z,"26 km NNW of Puerto Berrío, Colombia",earthquake,,5.0,,14.0,reviewed,us,us
+1984-02-25T12:52:40.860Z,5.322,-76.655,33.0,4.2,mb,,,,1.3,us,usp000228c,2014-11-07T00:34:31.791Z,"7 km SW of Cértegui, Colombia",earthquake,,,,1.0,reviewed,us,us
+1984-05-17T19:46:27.340Z,6.899,-76.667,33.0,5.1,ms,,,,1.3,us,usp00024ez,2022-04-27T23:24:05.290Z,"19 km ESE of Murindó, Colombia",earthquake,,,,1.0,reviewed,us,us
+1984-07-11T17:22:26.150Z,3.788,-76.92,64.0,5.1,mb,,,,1.1,us,usp00025pb,2022-04-27T23:17:50.318Z,"16 km SE of Buenaventura, Colombia",earthquake,,5.0,,17.0,reviewed,us,us
+1984-07-24T17:20:36.250Z,4.635,-76.498,139.6,3.6,mb,,,,0.6,us,usp00025yw,2014-11-07T00:35:12.762Z,"16 km E of Sipí, Colombia",earthquake,,4.2,,1.0,reviewed,us,us
+1984-10-08T15:33:03.460Z,4.575,-76.811,46.3,4.4,mb,,,,1.2,us,usp0002807,2014-11-07T00:35:33.590Z,"20 km WSW of Sipí, Colombia",earthquake,,7.3,,5.0,reviewed,us,us
+1984-11-08T07:47:01.020Z,4.26,-76.801,63.3,4.6,mb,,,,1.2,us,usp00028w3,2014-11-07T00:35:41.609Z,"46 km SSW of Sipí, Colombia",earthquake,,7.7,,3.0,reviewed,us,us
+1985-02-03T13:06:52.220Z,6.881,-76.429,38.7,4.9,mb,,,,0.9,us,usp0002bkk,2022-04-27T22:54:30.438Z,"22 km SW of Dabeiba, Colombia",earthquake,,4.7,,42.0,reviewed,us,us
+1985-02-25T02:56:52.550Z,4.207,-76.562,81.5,4.5,mb,,,,1.3,us,usp0002c77,2014-11-07T00:36:11.885Z,"26 km W of Trujillo, Colombia",earthquake,,15.0,,2.0,reviewed,us,us
+1985-06-03T07:06:18.780Z,4.91,-75.876,135.0,5.0,mb,,,,0.9,us,usp0002ffp,2014-11-07T00:36:41.187Z,Colombia,earthquake,,11.7,,18.0,reviewed,us,us
+1985-07-03T13:10:08.370Z,5.886,-77.389,31.0,4.8,mb,,,,1.2,us,usp0002gcr,2014-11-07T00:36:49.510Z,"23 km NW of Nuquí, Colombia",earthquake,,8.6,,17.0,reviewed,us,us
+1985-08-18T10:11:45.790Z,6.855,-76.419,33.0,4.4,mb,,,,1.3,us,usp0002hvy,2014-11-07T00:37:01.829Z,"23 km SW of Dabeiba, Colombia",earthquake,,,,7.0,reviewed,us,us
+1985-09-03T08:28:26.040Z,6.748,-76.429,34.9,4.9,mb,,,,1.4,us,usp0002jcu,2022-04-27T22:36:12.153Z,"32 km WSW of Uramita, Colombia",earthquake,,,,18.0,reviewed,us,us
+1985-09-18T03:59:09.140Z,4.036,-76.83,102.3,4.9,mb,,,,1.2,us,usp0002jvc,2014-11-07T00:37:10.864Z,"28 km NE of Buenaventura, Colombia",earthquake,,8.1,,11.0,reviewed,us,us
+1985-11-05T22:58:02.980Z,5.065,-76.165,107.7,4.9,mb,,,,1.1,us,usp0002mg9,2014-11-07T00:37:26.358Z,"19 km WNW of La Celia, Colombia",earthquake,,5.5,,19.0,reviewed,us,us
+1985-11-20T07:11:57.050Z,3.65,-74.925,33.0,4.7,mb,,,,1.8,us,usp0002mz3,2014-11-07T00:37:29.514Z,"11 km S of Prado, Colombia",earthquake,,,,1.0,reviewed,us,us
+1985-12-18T22:36:26.250Z,5.158,-74.848,11.1,5.0,mb,,,,1.5,us,usp0002p2d,2022-04-27T22:29:11.590Z,"6 km SE of San Sebastián de Mariquita, Colombia",earthquake,,5.6,,40.0,reviewed,us,us
+1986-01-29T13:34:09.830Z,6.855,-76.783,10.0,5.7,mw,,,,1.1,us,usp0002qj5,2022-04-27T22:27:46.575Z,"14 km SSE of Murindó, Colombia",earthquake,,,,,reviewed,us,hrv
+1986-03-27T04:04:55.020Z,3.934,-76.138,137.8,4.3,mb,,,,1.4,us,usp0002sav,2014-11-07T00:38:06.011Z,"12 km ESE of San Pedro, Colombia",earthquake,,8.7,,4.0,reviewed,us,us
+1986-03-27T06:05:33.210Z,3.521,-76.454,145.9,4.6,mb,,,,1.2,us,usp0002sax,2014-11-07T00:38:06.016Z,"7 km SSE of Yumbo, Colombia",earthquake,,6.8,,10.0,reviewed,us,us
+1986-03-29T09:48:55.000Z,4.59,-75.626,158.1,5.0,mb,,,,1.0,us,usp0002sdj,2014-11-07T00:38:06.340Z,"3 km SSE of Circasia, Colombia",earthquake,,5.3,,31.0,reviewed,us,us
+1986-04-09T08:21:44.190Z,4.547,-76.207,142.7,4.9,mb,,,,1.1,us,usp0002ssg,2014-11-07T00:38:12.241Z,"3 km SSW of Versalles, Colombia",earthquake,,6.1,,13.0,reviewed,us,us
+1986-07-22T19:53:52.540Z,4.365,-75.919,169.8,4.7,mb,,,,1.0,us,usp0002wd0,2014-11-07T00:38:43.461Z,"10 km WNW of Caicedonia, Colombia",earthquake,,10.0,,1.0,reviewed,us,us
+1986-08-05T09:14:11.740Z,5.435,-75.385,120.2,3.8,mb,,,,1.2,us,usp0002ww5,2014-11-07T00:38:48.810Z,"11 km ENE of Salamina, Colombia",earthquake,,7.0,,1.0,reviewed,us,us
+1986-08-23T05:14:43.240Z,4.148,-77.144,112.1,4.2,mb,,,,1.0,us,usp0002xeu,2014-11-07T00:38:53.341Z,"27 km ESE of Santa Genoveva de Docordó, Colombia",earthquake,,19.3,,2.0,reviewed,us,us
+1986-10-11T21:34:48.100Z,6.831,-75.116,75.4,5.1,mb,,,,1.4,us,usp0002yva,2014-11-07T00:39:08.782Z,"9 km SSW of Amalfi, Colombia",earthquake,,9.7,,2.0,reviewed,us,us
+1986-12-12T03:11:04.090Z,6.867,-76.213,61.4,4.5,mb,,,,1.2,us,usp00030ts,2014-11-07T00:39:29.262Z,"5 km SW of Uramita, Colombia",earthquake,,9.2,,14.0,reviewed,us,us
+1987-01-07T17:16:25.390Z,4.762,-76.21,107.3,4.6,mb,,,,1.0,us,usp00031fu,2014-11-07T00:39:37.841Z,"1 km E of El Cairo, Colombia",earthquake,,5.2,,23.0,reviewed,us,us
+1987-03-10T22:20:33.850Z,6.093,-76.623,56.0,5.0,mw,,,,0.9,us,usp0003368,2022-04-27T21:49:20.002Z,"44 km N of Quibdó, Colombia",earthquake,,4.8,,,reviewed,us,hrv
+1987-03-19T01:28:52.170Z,6.775,-76.506,10.0,5.4,mw,,,,1.3,us,usp00033e8,2022-04-27T21:50:08.281Z,"36 km SW of Dabeiba, Colombia",earthquake,,,,,reviewed,us,hrv
+1987-03-20T09:15:30.330Z,3.964,-76.243,126.2,4.0,mb,,,,1.2,us,usp00033fj,2014-11-07T00:40:05.533Z,"3 km SSW of San Pedro, Colombia",earthquake,,12.4,,2.0,reviewed,us,us
+1987-06-24T19:54:10.530Z,6.883,-76.406,22.6,5.4,mb,,,,1.1,us,usp0003621,2022-04-27T21:44:36.778Z,"19 km SW of Dabeiba, Colombia",earthquake,,4.8,,68.0,reviewed,us,us
+1987-06-24T20:05:08.580Z,6.876,-76.316,41.6,4.7,mb,,,,0.9,us,usp0003622,2014-11-07T00:40:33.871Z,"14 km SSW of Dabeiba, Colombia",earthquake,,7.4,,36.0,reviewed,us,us
+1987-11-10T16:15:34.810Z,6.88,-76.382,33.0,4.8,mb,,,,1.5,us,usp0003a1d,2014-11-07T00:41:13.206Z,"18 km SW of Dabeiba, Colombia",earthquake,,,,3.0,reviewed,us,us
+1987-11-11T15:04:52.130Z,6.797,-76.342,30.2,5.4,mw,,,,1.1,us,usp0003a27,2022-04-27T21:29:06.197Z,"21 km WSW of Uramita, Colombia",earthquake,,7.3,,,reviewed,us,hrv
+1988-01-03T14:33:10.350Z,3.365,-76.441,33.0,2.6,md,,,,0.3,us,usp0003bsb,2014-11-07T00:41:28.651Z,"11 km WSW of Candelaria, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-04T09:55:19.660Z,3.27,-76.414,33.0,3.3,md,,,,0.4,us,usp0003bt8,2014-11-07T00:41:28.939Z,"4 km N of Puerto Tejada, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-05T15:25:15.370Z,3.867,-77.258,33.0,3.2,md,,,,0.2,us,usp0003bue,2014-11-07T00:41:29.181Z,"25 km W of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-10T18:30:16.870Z,3.744,-76.988,33.0,3.9,md,,,,0.8,us,usp0003byu,2014-11-07T00:41:30.357Z,"15 km SSE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-15T16:41:52.390Z,3.741,-76.93,33.0,3.4,ml,,,,0.7,us,usp0003c35,2014-11-07T00:41:31.103Z,"19 km SE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-17T04:22:48.200Z,4.114,-76.623,33.0,3.9,md,,,,0.2,us,usp0003c4a,2014-11-07T00:41:31.260Z,"25 km NW of Darien, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-18T05:25:58.010Z,4.875,-76.805,33.0,3.8,ml,,,,1.1,us,usp0003c57,2014-11-07T00:41:31.356Z,"23 km WSW of Nóvita, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-19T11:38:06.940Z,3.84,-76.167,33.0,3.2,md,,,,1.5,us,usp0003c67,2014-11-07T00:41:31.591Z,"16 km ESE of Guadalajara de Buga, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-19T19:49:31.730Z,3.869,-75.683,33.0,3.2,md,,,,1.4,us,usp0003c6n,2014-11-07T00:41:31.635Z,"17 km SSW of Roncesvalles, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-20T05:22:30.800Z,3.307,-76.917,33.0,2.5,md,,,,0.4,us,usp0003c7e,2014-11-07T00:41:31.701Z,"31 km SSE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-22T23:32:56.980Z,3.108,-76.365,103.0,2.8,md,,,,0.1,us,usp0003ca5,2014-11-07T00:41:32.086Z,"9 km NNE of Caloto, Colombia",earthquake,,42.3,,,reviewed,us,uvc
+1988-01-25T02:08:33.600Z,3.567,-75.786,10.0,3.2,md,,,,0.1,us,usp0003ccd,2014-11-07T00:41:32.403Z,"16 km WNW of Rioblanco, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-25T16:27:35.080Z,3.717,-77.082,33.0,2.6,md,,,,0.2,us,usp0003cd0,2014-11-07T00:41:32.481Z,"17 km NNW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-26T14:42:14.140Z,3.844,-75.96,33.0,2.6,md,,,,0.4,us,usp0003cej,2014-11-07T00:41:32.782Z,"15 km NNE of La Cumbre, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-29T23:54:54.800Z,4.096,-76.248,33.0,3.0,md,,,,0.4,us,usp0003cj8,2014-11-07T00:41:33.567Z,"5 km WNW of Tuluá, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-30T08:47:09.980Z,3.802,-76.959,33.0,2.7,md,,,,0.2,us,usp0003cjh,2014-11-07T00:41:33.585Z,"11 km SE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-01-30T17:29:56.160Z,3.691,-76.841,33.0,2.5,md,,,,0.0,us,usp0003cjx,2014-11-07T00:41:33.611Z,"17 km WNW of Dagua, Colombia",earthquake,,,,,reviewed,us,uvc
+1988-02-20T22:51:12.670Z,4.387,-73.708,26.0,5.0,mb,,,,1.4,us,usp0003d70,2014-11-07T00:41:40.602Z,"3 km N of El Calvario, Colombia",earthquake,,5.8,,15.0,reviewed,us,us
+1988-03-20T04:08:25.830Z,4.412,-73.673,10.0,5.0,ms,,,,1.0,us,usp0003e4g,2014-11-07T00:41:48.948Z,"7 km NNE of El Calvario, Colombia",earthquake,,,,2.0,reviewed,us,us
+1988-03-23T05:31:47.620Z,4.57,-73.903,33.0,3.9,mb,,,,1.3,us,usp0003e7r,2014-11-07T00:41:49.304Z,"5 km NNE of Choachí, Colombia",earthquake,,,,1.0,reviewed,us,us
+1988-03-27T09:09:34.690Z,3.868,-77.145,71.7,4.8,mb,,,,1.1,us,usp0003ecg,2014-11-07T00:41:50.012Z,"12 km W of Buenaventura, Colombia",earthquake,,11.3,,30.0,reviewed,us,us
+1988-11-10T15:42:20.520Z,3.807,-75.375,33.0,4.2,mb,,,,1.4,us,usp0003nrp,2014-11-07T00:43:05.756Z,"15 km NE of Chaparral, Colombia",earthquake,,,,1.0,reviewed,us,us
+1988-11-29T11:23:38.710Z,5.1,-76.572,85.2,5.7,mw,,,,0.9,us,usp0003pbh,2022-04-28T20:32:21.530Z,"8 km E of Condoto, Colombia",earthquake,,,,,reviewed,us,hrv
+1988-12-31T20:58:31.090Z,5.074,-75.78,118.4,4.8,mb,,,,1.0,us,usp0003qcr,2014-11-07T00:43:19.896Z,"1 km SE of San José, Colombia",earthquake,,3.5,,45.0,reviewed,us,us
+1989-03-24T09:49:36.480Z,6.748,-76.472,13.5,4.0,mb,,,,1.2,us,usp0003t8j,2014-11-07T00:43:50.828Z,"35 km SW of Dabeiba, Colombia",earthquake,,5.2,,2.0,reviewed,us,us
+1989-03-25T03:37:35.600Z,6.614,-76.59,13.9,3.5,ms,,,,1.0,us,usp0003t97,2014-11-07T00:43:51.041Z,"33 km E of Bellavista, Colombia",earthquake,,4.9,,1.0,reviewed,us,us
+1989-05-05T08:11:38.900Z,3.189,-76.331,10.4,3.2,mb,,,,1.0,us,usp0003ux8,2014-11-07T00:44:09.058Z,"3 km SSW of Padilla, Colombia",earthquake,,5.4,,1.0,reviewed,us,us
+1989-06-19T06:03:52.860Z,5.584,-74.386,117.4,4.4,mb,,,,0.9,us,usp0003we2,2014-11-07T00:44:23.419Z,"14 km NNW of Yacopí, Colombia",earthquake,,5.1,,13.0,reviewed,us,us
+1989-06-28T15:16:18.410Z,4.535,-76.066,129.4,4.7,mb,,,,0.9,us,usp0003wrk,2014-11-07T00:44:24.605Z,"3 km WNW of La Victoria, Colombia",earthquake,,5.6,,7.0,reviewed,us,us
+1989-08-26T02:59:54.080Z,4.295,-76.61,113.8,4.6,mb,,,,1.3,us,usp0003yx3,2014-11-07T00:44:45.005Z,"33 km WNW of Trujillo, Colombia",earthquake,,11.7,,4.0,reviewed,us,us
+1989-08-31T16:02:10.250Z,3.879,-76.059,130.7,4.6,mb,,,,0.6,us,usp0003z3e,2014-11-07T00:44:45.697Z,"17 km NNW of La Cumbre, Colombia",earthquake,,4.1,,2.0,reviewed,us,us
+1989-09-23T11:11:53.110Z,6.886,-76.561,10.0,4.5,mb,,,,1.1,us,usp0003zx6,2014-11-07T00:44:53.825Z,"30 km ESE of Murindó, Colombia",earthquake,,,,8.0,reviewed,us,us
+1989-09-23T12:19:33.080Z,6.513,-77.018,64.2,3.8,mb,,,,1.1,us,usp0003zx8,2014-11-07T00:44:53.831Z,"15 km WSW of Bellavista, Colombia",earthquake,,10.9,,1.0,reviewed,us,us
+1989-10-30T18:12:07.130Z,6.618,-76.027,75.0,4.6,mb,,,,1.5,us,usp00041gr,2014-11-07T00:45:06.004Z,"4 km ESE of Abriaquí, Colombia",earthquake,,14.6,,2.0,reviewed,us,us
+1989-12-16T14:38:56.540Z,6.612,-73.617,190.5,4.4,mb,,,,0.7,us,usp000435c,2014-11-07T00:45:21.897Z,"15 km SW of El Carmen de Chucurí, Colombia",earthquake,,26.2,,2.0,reviewed,us,us
+1990-01-10T02:57:50.590Z,5.65,-75.784,61.5,5.0,mb,,,,1.2,us,usp000442c,2014-11-07T00:45:31.205Z,"6 km NE of Jardín, Colombia",earthquake,,5.8,,24.0,reviewed,us,us
+1990-01-14T00:25:32.080Z,6.316,-74.248,238.2,4.5,mb,,,,1.1,us,usp000447z,2014-11-07T00:45:32.721Z,"25 km SE of Puerto Berrío, Colombia",earthquake,,10.0,,4.0,reviewed,us,us
+1990-04-13T15:25:04.170Z,3.858,-76.298,164.1,4.6,mb,,,,1.3,us,usp00047vz,2014-11-07T00:46:09.392Z,"4 km S of Guadalajara de Buga, Colombia",earthquake,,6.4,,7.0,reviewed,us,us
+1990-08-20T18:29:48.530Z,6.817,-76.84,41.2,4.6,mb,,,,1.2,us,usp0004dpw,2014-11-07T00:46:58.402Z,"18 km S of Murindó, Colombia",earthquake,,,,8.0,reviewed,us,us
+1990-09-10T05:25:21.420Z,3.853,-73.945,31.3,4.4,mb,,,,1.1,us,usp0004ehj,2014-11-07T00:47:06.310Z,"13 km WNW of Cubarral, Colombia",earthquake,,7.9,,7.0,reviewed,us,us
+1990-10-23T09:13:04.240Z,3.12,-75.282,33.0,4.2,mb,,,,1.5,us,usp0004g2g,2014-11-07T00:47:17.971Z,"12 km SSW of Aipe, Colombia",earthquake,,,,2.0,reviewed,us,us
+1990-11-23T22:35:34.710Z,4.707,-75.574,144.6,6.1,mw,,,,0.9,us,usp0004ha4,2022-04-28T19:33:50.127Z,"7 km N of Salento, Colombia",earthquake,,,,,reviewed,us,nc
+1991-01-01T23:19:20.050Z,4.417,-76.416,97.4,3.5,md,,,,0.4,us,usp0004k2z,2014-11-07T00:47:44.115Z,"22 km WSW of El Dovio, Colombia",earthquake,,49.9,,,reviewed,us,uvc
+1991-01-01T23:21:03.570Z,3.588,-76.354,10.0,2.6,md,,,,0.3,us,usp0004k30,2014-11-07T00:47:44.119Z,"7 km NW of Palmira, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-02T01:27:05.340Z,4.278,-76.205,33.0,3.1,md,,,,0.3,us,usp0004k34,2014-11-07T00:47:44.141Z,"7 km SSW of Bolívar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-02T14:38:00.770Z,4.228,-77.01,33.0,3.1,md,,,,0.4,us,usp0004k3w,2014-11-07T00:47:44.298Z,"38 km N of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-02T17:21:07.220Z,4.233,-75.808,10.0,4.2,md,,,,0.8,us,usp0004k42,2014-11-07T00:47:44.443Z,"10 km SSW of Génova, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-02T19:49:13.190Z,4.039,-76.336,110.0,2.8,md,,,,0.2,us,usp0004k45,2014-11-07T00:47:44.463Z,"12 km WNW of San Pedro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-02T21:17:39.030Z,3.84,-75.951,10.0,2.7,md,,,,0.4,us,usp0004k48,2014-11-07T00:47:44.476Z,"15 km NNE of La Cumbre, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-03T02:39:10.840Z,3.915,-76.056,33.0,2.6,md,,,,0.7,us,usp0004k4t,2014-11-07T00:47:44.720Z,"21 km ESE of San Pedro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-03T05:27:47.650Z,6.665,-76.347,33.0,4.7,md,,,,0.4,us,usp0004k4y,2014-11-07T00:47:44.742Z,"26 km WSW of Frontino, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-03T11:31:30.020Z,4.613,-76.928,33.0,3.1,md,,,,0.2,us,usp0004k5e,2014-11-07T00:47:44.865Z,"31 km W of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-03T17:47:01.160Z,3.732,-76.917,33.0,2.8,md,,,,0.3,us,usp0004k5w,2014-11-07T00:47:45.524Z,"18 km NNE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-03T20:12:36.470Z,4.652,-76.055,110.0,3.8,md,,,,0.6,us,usp0004k63,2014-11-07T00:47:45.603Z,"5 km NNE of Toro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-04T12:29:34.850Z,4.171,-76.13,33.0,3.4,md,,,,0.7,us,usp0004k75,2014-11-07T00:47:45.835Z,"4 km E of Andalucía, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-04T22:47:58.740Z,3.674,-75.233,33.0,3.8,md,,,,0.5,us,usp0004k7g,2014-11-07T00:47:46.049Z,"14 km SSW of Coyaima, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-05T21:53:59.040Z,4.439,-76.728,33.0,2.6,md,,,,1.1,us,usp0004k93,2014-11-07T00:47:46.827Z,Colombia,earthquake,,,,,reviewed,us,uvc
+1991-01-06T05:50:15.080Z,3.855,-77.067,33.0,2.8,md,,,,0.3,us,usp0004k9h,2014-11-07T00:47:46.933Z,"4 km SW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-06T17:40:28.870Z,4.234,-76.38,89.5,3.3,md,,,,0.5,us,usp0004kah,2014-11-07T00:47:47.246Z,"7 km WNW of Trujillo, Colombia",earthquake,,38.0,,,reviewed,us,uvc
+1991-01-07T09:45:28.750Z,4.951,-76.21,100.0,3.1,md,,,,0.3,us,usp0004kbn,2014-11-07T00:47:47.774Z,"6 km NNE of San José del Palmar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-08T20:16:35.810Z,3.102,-76.725,10.0,2.7,md,,,,0.9,us,usp0004kdr,2014-11-07T00:47:47.947Z,"13 km NW of Buenos Aires, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-08T23:43:35.070Z,3.685,-76.969,33.0,3.4,md,,,,0.7,us,usp0004kdz,2014-11-07T00:47:48.056Z,"11 km NNE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-09T18:23:06.130Z,3.976,-76.26,94.6,3.5,md,,,,0.4,us,usp0004ket,2014-11-07T00:47:48.803Z,"4 km WSW of San Pedro, Colombia",earthquake,,34.8,,,reviewed,us,uvc
+1991-01-10T02:18:52.860Z,4.575,-76.31,118.0,3.8,md,,,,0.4,us,usp0004kfb,2014-11-07T00:47:48.857Z,"11 km NW of El Dovio, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-10T10:20:51.040Z,3.847,-76.235,94.4,3.1,md,,,,0.4,us,usp0004kfs,2014-11-07T00:47:48.959Z,"9 km SE of Guadalajara de Buga, Colombia",earthquake,,40.3,,,reviewed,us,uvc
+1991-01-10T19:05:53.420Z,4.467,-76.489,33.0,2.9,md,,,,0.5,us,usp0004kg6,2014-11-07T00:47:49.007Z,"26 km SE of Sipí, Colombia",earthquake,,,,,reviewed,us,isk
+1991-01-10T22:59:39.140Z,3.765,-76.579,33.0,2.9,md,,,,1.3,us,usp0004kgk,2014-11-07T00:47:49.038Z,"8 km SW of Restrepo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-11T08:26:47.740Z,4.818,-76.131,110.0,3.5,md,,,,0.5,us,usp0004khd,2014-11-07T00:47:49.106Z,"10 km N of Argelia, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-12T14:14:13.270Z,3.75,-76.619,33.0,3.1,md,,,,0.9,us,usp0004kk4,2014-11-07T00:47:49.552Z,"12 km NE of Dagua, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-13T00:13:25.580Z,4.031,-76.753,80.6,2.8,md,,,,0.2,us,usp0004kkm,2014-11-07T00:47:49.620Z,"31 km WNW of Darien, Colombia",earthquake,,38.2,,,reviewed,us,uvc
+1991-01-13T08:19:08.760Z,4.672,-76.859,33.0,2.7,md,,,,0.4,us,usp0004km8,2014-11-07T00:47:49.920Z,"23 km W of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-13T11:31:15.510Z,4.346,-75.795,120.0,4.5,md,,,,1.0,us,usp0004kmg,2014-11-07T00:47:49.954Z,"3 km ENE of Caicedonia, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-13T17:36:19.170Z,4.214,-76.869,33.0,2.6,md,,,,0.7,us,usp0004kmz,2014-11-07T00:47:50.017Z,"41 km NNE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-13T20:18:21.380Z,4.946,-76.216,110.0,3.5,md,,,,0.6,us,usp0004kn5,2014-11-07T00:47:50.038Z,"5 km NNE of San José del Palmar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-13T23:17:58.710Z,4.938,-76.811,26.0,3.4,md,,,,0.5,us,usp0004knd,2014-11-07T00:47:50.055Z,"22 km W of Nóvita, Colombia",earthquake,,8.3,,,reviewed,us,uvc
+1991-01-14T15:53:14.900Z,3.546,-75.802,33.0,3.1,md,,,,1.0,us,usp0004kpt,2014-11-07T00:47:50.179Z,"17 km W of Rioblanco, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-14T23:44:37.690Z,4.166,-76.912,33.0,2.8,md,,,,0.5,us,usp0004kq8,2014-11-07T00:47:50.230Z,"34 km NNE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-17T01:17:31.000Z,4.2,-76.58,110.0,3.3,md,,,,0.5,us,usp0004ksm,2014-11-07T00:47:50.569Z,"28 km W of Trujillo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-17T01:25:59.560Z,4.017,-76.226,30.0,2.7,md,,,,0.6,us,usp0004ksn,2014-11-07T00:47:50.571Z,"2 km N of San Pedro, Colombia",earthquake,,9.0,,,reviewed,us,uvc
+1991-01-17T13:55:52.350Z,4.443,-76.29,110.0,3.3,md,,,,0.7,us,usp0004kt5,2014-11-07T00:47:50.609Z,"9 km SW of El Dovio, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-18T13:20:22.880Z,3.655,-77.036,76.9,2.5,md,,,,0.2,us,usp0004kup,2014-11-07T00:47:50.791Z,"8 km NNW of Buenaventura, Colombia",earthquake,,41.8,,,reviewed,us,uvc
+1991-01-19T03:08:07.230Z,4.764,-76.146,110.0,3.3,md,,,,0.4,us,usp0004kve,2014-11-07T00:47:50.909Z,"5 km NNW of Argelia, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-19T12:19:30.680Z,5.187,-76.515,90.0,3.7,md,,,,0.5,us,usp0004kw7,2014-11-07T00:47:50.970Z,"10 km SSE of Tadó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-19T21:19:41.510Z,4.844,-76.094,90.0,2.9,md,,,,0.8,us,usp0004kx2,2014-11-07T00:47:51.037Z,"9 km SW of El Águila, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-21T03:24:43.870Z,3.86,-77.021,33.0,2.9,md,,,,0.3,us,usp0004kza,2014-11-07T00:47:51.735Z,"2 km SSE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-21T06:29:40.390Z,3.267,-76.799,18.8,2.8,md,,,,0.5,us,usp0004kzj,2014-11-07T00:47:51.758Z,"29 km W of Jamundí, Colombia",earthquake,,14.9,,,reviewed,us,uvc
+1991-01-22T05:17:01.900Z,4.754,-76.912,33.0,2.8,md,,,,0.5,us,usp0004m10,2014-11-07T00:47:51.937Z,"31 km WNW of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-23T01:05:06.730Z,4.712,-76.23,117.3,4.9,mb,,,,1.1,us,usp0004m1w,2014-11-07T00:47:52.157Z,"5 km S of El Cairo, Colombia",earthquake,,3.5,,46.0,reviewed,us,us
+1991-01-23T02:27:31.730Z,4.315,-76.976,33.0,2.6,md,,,,0.3,us,usp0004m20,2014-11-07T00:47:52.226Z,"43 km E of Santa Genoveva de Docordó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-23T16:35:34.850Z,4.785,-76.19,110.0,3.7,md,,,,0.4,us,usp0004m2p,2014-11-07T00:47:52.292Z,"4 km NE of El Cairo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-23T17:58:59.620Z,3.785,-76.722,38.7,3.0,md,,,,0.4,us,usp0004m2s,2014-11-07T00:47:52.296Z,"14 km NNW of Dagua, Colombia",earthquake,,18.1,,,reviewed,us,uvc
+1991-01-24T03:52:02.240Z,4.351,-76.641,62.5,3.0,md,,,,0.6,us,usp0004m34,2014-11-07T00:47:52.318Z,"33 km S of Sipí, Colombia",earthquake,,36.7,,,reviewed,us,uvc
+1991-01-24T07:54:09.750Z,3.23,-76.57,48.3,3.0,md,,,,0.4,us,usp0004m3b,2014-11-07T00:47:52.329Z,Colombia,earthquake,,23.0,,,reviewed,us,uvc
+1991-01-24T09:45:14.740Z,4.053,-77.314,33.0,2.9,md,,,,0.4,us,usp0004m3g,2014-11-07T00:47:52.345Z,"23 km SSE of Santa Genoveva de Docordó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-24T21:33:17.250Z,4.661,-76.099,110.0,2.8,md,,,,0.9,us,usp0004m3x,2014-11-07T00:47:52.386Z,"5 km NNW of Toro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-25T00:09:55.820Z,4.784,-76.077,90.0,2.9,md,,,,0.6,us,usp0004m41,2014-11-07T00:47:52.394Z,"8 km NE of Argelia, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-25T17:39:14.140Z,4.033,-76.021,55.8,2.8,md,,,,0.4,us,usp0004m4t,2014-11-07T00:47:52.799Z,"20 km ESE of Tuluá, Colombia",earthquake,,37.7,,,reviewed,us,uvc
+1991-01-25T19:24:24.780Z,4.665,-76.778,33.0,2.6,md,,,,0.6,us,usp0004m52,2014-11-07T00:47:52.836Z,"14 km W of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-26T07:15:13.280Z,5.01,-76.092,110.0,3.1,md,,,,0.4,us,usp0004m5p,2014-11-07T00:47:52.908Z,"9 km W of La Celia, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-27T14:25:11.180Z,3.077,-75.365,33.0,3.6,md,,,,0.8,us,usp0004m76,2014-11-07T00:47:53.219Z,"18 km NNW of Neiva, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-28T05:32:32.740Z,3.731,-77.213,33.0,2.5,md,,,,0.2,us,usp0004m8e,2014-11-07T00:47:53.318Z,"26 km SW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-28T21:56:42.470Z,3.953,-76.321,110.0,2.5,md,,,,0.5,us,usp0004m9t,2014-11-07T00:47:53.492Z,"6 km NNW of Guadalajara de Buga, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-29T05:17:52.560Z,4.505,-76.248,110.0,2.7,md,,,,0.9,us,usp0004ma1,2014-11-07T00:47:53.525Z,"1 km WSW of El Dovio, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-30T05:51:06.610Z,5.094,-77.33,33.0,3.6,mb,,,,0.8,us,usp0004mbd,2014-11-07T00:47:53.715Z,"16 km NNE of Pizarro, Colombia",earthquake,,,,1.0,reviewed,us,us
+1991-01-31T00:05:09.190Z,4.951,-76.242,110.0,3.2,md,,,,0.6,us,usp0004mcc,2014-11-07T00:47:53.819Z,"6 km N of San José del Palmar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-01-31T04:53:42.080Z,4.543,-76.78,33.0,2.7,md,,,,0.3,us,usp0004mcr,2014-11-07T00:47:53.860Z,"19 km SW of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-02-14T07:34:59.990Z,5.015,-76.266,103.8,4.8,mb,,,,1.0,us,usp0004mx9,2014-11-07T00:47:59.892Z,"13 km NNW of San José del Palmar, Colombia",earthquake,,5.6,,39.0,reviewed,us,us
+1991-02-14T07:56:41.430Z,4.683,-75.997,111.5,4.5,mb,,,,1.0,us,usp0004mxd,2014-11-07T00:47:59.904Z,"11 km SW of Cartago, Colombia",earthquake,,6.6,,7.0,reviewed,us,us
+1991-03-10T12:28:27.040Z,4.613,-76.685,90.0,5.0,mb,,,,0.9,us,usp0004nwc,2014-11-07T00:48:11.058Z,"6 km SW of Sipí, Colombia",earthquake,,3.7,,52.0,reviewed,us,us
+1991-03-15T12:33:57.930Z,6.717,-76.866,27.2,4.5,mb,,,,1.4,us,usp0004p31,2014-11-07T00:48:12.186Z,"14 km NNE of Vigía del Fuerte, Colombia",earthquake,,10.2,,3.0,reviewed,us,us
+1991-03-19T10:56:17.180Z,4.643,-75.759,151.6,4.8,mb,,,,1.0,us,usp0004p88,2014-11-07T00:48:13.044Z,"2 km N of Quimbaya, Colombia",earthquake,,,,48.0,reviewed,us,us
+1991-03-25T18:36:18.460Z,3.882,-73.729,102.6,3.4,mb,,,,1.4,us,usp0004ph1,2014-11-07T00:48:14.041Z,"4 km E of Guamal, Colombia",earthquake,,15.0,,1.0,reviewed,us,us
+1991-08-01T14:51:58.020Z,4.033,-76.283,10.0,2.6,md,,,,0.8,us,usp0004uvy,2014-11-07T00:49:01.583Z,"7 km NW of San Pedro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-02T19:53:04.660Z,3.665,-76.501,20.9,2.5,md,,,,0.7,us,usp0004ux8,2014-11-07T00:49:02.182Z,"7 km WSW of Vijes, Colombia",earthquake,,11.6,,,reviewed,us,uvc
+1991-08-05T21:00:22.370Z,3.892,-76.184,88.3,3.3,md,,,,0.4,us,usp0004v15,2014-11-07T00:49:03.327Z,"12 km SSE of San Pedro, Colombia",earthquake,,30.2,,,reviewed,us,uvc
+1991-08-13T15:58:48.620Z,6.794,-76.371,33.0,4.5,mb,,,,1.6,us,usp0004va9,2014-11-07T00:49:04.985Z,"24 km WSW of Uramita, Colombia",earthquake,,,,3.0,reviewed,us,us
+1991-08-14T07:41:43.620Z,3.968,-75.67,31.7,3.4,md,,,,0.6,us,usp0004vb6,2014-11-07T00:49:05.092Z,"8 km WSW of Roncesvalles, Colombia",earthquake,,9.4,,,reviewed,us,uvc
+1991-08-17T07:18:14.670Z,4.17,-77.011,33.0,2.6,md,,,,0.9,us,usp0004vg0,2014-11-07T00:49:06.291Z,"32 km N of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-20T06:23:41.340Z,3.808,-77.023,32.2,3.2,md,,,,0.5,us,usp0004vmc,2014-11-07T00:49:06.901Z,"8 km S of Buenaventura, Colombia",earthquake,,14.8,,,reviewed,us,uvc
+1991-08-23T16:26:18.720Z,4.099,-76.147,33.0,2.7,md,,,,0.5,us,usp0004vrq,2014-11-07T00:49:07.345Z,"5 km ENE of Tuluá, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-24T04:51:01.600Z,3.558,-75.731,33.0,2.8,md,,,,0.9,us,usp0004vsp,2014-11-07T00:49:07.431Z,"10 km WNW of Rioblanco, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-24T17:08:07.990Z,4.4,-76.323,33.0,2.6,md,,,,0.2,us,usp0004vt9,2014-11-07T00:49:07.524Z,"15 km SW of El Dovio, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-25T16:33:54.460Z,4.007,-77.27,33.0,2.5,md,,,,1.5,us,usp0004vv5,2014-11-07T00:49:07.723Z,"29 km SSE of Santa Genoveva de Docordó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-25T21:58:57.890Z,4.342,-76.195,33.0,2.8,md,,,,0.6,us,usp0004vvd,2014-11-07T00:49:07.738Z,"1 km WNW of Bolívar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-26T10:44:28.380Z,3.794,-76.941,33.0,2.6,md,,,,0.6,us,usp0004vw6,2014-11-07T00:49:07.829Z,"13 km SE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-26T12:41:09.420Z,4.272,-76.918,33.0,2.9,md,,,,1.2,us,usp0004vwb,2014-11-07T00:49:07.838Z,"45 km NNE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-27T01:10:35.130Z,3.83,-76.19,96.5,2.6,md,,,,0.6,us,usp0004vx5,2014-11-07T00:49:08.004Z,"14 km ESE of Guadalajara de Buga, Colombia",earthquake,,57.2,,,reviewed,us,uvc
+1991-08-27T22:05:48.250Z,3.755,-76.942,33.0,2.5,md,,,,0.1,us,usp0004vy9,2014-11-07T00:49:08.121Z,"17 km SE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-28T02:03:00.370Z,4.756,-77.147,33.0,3.1,md,,,,0.6,us,usp0004vyj,2014-11-07T00:49:08.150Z,"32 km SE of Pizarro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-31T05:12:47.240Z,3.898,-76.261,98.7,3.9,md,,,,0.5,us,usp0004w2m,2014-11-07T00:49:09.142Z,"4 km E of Guadalajara de Buga, Colombia",earthquake,,48.3,,,reviewed,us,uvc
+1991-08-31T07:22:27.590Z,4.16,-77.105,33.0,3.7,md,,,,0.9,us,usp0004w2n,2014-11-07T00:49:09.143Z,"30 km ESE of Santa Genoveva de Docordó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-31T07:59:47.670Z,3.874,-76.219,114.4,3.8,md,,,,0.5,us,usp0004w2q,2014-11-07T00:49:09.147Z,"9 km ESE of Guadalajara de Buga, Colombia",earthquake,,59.8,,,reviewed,us,uvc
+1991-08-31T10:57:43.550Z,3.846,-76.975,33.0,2.5,md,,,,0.5,us,usp0004w2u,2014-11-07T00:49:09.152Z,"7 km ESE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-31T12:45:37.090Z,4.145,-76.161,33.0,3.0,md,,,,0.8,us,usp0004w2w,2014-11-07T00:49:09.156Z,"2 km SSE of Andalucía, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-08-31T22:39:52.310Z,3.616,-75.823,33.0,3.3,md,,,,0.5,us,usp0004w3h,2014-11-07T00:49:09.209Z,"21 km WNW of Rioblanco, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-01T00:07:27.620Z,3.802,-76.964,33.0,2.6,md,,,,0.4,us,usp0004w3q,2014-11-07T00:49:10.069Z,"11 km SE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-02T04:16:45.100Z,4.043,-76.306,110.0,2.7,md,,,,0.4,us,usp0004w55,2014-11-07T00:49:11.907Z,"10 km WNW of San Pedro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-02T23:55:39.460Z,4.058,-77.144,33.0,2.7,md,,,,0.3,us,usp0004w68,2014-11-07T00:49:12.563Z,"23 km NNW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-03T01:56:10.030Z,4.441,-75.75,110.0,2.9,md,,,,0.3,us,usp0004w6b,2014-11-07T00:49:12.572Z,"4 km ESE of La Tebaida, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-04T04:32:29.860Z,4.354,-76.302,10.0,4.6,md,,,,0.8,us,usp0004w7u,2014-11-07T00:49:13.244Z,"13 km W of Bolívar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-04T07:57:21.720Z,4.47,-76.118,33.0,2.7,md,,,,0.5,us,usp0004w7z,2014-11-07T00:49:13.258Z,"7 km SSW of La Unión, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-05T22:53:13.970Z,4.707,-76.96,33.0,2.7,md,,,,0.9,us,usp0004w9u,2014-11-07T00:49:13.768Z,"35 km W of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-06T14:52:27.310Z,4.573,-76.685,33.0,2.8,md,,,,0.5,us,usp0004war,2014-11-07T00:49:13.896Z,"10 km SSW of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-07T17:45:04.420Z,3.701,-77.048,33.0,2.6,md,,,,0.2,us,usp0004wce,2014-11-07T00:49:14.191Z,"14 km NNW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-08T08:18:04.220Z,3.7,-76.967,33.0,2.7,md,,,,0.3,us,usp0004wda,2014-11-07T00:49:14.298Z,"13 km NNE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-09T03:16:42.870Z,4.757,-76.802,33.0,3.9,md,,,,0.6,us,usp0004we8,2014-11-07T00:49:14.449Z,"20 km WNW of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-13T17:33:58.190Z,4.913,-76.191,110.0,3.1,md,,,,0.7,us,usp0004wkf,2014-11-07T00:49:15.009Z,"5 km ENE of San José del Palmar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-15T07:18:50.490Z,3.919,-76.325,100.0,2.9,md,,,,0.3,us,usp0004wnn,2014-11-07T00:49:15.268Z,"3 km WNW of Guadalajara de Buga, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-16T03:31:12.010Z,4.12,-77.043,33.0,3.2,md,,,,0.5,us,usp0004wpk,2014-11-07T00:49:15.397Z,"26 km N of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-16T07:57:24.280Z,4.886,-76.204,100.0,3.1,md,,,,0.3,us,usp0004wpu,2014-11-07T00:49:15.432Z,"3 km ESE of San José del Palmar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-16T17:03:37.750Z,3.974,-76.091,33.0,2.7,md,,,,0.4,us,usp0004wq2,2014-11-07T00:49:15.466Z,"15 km E of San Pedro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-16T21:28:58.010Z,4.426,-76.436,110.0,3.0,md,,,,0.6,us,usp0004wqa,2014-11-07T00:49:15.493Z,"23 km WSW of El Dovio, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-18T10:21:06.560Z,3.976,-76.436,110.0,3.0,md,,,,0.2,us,usp0004wry,2014-11-07T00:49:15.763Z,"7 km NE of Darien, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-18T10:30:10.820Z,3.808,-76.977,33.0,2.8,md,,,,0.3,us,usp0004wrz,2014-11-07T00:49:15.765Z,"9 km SE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-19T00:09:19.250Z,3.775,-76.978,33.0,3.1,md,,,,0.2,us,usp0004wsq,2014-11-07T00:49:15.822Z,"13 km SSE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-19T04:20:09.240Z,3.704,-77.022,90.0,2.5,md,,,,0.3,us,usp0004wsx,2014-11-07T00:49:15.877Z,"13 km N of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-19T05:00:34.180Z,4.233,-76.963,33.0,2.8,md,,,,0.5,us,usp0004wt0,2014-11-07T00:49:15.893Z,"39 km N of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-19T10:50:37.170Z,4.308,-76.928,33.0,3.5,md,,,,0.9,us,usp0004wta,2014-11-07T00:49:15.914Z,"48 km NNE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-20T10:59:45.700Z,4.372,-76.161,33.0,3.6,md,,,,1.2,us,usp0004wu5,2014-11-07T00:49:15.977Z,"4 km NE of Bolívar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-20T22:34:03.850Z,3.79,-77.023,31.6,4.1,md,,,,0.5,us,usp0004wuz,2014-11-07T00:49:16.064Z,"10 km S of Buenaventura, Colombia",earthquake,,10.9,,,reviewed,us,uvc
+1991-09-21T06:30:02.330Z,3.722,-76.938,33.0,3.0,md,,,,0.2,us,usp0004wv9,2014-11-07T00:49:16.087Z,"16 km NNE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-21T17:16:54.830Z,4.219,-76.156,33.0,3.4,md,,,,1.2,us,usp0004ww8,2014-11-07T00:49:16.717Z,"0 km N of Bugalagrande, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-22T00:11:21.610Z,3.593,-76.201,110.0,2.7,md,,,,0.3,us,usp0004wwp,2014-11-07T00:49:16.789Z,"12 km ENE of Palmira, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-22T19:31:47.880Z,3.994,-76.129,33.0,2.8,md,,,,0.6,us,usp0004wxt,2014-11-07T00:49:16.900Z,"11 km E of San Pedro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-23T06:54:26.940Z,4.504,-76.827,87.9,3.5,md,,,,0.6,us,usp0004wyd,2014-11-07T00:49:16.966Z,"26 km SW of Sipí, Colombia",earthquake,,53.5,,,reviewed,us,uvc
+1991-09-23T08:09:33.660Z,4.208,-76.967,33.0,2.7,md,,,,0.4,us,usp0004wyg,2014-11-07T00:49:16.980Z,"36 km N of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-23T08:28:21.360Z,3.43,-74.123,33.0,4.0,md,,,,0.9,us,usp0004wyk,2014-11-07T00:49:16.987Z,"10 km WNW of Mesetas, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-23T12:38:30.140Z,3.83,-76.22,93.6,3.2,md,,,,0.6,us,usp0004wyp,2014-11-07T00:49:16.997Z,"11 km SE of Guadalajara de Buga, Colombia",earthquake,,49.0,,,reviewed,us,uvc
+1991-09-23T15:40:49.830Z,3.419,-73.824,33.0,4.0,md,,,,0.6,us,usp0004wyw,2014-11-07T00:49:17.010Z,"7 km NE of San Juan de Arama, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-23T19:23:49.380Z,4.717,-76.153,100.0,3.0,md,,,,0.7,us,usp0004wz0,2014-11-07T00:49:17.020Z,"3 km W of Argelia, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-24T04:33:07.170Z,3.946,-76.963,33.0,2.6,md,,,,0.4,us,usp0004wza,2014-11-07T00:49:17.039Z,"10 km NE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-24T08:11:44.400Z,3.753,-76.195,54.5,3.2,md,,,,0.8,us,usp0004wzk,2014-11-07T00:49:17.076Z,"8 km ENE of Ginebra, Colombia",earthquake,,32.6,,,reviewed,us,uvc
+1991-09-24T10:45:05.130Z,4.635,-76.109,100.0,2.8,md,,,,0.7,us,usp0004wzr,2014-11-07T00:49:17.084Z,"4 km NW of Toro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-25T04:15:38.460Z,3.945,-76.327,97.5,3.2,md,,,,0.3,us,usp0004x0p,2014-11-07T00:49:17.316Z,"5 km NNW of Guadalajara de Buga, Colombia",earthquake,,47.9,,,reviewed,us,uvc
+1991-09-25T22:39:02.280Z,4.299,-77.081,33.0,2.5,md,,,,0.8,us,usp0004x1x,2014-11-07T00:49:17.460Z,"31 km E of Santa Genoveva de Docordó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-27T07:39:33.820Z,3.821,-76.967,33.0,2.5,md,,,,0.1,us,usp0004x3s,2014-11-07T00:49:17.624Z,"9 km SE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-28T01:32:07.050Z,3.939,-76.923,33.0,3.2,md,,,,0.3,us,usp0004x50,2014-11-07T00:49:17.903Z,"13 km ENE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-28T18:40:22.750Z,4.527,-77.22,33.0,4.0,md,,,,0.8,us,usp0004x5w,2014-11-07T00:49:17.971Z,"33 km NNE of Santa Genoveva de Docordó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-29T21:53:24.150Z,4.308,-77.066,33.0,3.0,md,,,,1.5,us,usp0004x7c,2014-11-07T00:49:18.140Z,"33 km E of Santa Genoveva de Docordó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-30T05:09:47.190Z,4.557,-76.724,33.0,3.7,md,,,,0.7,us,usp0004x7q,2014-11-07T00:49:18.254Z,"13 km SW of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-09-30T13:16:03.750Z,4.813,-76.235,110.0,3.4,md,,,,0.6,us,usp0004x83,2014-11-07T00:49:18.307Z,"5 km NNW of El Cairo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-02T01:23:51.710Z,5.136,-77.228,10.0,3.8,md,,,,0.7,us,usp0004x9p,2014-11-07T00:49:20.405Z,"25 km NE of Pizarro, Colombia",earthquake,,,,,reviewed,us,upa
+1991-10-02T09:02:37.560Z,4.66,-76.33,110.0,3.8,md,,,,0.5,us,usp0004x9y,2014-11-07T00:49:20.561Z,"16 km SW of El Cairo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-04T04:02:45.730Z,3.685,-74.847,10.0,3.5,md,,,,1.1,us,usp0004xcc,2014-11-07T00:49:21.537Z,"11 km SE of Prado, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-04T08:52:59.400Z,3.377,-76.771,33.0,3.3,md,,,,1.2,us,usp0004xcn,2014-11-07T00:49:21.575Z,"28 km WSW of Cali, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-04T20:45:50.090Z,3.055,-76.456,151.5,4.7,mb,,,,0.9,us,usp0004xd4,2014-11-07T00:49:21.649Z,"5 km WNW of Caloto, Colombia",earthquake,,3.0,,7.0,reviewed,us,us
+1991-10-05T23:03:03.120Z,3.826,-77.042,33.0,3.0,md,,,,0.4,us,usp0004xeu,2014-11-07T00:49:22.067Z,"6 km SSW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-06T09:15:22.010Z,4.187,-77.02,33.0,2.7,md,,,,0.5,us,usp0004xfc,2014-11-07T00:49:22.263Z,"33 km N of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-06T09:19:51.040Z,3.835,-76.005,110.0,3.0,md,,,,0.3,us,usp0004xfd,2014-11-07T00:49:22.265Z,"12 km N of La Cumbre, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-07T06:27:00.060Z,3.754,-76.981,33.0,3.0,md,,,,0.4,us,usp0004xgt,2014-11-07T00:49:22.607Z,"15 km SSE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-07T08:30:14.210Z,3.989,-77.288,33.0,3.9,md,,,,0.7,us,usp0004xgy,2014-11-07T00:49:22.624Z,"30 km WNW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-07T08:39:37.440Z,3.556,-76.659,33.0,3.4,md,,,,0.8,us,usp0004xgz,2014-11-07T00:49:22.627Z,"11 km SSE of Dagua, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-09T17:17:43.610Z,3.811,-76.943,33.0,2.7,md,,,,0.7,us,usp0004xkg,2014-11-07T00:49:23.049Z,"12 km SE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-10T11:05:11.840Z,3.424,-76.459,33.0,3.1,md,,,,0.2,us,usp0004xmk,2014-11-07T00:49:23.189Z,"7 km ESE of Cali, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-10T20:46:32.940Z,3.841,-76.093,33.0,2.7,md,,,,1.5,us,usp0004xn2,2014-11-07T00:49:23.235Z,"15 km NNW of La Cumbre, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-11T11:11:48.100Z,3.257,-77.118,80.0,3.2,md,,,,0.4,us,usp0004xpc,2014-11-07T00:49:23.420Z,"38 km SSW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-13T15:33:00.210Z,4.04,-77.04,33.0,3.3,md,,,,0.5,us,usp0004xsb,2014-11-07T00:49:23.738Z,near the west coast of Colombia,earthquake,,,,,reviewed,us,uvc
+1991-10-14T02:49:37.590Z,3.867,-76.773,33.0,3.1,md,,,,1.1,us,usp0004xsw,2014-11-07T00:49:23.792Z,"25 km NNW of Dagua, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-14T15:07:18.770Z,4.199,-76.225,110.0,3.6,md,,,,0.6,us,usp0004xtm,2014-11-07T00:49:23.887Z,"7 km WNW of Andalucía, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-14T21:59:34.620Z,4.221,-76.94,33.0,3.1,md,,,,0.9,us,usp0004xua,2014-11-07T00:49:24.034Z,"39 km NNE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-15T15:51:52.520Z,3.909,-77.006,33.0,2.5,md,,,,0.1,us,usp0004xvc,2014-11-07T00:49:24.138Z,"4 km NE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-16T16:40:11.370Z,4.263,-76.332,110.0,3.3,md,,,,0.8,us,usp0004xws,2014-11-07T00:49:24.574Z,"5 km NNW of Trujillo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-16T17:18:57.250Z,3.84,-77.006,33.0,3.5,md,,,,0.6,us,usp0004xwu,2014-11-07T00:49:24.578Z,"5 km SSE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-16T17:56:45.770Z,3.929,-76.959,33.0,2.7,md,,,,0.2,us,usp0004xwy,2014-11-07T00:49:24.590Z,"9 km NE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-18T04:06:39.230Z,3.752,-76.304,100.0,2.7,md,,,,0.2,us,usp0004xyw,2014-11-07T00:49:25.096Z,"3 km ESE of Guacarí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-18T08:13:03.580Z,3.812,-76.089,110.0,2.7,md,,,,0.5,us,usp0004xz3,2014-11-07T00:49:25.107Z,"12 km NW of La Cumbre, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-18T14:55:39.030Z,5.035,-76.096,90.0,3.9,md,,,,0.5,us,usp0004xzm,2014-11-07T00:49:25.185Z,"10 km WNW of La Celia, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-18T15:46:10.150Z,3.673,-77.026,10.0,3.2,md,,,,0.6,us,usp0004xzn,2014-11-07T00:49:25.186Z,"10 km NNW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-19T03:36:53.040Z,3.793,-76.875,100.0,2.8,md,,,,0.1,us,usp0004y0a,2014-11-07T00:49:25.309Z,"19 km ESE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-20T05:07:18.070Z,3.806,-76.993,33.0,2.6,md,,,,0.2,us,usp0004y2d,2014-11-07T00:49:25.828Z,"9 km SSE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-21T05:50:28.020Z,3.792,-76.001,100.0,3.0,md,,,,0.3,us,usp0004y3t,2014-11-07T00:49:25.944Z,"7 km NNE of La Cumbre, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-21T07:24:34.040Z,3.049,-76.285,110.0,3.0,md,,,,0.1,us,usp0004y40,2014-11-07T00:49:25.960Z,"10 km N of Toribío, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-21T08:32:20.300Z,3.802,-77.0,33.0,2.5,md,,,,0.1,us,usp0004y43,2014-11-07T00:49:25.964Z,"9 km SSE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-21T15:02:14.940Z,4.831,-76.412,70.0,3.4,md,,,,0.8,us,usp0004y4h,2014-11-07T00:49:25.992Z,Colombia,earthquake,,,,,reviewed,us,uvc
+1991-10-22T22:07:04.050Z,4.982,-76.49,90.0,3.0,md,,,,0.1,us,usp0004y6r,2014-11-07T00:49:26.841Z,"13 km ENE of Nóvita, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-23T01:13:08.020Z,3.996,-76.735,70.0,2.6,md,,,,0.4,us,usp0004y6v,2014-11-07T00:49:26.850Z,"28 km WNW of Darien, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-23T02:46:52.840Z,4.269,-76.786,75.0,2.6,md,,,,0.4,us,usp0004y6z,2014-11-07T00:49:26.855Z,"45 km SSW of Sipí, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-23T04:21:32.380Z,4.873,-76.693,90.0,2.9,md,,,,0.4,us,usp0004y73,2014-11-07T00:49:26.868Z,"13 km SW of Nóvita, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-24T09:36:55.000Z,4.53,-77.253,90.0,2.9,md,,,,0.2,us,usp0004y9m,2014-11-07T00:49:27.107Z,"32 km NNE of Santa Genoveva de Docordó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-24T15:00:03.500Z,5.058,-76.479,100.0,4.1,md,,,,0.6,us,usp0004ya7,2014-11-07T00:49:27.146Z,"18 km NE of Nóvita, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-24T22:58:23.730Z,4.341,-76.43,50.0,2.9,md,,,,0.7,us,usp0004yau,2014-11-07T00:49:27.205Z,"18 km NW of Trujillo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-25T07:33:58.550Z,3.895,-76.078,33.0,2.8,md,,,,1.0,us,usp0004yb7,2014-11-07T00:49:27.392Z,"20 km ESE of San Pedro, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-25T18:40:31.670Z,4.23,-76.781,75.0,3.9,md,,,,0.7,us,usp0004yc3,2014-11-07T00:49:27.541Z,"46 km NW of Darien, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-26T13:37:02.320Z,3.395,-76.83,90.0,2.9,md,,,,0.4,us,usp0004ydp,2014-11-07T00:49:27.724Z,"28 km SE of Buenaventura, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-26T14:24:54.090Z,3.855,-76.121,33.0,2.7,md,,,,1.4,us,usp0004ydr,2014-11-07T00:49:27.727Z,"18 km NW of La Cumbre, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-26T17:18:05.400Z,4.467,-76.222,120.0,3.1,md,,,,0.5,us,usp0004ye8,2014-11-07T00:49:27.755Z,"4 km SSE of El Dovio, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-26T23:36:03.060Z,3.939,-76.314,110.0,2.7,md,,,,0.5,us,usp0004yet,2014-11-07T00:49:27.785Z,Colombia,earthquake,,,,,reviewed,us,uvc
+1991-10-28T12:30:39.720Z,3.446,-76.245,120.0,2.6,md,,,,0.5,us,usp0004yh9,2014-11-07T00:49:28.116Z,"2 km N of Pradera, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-28T19:56:29.740Z,4.903,-76.182,100.0,2.9,md,,,,0.4,us,usp0004yhq,2014-11-07T00:49:28.138Z,"5 km E of San José del Palmar, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-28T20:16:17.630Z,4.701,-76.112,100.0,3.0,md,,,,0.5,us,usp0004yhr,2014-11-07T00:49:28.139Z,"2 km SSE of Argelia, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-28T22:36:06.210Z,4.403,-76.43,10.0,2.5,md,,,,0.8,us,usp0004yhz,2014-11-07T00:49:28.163Z,"24 km NNW of Trujillo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-29T06:46:48.910Z,5.067,-76.682,90.0,3.4,md,,,,0.5,us,usp0004yjj,2014-11-07T00:49:28.202Z,"4 km SW of Condoto, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-30T04:57:38.980Z,3.432,-75.978,140.0,2.7,md,,,,0.2,us,usp0004ykz,2014-11-07T00:49:28.358Z,"29 km E of Pradera, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-31T09:54:44.890Z,4.448,-76.153,90.0,2.7,md,,,,0.5,us,usp0004ynm,2014-11-07T00:49:28.581Z,"3 km N of Roldanillo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-10-31T14:47:27.370Z,4.664,-76.259,120.0,4.0,md,,,,0.4,us,usp0004yp0,2014-11-07T00:49:28.618Z,"11 km SSW of El Cairo, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-11-27T19:43:11.630Z,4.409,-77.203,33.0,3.8,md,,,,0.9,us,usp0004zrr,2014-11-07T00:49:37.484Z,"24 km NE of Santa Genoveva de Docordó, Colombia",earthquake,,,,,reviewed,us,uvc
+1991-12-01T02:21:46.130Z,4.772,-77.378,64.3,4.2,mb,,,,0.7,us,usp0004zvw,2014-11-07T00:49:39.528Z,"20 km S of Pizarro, Colombia",earthquake,,11.2,,1.0,reviewed,us,us
+1991-12-03T11:13:21.270Z,4.882,-77.331,33.0,4.0,mb,,,,1.2,us,usp0004zz4,2014-11-07T00:49:41.306Z,"8 km SSE of Pizarro, Colombia",earthquake,,,,1.0,reviewed,us,us
+1991-12-15T07:37:02.940Z,4.764,-77.294,28.2,4.8,mb,,,,1.2,us,usp00050g1,2014-11-07T00:49:44.641Z,"22 km SSE of Pizarro, Colombia",earthquake,,,,18.0,reviewed,us,us
+1992-01-02T19:41:45.070Z,5.638,-73.832,134.0,5.8,mw,,,,0.9,us,usp000519r,2022-04-28T18:56:01.695Z,"2 km NW of Chiquinquirá, Colombia",earthquake,,,,,reviewed,us,hrv
+1992-01-04T07:07:18.180Z,6.346,-77.1,33.0,4.3,mb,,,,1.4,us,usp00051cf,2014-11-07T00:49:52.893Z,"33 km SW of Bellavista, Colombia",earthquake,,,,3.0,reviewed,us,us
+1992-01-10T06:10:38.610Z,6.836,-76.314,34.6,4.9,mb,,,,1.1,us,usp00051md,2022-04-28T18:56:10.391Z,"16 km WSW of Uramita, Colombia",earthquake,,7.3,,28.0,reviewed,us,us
+1992-04-08T05:30:03.920Z,3.225,-76.419,59.7,4.1,mb,,,,1.2,us,usp00055gd,2014-11-07T00:50:25.755Z,"0 km SSW of Puerto Tejada, Colombia",earthquake,,5.0,,3.0,reviewed,us,us
+1992-05-25T14:55:19.830Z,6.768,-77.003,41.4,4.6,mb,,,,1.0,us,usp000582d,2014-11-07T00:50:41.238Z,"23 km NNW of Vigía del Fuerte, Colombia",earthquake,,,,11.0,reviewed,us,us
+1992-06-05T17:24:37.990Z,5.422,-77.365,76.0,4.7,mb,,,,0.9,us,usp00058qp,2014-11-07T00:50:47.961Z,"33 km SSW of Nuquí, Colombia",earthquake,,9.9,,14.0,reviewed,us,us
+1992-07-18T01:40:56.650Z,4.603,-75.634,152.8,4.7,mb,,,,1.2,us,usp0005b0n,2014-11-07T00:51:04.951Z,"1 km S of Circasia, Colombia",earthquake,,,,28.0,reviewed,us,us
+1992-08-15T19:02:09.140Z,5.111,-75.607,119.0,5.9,mwb,,,,1.0,us,usp0005cgq,2022-04-28T18:39:26.504Z,"10 km NNE of Palestina, Colombia",earthquake,,,,,reviewed,us,us
+1992-10-15T00:56:33.670Z,6.818,-76.555,10.0,4.3,mb,,,,1.4,us,usp0005fbp,2014-11-07T00:51:39.934Z,"34 km ESE of Murindó, Colombia",earthquake,,,,1.0,reviewed,us,us
+1992-10-17T08:32:40.510Z,6.845,-76.806,14.3,6.7,mw,,,,1.0,us,usp0005fey,2022-04-28T18:33:02.309Z,"15 km S of Murindó, Colombia",earthquake,,,,,reviewed,us,hrv
+1992-10-17T08:42:16.730Z,6.877,-76.791,10.0,5.0,mb,,,,1.1,us,usp0005fez,2014-11-07T00:51:40.562Z,"11 km SSE of Murindó, Colombia",earthquake,,,,29.0,reviewed,us,us
+1992-10-17T09:06:27.720Z,6.856,-76.685,10.0,5.1,mb,,,,1.2,us,usp0005ff2,2014-11-07T00:51:40.671Z,"20 km SE of Murindó, Colombia",earthquake,,,,24.0,reviewed,us,us
+1992-10-17T09:48:33.500Z,6.851,-76.506,10.0,4.6,mb,,,,1.5,us,usp0005ff3,2014-11-07T00:51:40.678Z,"30 km WSW of Dabeiba, Colombia",earthquake,,,,5.0,reviewed,us,us
+1992-10-18T15:54:52.800Z,6.804,-76.805,10.0,5.1,mb,,,,0.9,us,usp0005fhg,2014-11-07T00:51:41.276Z,"19 km S of Murindó, Colombia",earthquake,,,,32.0,reviewed,us,us
+1992-10-18T16:03:51.620Z,6.734,-76.785,16.7,5.0,mb,,,,0.9,us,usp0005fhk,2014-11-07T00:51:41.289Z,"20 km NE of Vigía del Fuerte, Colombia",earthquake,,,,30.0,reviewed,us,us
+1992-10-18T19:07:12.440Z,6.788,-76.632,14.2,5.1,mb,,,,1.2,us,usp0005fj1,2022-04-28T18:33:24.292Z,"29 km SE of Murindó, Colombia",earthquake,,,,53.0,reviewed,us,us
+1992-10-18T20:26:30.950Z,6.707,-76.862,10.0,4.3,mb,,,,1.2,us,usp0005fj4,2014-11-07T00:51:41.464Z,"13 km NNE of Vigía del Fuerte, Colombia",earthquake,,,,5.0,reviewed,us,us
+1992-10-18T22:19:51.480Z,6.788,-76.747,10.0,4.9,mb,,,,0.9,us,usp0005fjb,2014-11-07T00:51:41.491Z,northern Colombia,earthquake,,,,26.0,reviewed,us,us
+1992-10-19T03:58:52.050Z,6.794,-76.634,10.0,5.0,mb,,,,1.3,us,usp0005fjr,2014-11-07T00:51:41.525Z,"29 km SE of Murindó, Colombia",earthquake,,,,56.0,reviewed,us,us
+1992-10-19T14:02:39.550Z,6.844,-76.771,10.0,4.4,mb,,,,1.0,us,usp0005fkh,2014-11-07T00:51:41.696Z,"16 km SSE of Murindó, Colombia",earthquake,,,,5.0,reviewed,us,us
+1992-10-19T14:44:11.740Z,6.863,-76.681,10.0,4.8,mb,,,,1.1,us,usp0005fkk,2014-11-07T00:51:41.700Z,"20 km SE of Murindó, Colombia",earthquake,,,,2.0,reviewed,us,us
+1992-10-21T00:20:05.510Z,6.852,-76.613,10.0,4.8,mb,,,,1.1,us,usp0005fnt,2014-11-07T00:51:42.013Z,"27 km ESE of Murindó, Colombia",earthquake,,,,22.0,reviewed,us,us
+1992-10-23T09:28:02.470Z,6.659,-77.193,10.0,5.5,mw,,,,1.1,us,usp0005fs3,2022-04-28T18:33:44.794Z,"33 km WNW of Vigía del Fuerte, Colombia",earthquake,,,,,reviewed,us,hrv
+1992-10-27T22:56:20.370Z,6.879,-76.826,10.0,4.7,ms,,,,1.1,us,usp0005fyy,2014-11-07T00:51:43.477Z,"11 km S of Murindó, Colombia",earthquake,,,,2.0,reviewed,us,us
+1992-11-03T23:07:29.600Z,6.897,-76.787,12.8,4.5,mb,,,,1.3,us,usp0005g8p,2014-11-07T00:51:48.184Z,"9 km SSE of Murindó, Colombia",earthquake,,,,7.0,reviewed,us,us
+1992-11-13T06:30:21.840Z,6.853,-76.554,10.0,4.4,mb,,,,0.9,us,usp0005gtb,2014-11-07T00:51:51.783Z,"32 km ESE of Murindó, Colombia",earthquake,,,,2.0,reviewed,us,us
+1993-01-11T14:01:52.880Z,3.707,-76.951,56.8,4.0,mb,,,,1.6,us,usp0005km3,2014-11-07T00:52:13.162Z,"14 km NNE of Buenaventura, Colombia",earthquake,,16.9,,1.0,reviewed,us,us
+1993-01-25T12:58:51.520Z,4.502,-74.996,85.9,3.9,mb,,,,1.4,us,usp0005m7u,2014-11-07T00:52:16.598Z,"8 km NNW of Doima, Colombia",earthquake,,15.7,,1.0,reviewed,us,us
+1993-04-06T04:08:43.020Z,6.444,-76.657,33.0,3.8,mb,,,,1.2,us,usp0005qqw,2014-11-07T00:52:46.628Z,"28 km ESE of Bellavista, Colombia",earthquake,,,,1.0,reviewed,us,us
+1993-04-07T03:50:39.300Z,6.101,-76.835,33.0,3.5,mb,,,,0.8,us,usp0005qsu,2014-11-07T00:52:46.947Z,"49 km NNW of Quibdó, Colombia",earthquake,,,,1.0,reviewed,us,us
+1993-04-22T06:21:07.640Z,4.452,-76.429,126.1,4.5,mb,,,,1.0,us,usp0005rjz,2014-11-07T00:52:51.432Z,"22 km WSW of El Dovio, Colombia",earthquake,,8.2,,11.0,reviewed,us,us
+1993-06-07T10:47:53.280Z,4.767,-74.487,61.4,4.0,mb,,,,1.3,us,usp0005u5s,2014-11-07T00:53:11.661Z,"5 km ENE of Quipile, Colombia",earthquake,,7.7,,4.0,reviewed,us,us
+1993-08-16T06:35:19.040Z,4.871,-77.387,79.0,3.9,mb,,,,1.3,us,usp0005yn2,2014-11-07T00:53:44.659Z,"9 km SSW of Pizarro, Colombia",earthquake,,21.7,,2.0,reviewed,us,us
+1993-10-12T19:51:25.360Z,4.196,-76.638,102.6,5.2,mw,,,,0.9,us,usp00061vm,2025-12-19T22:51:07.587Z,"33 km NNW of Darien, Colombia",earthquake,,,,,reviewed,us,hrv
+1993-11-18T14:55:13.840Z,6.752,-74.632,90.1,4.7,mb,,,,1.1,us,usp00063vh,2014-11-07T00:54:25.453Z,"18 km E of Vegachí, Colombia",earthquake,,,,27.0,reviewed,us,us
+1993-12-03T13:16:15.640Z,4.967,-75.556,155.2,4.6,mb,,,,1.3,us,usp00064kw,2014-11-07T00:54:32.304Z,"5 km ESE of Chinchiná, Colombia",earthquake,,7.4,,6.0,reviewed,us,us
+1993-12-27T07:43:47.770Z,3.914,-74.062,67.7,3.5,mb,,,,1.3,us,usp00065pz,2014-11-07T00:54:38.466Z,"27 km WNW of Cubarral, Colombia",earthquake,,15.3,,1.0,reviewed,us,us
+1994-02-07T12:50:15.880Z,5.804,-75.845,55.5,4.6,mb,,,,1.0,us,usp0006868,2014-11-07T00:54:57.349Z,"1 km NNW of Pueblorrico, Colombia",earthquake,,,,10.0,reviewed,us,us
+1994-02-28T04:55:11.890Z,5.081,-75.837,112.8,3.6,mb,,,,0.9,us,usp000692k,2014-11-07T00:55:01.938Z,"4 km ENE of Viterbo, Colombia",earthquake,,5.0,,2.0,reviewed,us,us
+1994-02-28T13:40:08.330Z,5.095,-75.986,112.1,4.2,mb,,,,1.0,us,usp0006934,2014-11-07T00:55:02.020Z,"3 km NW of Santuario, Colombia",earthquake,,5.1,,1.0,reviewed,us,us
+1994-04-23T21:32:51.280Z,3.93,-74.357,33.0,4.6,mb,,,,1.2,us,usp0006bhs,2014-11-07T00:55:20.581Z,"15 km ESE of Cabrera, Colombia",earthquake,,,,1.0,reviewed,us,us
+1994-05-06T12:18:10.510Z,6.818,-76.746,63.2,4.6,mb,,,,1.1,us,usp0006c6a,2014-11-07T00:55:26.885Z,"19 km SSE of Murindó, Colombia",earthquake,,14.6,,27.0,reviewed,us,us
+1994-09-19T22:28:30.180Z,6.872,-74.614,33.0,4.9,mb,,,,1.3,us,usp0006jqj,2014-11-07T00:56:18.747Z,"19 km SSE of Remedios, Colombia",earthquake,,,,40.0,reviewed,us,us
+1994-10-29T23:05:45.980Z,4.842,-76.416,117.8,3.9,mb,,,,1.3,us,usp0006mwe,2014-11-07T00:56:34.479Z,"21 km WSW of San José del Palmar, Colombia",earthquake,,16.2,,1.0,reviewed,us,us
+1994-11-02T04:55:15.280Z,5.312,-76.554,83.6,4.5,mb,,,,1.1,us,usp0006n18,2014-11-07T00:56:38.104Z,"5 km NNE of Tadó, Colombia",earthquake,,,,36.0,reviewed,us,us
+1995-01-02T22:33:24.500Z,5.008,-75.421,131.2,4.2,mb,,,,0.9,us,usp0006qsh,2014-11-07T00:57:04.696Z,"11 km ESE of Villamaría, Colombia",earthquake,,4.9,,11.0,reviewed,us,us
+1995-01-28T12:18:05.760Z,5.521,-73.617,33.0,4.7,mb,,,,0.9,us,usp0006s0k,2014-11-07T00:57:11.898Z,"2 km SE of Ráquira, Colombia",earthquake,,,,30.0,reviewed,us,us
+1995-02-08T18:40:25.380Z,4.104,-76.622,73.5,6.4,mwb,,,,0.9,us,usp0006skc,2022-04-29T17:39:24.724Z,"24 km NW of Darien, Colombia",earthquake,,,,,reviewed,us,us
+1995-02-10T19:03:49.630Z,4.289,-76.819,61.1,3.8,mb,,,,0.8,us,usp0006sqd,2014-11-07T00:57:18.704Z,"44 km SSW of Sipí, Colombia",earthquake,,16.3,,1.0,reviewed,us,us
+1995-03-01T23:47:24.330Z,4.034,-76.587,121.2,4.1,mb,,,,1.5,us,usp0006tq1,2014-11-07T00:57:26.504Z,"16 km NW of Darien, Colombia",earthquake,,15.4,,2.0,reviewed,us,us
+1995-05-04T06:18:36.380Z,3.845,-76.817,100.0,3.7,mb,,,,1.5,us,usp0006wu8,2014-11-07T00:57:52.359Z,"24 km E of Buenaventura, Colombia",earthquake,,,,1.0,reviewed,us,us
+1995-05-20T22:18:58.090Z,5.553,-73.783,142.4,5.3,mw,,,,1.0,us,usp0006xsf,2025-12-19T22:21:08.809Z,"7 km WNW of San Miguel de Sema, Colombia",earthquake,,,,,reviewed,us,hrv
+1995-05-30T12:11:19.130Z,6.888,-76.777,50.5,4.6,mb,,,,1.1,us,usp0006yax,2014-11-07T00:58:01.190Z,"11 km SSE of Murindó, Colombia",earthquake,,10.3,,29.0,reviewed,us,us
+1995-06-04T17:39:35.060Z,4.905,-74.493,61.3,4.9,mb,,,,1.3,us,usp0006yjy,2014-11-07T00:58:05.744Z,"4 km NW of Guayabal de Síquima, Colombia",earthquake,,7.8,,12.0,reviewed,us,us
+1995-06-18T04:43:28.720Z,6.365,-74.099,33.0,4.1,mb,,,,1.3,us,usp0006zbb,2014-11-07T00:58:09.886Z,"17 km WNW of Cimitarra, Colombia",earthquake,,,,1.0,reviewed,us,us
+1995-07-17T14:09:55.980Z,3.466,-77.384,33.0,4.4,mb,,,,1.3,us,usp00070pj,2014-11-07T00:58:21.739Z,"44 km WSW of Buenaventura, Colombia",earthquake,,,,3.0,reviewed,us,us
+1995-08-19T21:43:31.920Z,5.139,-75.577,119.6,6.6,mw,,,,1.0,us,usp000724g,2022-04-29T20:00:07.751Z,"7 km WSW of Neira, Colombia",earthquake,,,,,reviewed,us,hrv
+1995-10-02T00:10:14.020Z,4.069,-75.576,191.3,3.9,mb,,,,1.0,us,usp00074ae,2014-11-07T00:58:51.932Z,"7 km NNE of Roncesvalles, Colombia",earthquake,,20.8,,9.0,reviewed,us,us
+1996-05-25T11:05:18.340Z,5.791,-77.263,33.0,3.9,mb,,,,0.8,us,usp0007hsf,2014-11-07T01:00:29.068Z,"8 km N of Nuquí, Colombia",earthquake,,,,11.0,reviewed,us,us
+1996-07-12T15:43:44.650Z,4.686,-76.126,100.0,3.8,mb,,,,0.9,us,usp0007kzg,2014-11-07T01:00:47.513Z,"4 km S of Argelia, Colombia",earthquake,,,,8.0,reviewed,us,us
+1996-07-26T14:29:50.790Z,5.944,-77.065,33.0,3.9,mb,,,,1.4,us,usp0007mmt,2014-11-07T01:00:50.434Z,"34 km NE of Nuquí, Colombia",earthquake,,,,4.0,reviewed,us,us
+1996-08-31T01:33:47.410Z,5.513,-75.297,33.0,4.4,mb,,,,0.75,us,usp0007p8n,2014-11-07T01:01:02.533Z,"17 km SW of Nariño, Colombia",earthquake,,,,8.0,reviewed,us,us
+1996-09-05T10:25:11.700Z,6.808,-76.051,33.0,4.0,mb,,,,0.92,us,usp0007pf1,2014-11-07T01:01:06.973Z,"7 km NNW of Cañasgordas, Colombia",earthquake,,,,2.0,reviewed,us,us
+1996-09-08T05:42:39.090Z,6.566,-75.982,33.0,4.1,mb,,,,0.99,us,usp0007pns,2014-11-07T01:01:08.327Z,"11 km SE of Abriaquí, Colombia",earthquake,,,,2.0,reviewed,us,us
+1996-09-10T02:26:50.370Z,4.481,-76.576,110.5,4.4,mb,,,,1.01,us,usp0007prv,2014-11-07T01:01:09.476Z,"20 km SSE of Sipí, Colombia",earthquake,,7.0,,6.0,reviewed,us,us
+1996-09-11T06:28:45.640Z,4.255,-76.577,109.4,5.3,mwc,,,,0.89,us,usp0007ptt,2025-12-19T23:30:50.207Z,"28 km W of Trujillo, Colombia",earthquake,,,,,reviewed,us,hrv
+1996-11-17T18:44:14.170Z,4.438,-76.201,112.6,4.7,mb,,,,0.84,us,usp0007t5d,2014-11-07T01:01:36.205Z,"5 km WNW of Roldanillo, Colombia",earthquake,,,,51.0,reviewed,us,us
+1996-11-22T01:08:07.360Z,6.116,-74.226,47.0,4.7,mb,,,,1.21,us,usp0007tca,2014-11-07T01:01:37.317Z,"37 km SW of Cimitarra, Colombia",earthquake,,,,14.0,reviewed,us,us
+1996-12-04T16:02:51.610Z,4.252,-76.656,111.0,4.5,mb,,,,1.04,us,usp0007tym,2014-11-07T01:01:44.148Z,"37 km W of Trujillo, Colombia",earthquake,,5.0,,4.0,reviewed,us,us
+1996-12-26T18:44:18.260Z,6.74,-76.393,57.3,4.1,mb,,,,0.85,us,usp0007v0v,2014-11-07T01:01:50.109Z,"28 km W of Frontino, Colombia",earthquake,,14.5,,5.0,reviewed,us,us
+1997-02-18T00:54:40.240Z,4.543,-76.497,117.6,3.8,mb,,,,1.15,us,usp0007xdt,2014-11-07T01:02:09.741Z,"20 km SE of Sipí, Colombia",earthquake,,7.0,,1.0,reviewed,us,us
+1997-02-19T18:25:12.570Z,4.564,-76.494,100.7,5.8,mwc,,,,0.95,us,usp0007xgf,2022-04-29T16:43:36.487Z,"19 km ESE of Sipí, Colombia",earthquake,,,,,reviewed,us,hrv
+1997-03-30T10:38:44.500Z,5.588,-73.891,135.6,4.4,mb,,,,0.92,us,usp0007zqg,2014-11-07T01:02:24.326Z,"4 km NW of Caldas, Colombia",earthquake,,6.2,,5.0,reviewed,us,us
+1997-05-03T18:44:06.460Z,6.879,-76.761,33.0,3.7,mb,,,,0.75,us,usp00081ps,2014-11-07T01:02:43.570Z,"13 km SSE of Murindó, Colombia",earthquake,,,,1.0,reviewed,us,us
+1997-06-18T22:35:14.900Z,4.511,-76.114,33.0,4.0,mb,,,,1.24,us,usp00083q2,2014-11-07T01:02:58.196Z,"2 km SSW of La Unión, Colombia",earthquake,,,,2.0,reviewed,us,us
+1997-07-15T03:24:00.790Z,4.505,-76.581,92.9,3.6,mb,,,,1.44,us,usp00084vy,2014-11-07T01:03:08.613Z,"17 km SSE of Sipí, Colombia",earthquake,,,,1.0,reviewed,us,us
+1997-07-17T12:45:36.380Z,3.774,-74.027,42.4,4.9,mb,,,,1.03,us,usp00084z8,2014-11-07T01:03:09.020Z,Colombia,earthquake,,5.4,,27.0,reviewed,us,us
+1997-08-07T13:12:38.720Z,3.591,-76.791,104.5,4.1,mb,,,,1.03,us,usp00085x0,2014-11-07T01:03:16.762Z,"13 km WSW of Dagua, Colombia",earthquake,,14.3,,2.0,reviewed,us,us
+1997-09-02T12:13:22.920Z,3.849,-75.749,198.7,6.8,mwb,,,,0.85,us,usp000871m,2022-04-29T16:59:22.550Z,"24 km SW of Roncesvalles, Colombia",earthquake,,1.8,,,reviewed,us,us
+1997-10-20T10:55:19.430Z,4.861,-76.284,117.9,4.8,md,,,,1.26,us,usp00089cc,2014-11-07T01:03:44.564Z,"6 km SW of San José del Palmar, Colombia",earthquake,,5.6,,,reviewed,us,upa
+1997-11-19T10:34:17.010Z,3.23,-76.467,85.5,4.5,mb,,,,0.94,us,usp0008ayv,2014-11-07T01:03:56.003Z,"5 km W of Puerto Tejada, Colombia",earthquake,,3.4,,10.0,reviewed,us,us
+1997-12-10T20:12:13.980Z,4.676,-76.07,102.5,4.5,mb,,,,0.9,us,usp0008ce5,2014-11-07T01:04:06.647Z,"7 km N of Toro, Colombia",earthquake,,3.4,,19.0,reviewed,us,us
+1997-12-11T07:56:28.850Z,3.929,-75.787,177.5,6.4,mwb,,,,0.88,us,usp0008cf7,2022-04-29T17:12:09.334Z,"22 km WSW of Roncesvalles, Colombia",earthquake,,,,,reviewed,us,us
+1998-01-12T10:06:08.410Z,6.856,-76.76,45.4,4.0,mb,,,,1.32,us,usp0008e5e,2014-11-07T01:04:19.470Z,"15 km SSE of Murindó, Colombia",earthquake,,8.6,,1.0,reviewed,us,us
+1998-01-30T03:06:45.900Z,6.597,-77.106,0.1,4.0,md,,,,,us,usp0008f6f,2014-11-07T01:04:23.946Z,"23 km W of Vigía del Fuerte, Colombia",earthquake,,,,,reviewed,upa,upa
+1998-01-31T00:12:12.880Z,6.28,-73.856,33.0,3.8,mb,,,,1.14,us,usp0008f7y,2014-11-07T01:04:24.153Z,"8 km NW of Landázuri, Colombia",earthquake,,,,2.0,reviewed,us,us
+1998-02-02T14:21:27.790Z,4.961,-74.569,45.4,4.2,mb,,,,0.81,us,usp0008fb9,2014-11-07T01:04:27.692Z,"3 km ENE of Chaguaní, Colombia",earthquake,,7.7,,2.0,reviewed,us,us
+1998-02-10T05:13:06.120Z,6.23,-76.389,33.0,3.8,mb,,,,1.05,us,usp0008frt,2014-11-07T01:04:31.632Z,"29 km WSW of Urrao, Colombia",earthquake,,,,1.0,reviewed,us,us
+1998-02-22T00:52:30.100Z,5.169,-75.933,33.2,4.1,md,,,,,us,usp0008gdj,2014-11-07T01:04:34.730Z,"6 km N of Apía, Colombia",earthquake,,,,,reviewed,upa,upa
+1998-02-22T03:04:29.500Z,6.652,-77.31,42.2,4.1,md,,,,,us,usp0008gdq,2014-11-07T01:04:34.769Z,"46 km W of Vigía del Fuerte, Colombia",earthquake,,,,,reviewed,upa,upa
+1998-03-06T09:37:29.170Z,6.209,-73.874,55.9,5.0,mb,,,,0.88,us,usp0008h1b,2014-11-07T01:04:42.220Z,"7 km W of Landázuri, Colombia",earthquake,,7.3,,45.0,reviewed,us,us
+1998-03-08T04:59:08.330Z,6.154,-73.94,33.0,5.1,mb,,,,0.95,us,usp0008h59,2022-04-29T17:21:09.673Z,"15 km WSW of Landázuri, Colombia",earthquake,,,,51.0,reviewed,us,us
+1998-03-27T04:11:46.190Z,6.467,-73.628,33.0,4.3,mb,,,,0.95,us,usp0008j3t,2014-11-07T01:04:50.545Z,"25 km NW of Contratación, Colombia",earthquake,,,,5.0,reviewed,us,us
+1998-04-22T00:57:33.090Z,3.256,-74.369,68.9,4.0,mb,,,,1.24,us,usp0008kqy,2014-11-07T01:05:02.926Z,"38 km WSW of Mesetas, Colombia",earthquake,,11.5,,5.0,reviewed,us,us
+1998-05-21T11:26:35.820Z,6.271,-73.863,52.7,4.3,mb,,,,1.15,us,usp0008ng3,2014-11-07T01:05:14.783Z,"8 km NW of Landázuri, Colombia",earthquake,,11.2,,10.0,reviewed,us,us
+1998-06-12T17:09:16.200Z,3.72,-77.229,33.0,3.3,ml,,,,0.79,us,usp0008ptd,2014-11-07T01:05:24.345Z,"28 km SW of Buenaventura, Colombia",earthquake,,,,,reviewed,us,rsnc
+1998-07-13T02:17:19.970Z,6.555,-76.048,10.0,3.8,ml,,,,,us,usp0008rdb,2014-11-07T01:05:35.068Z,"8 km SSE of Abriaquí, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1998-07-18T10:53:03.660Z,4.333,-75.94,167.9,3.7,mb,,,,1.22,us,usp0008rt1,2014-11-07T01:05:36.901Z,"7 km N of Sevilla, Colombia",earthquake,,6.7,,1.0,reviewed,us,us
+1998-09-19T06:15:30.390Z,6.619,-77.084,33.0,4.4,mb,,,,1.1,us,usp0008v65,2014-11-07T01:06:04.439Z,"21 km W of Vigía del Fuerte, Colombia",earthquake,,,,17.0,reviewed,us,us
+1998-11-26T07:36:38.370Z,5.256,-76.277,95.2,4.3,md,,,,0.94,us,usp0008yrt,2014-11-07T01:06:29.390Z,"23 km SE of Bagadó, Colombia",earthquake,,21.4,,,reviewed,us,upa
+1999-01-25T18:19:16.870Z,4.461,-75.724,17.0,6.1,mwc,,,,1.01,us,usp00091q3,2026-08-11T20:48:51.662Z,"Near Armenia, Colombia",earthquake,,,,,reviewed,us,hrv
+1999-01-25T22:40:16.460Z,4.37,-75.682,10.0,5.5,mwc,,,,0.94,us,usp00091qf,2022-04-29T17:59:59.833Z,"2 km SSE of Córdoba, Colombia",earthquake,,,,,reviewed,us,hrv
+1999-01-29T06:06:56.650Z,4.503,-75.741,10.0,3.9,ml,,,,1.29,us,usp00091w8,2014-11-07T01:06:52.302Z,"7 km S of Montenegro, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-01-30T12:24:25.050Z,4.511,-75.89,10.0,4.0,mb,,,,1.37,us,usp00091yu,2021-10-20T17:30:57.579Z,"11 km SE of Obando, Colombia",earthquake,,,,1.0,reviewed,us,us
+1999-01-31T05:42:34.030Z,4.492,-75.771,10.0,2.7,ml,,,,1.18,us,usp0009204,2014-11-07T01:06:52.734Z,"4 km NNE of La Tebaida, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-01-31T06:17:25.470Z,4.425,-75.706,2.0,2.9,ml,,,,,us,usp0009206,2014-11-07T01:06:52.737Z,"4 km NNW of Córdoba, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-04T10:32:30.900Z,4.52,-75.743,10.0,2.7,ml,,,,0.52,us,usp000928e,2014-11-07T01:06:58.286Z,"5 km S of Montenegro, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-02-04T15:38:18.400Z,4.402,-75.85,3.0,2.8,ml,,,,,us,usp000928v,2014-11-07T01:06:58.398Z,"8 km NNW of Caicedonia, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-05T00:10:04.030Z,4.519,-75.754,10.0,3.0,ml,,,,1.29,us,usp000929c,2014-11-07T01:06:58.742Z,"5 km S of Montenegro, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-02-05T23:45:16.760Z,4.49,-75.693,3.0,3.4,ml,,,,,us,usp00092bc,2014-11-07T01:06:59.042Z,"5 km SSW of Armenia, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-06T13:48:41.280Z,4.452,-75.695,4.0,2.9,ml,,,,,us,usp00092cd,2014-11-07T01:06:59.148Z,"6 km N of Córdoba, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-06T21:54:32.440Z,4.47,-75.678,10.0,3.0,ml,,,,1.12,us,usp00092cs,2014-11-07T01:06:59.351Z,"7 km S of Armenia, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-02-06T22:28:39.610Z,4.343,-75.678,7.0,2.7,ml,,,,,us,usp00092cu,2014-11-07T01:06:59.358Z,"3 km ENE of Pijao, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-07T08:23:49.900Z,4.477,-75.692,10.0,3.4,ml,,,,,us,usp00092dq,2014-11-07T01:07:00.069Z,"6 km S of Armenia, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-11T10:10:10.050Z,4.515,-75.706,2.0,3.2,ml,,,,,us,usp00092mt,2014-11-07T01:07:00.985Z,Colombia,earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-12T01:20:59.440Z,4.155,-73.837,10.0,3.7,ml,,,,0.65,us,usp00092p1,2014-11-07T01:07:01.115Z,"6 km SSW of Guayabetal, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-02-14T07:26:43.420Z,4.539,-75.66,2.0,2.7,ml,,,,,us,usp00092su,2014-11-07T01:07:01.517Z,"2 km WNW of Calarcá, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-16T12:18:37.460Z,4.489,-75.735,10.0,2.6,ml,,,,0.98,us,usp00092x7,2014-11-07T01:07:02.038Z,"7 km NE of La Tebaida, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-02-16T13:27:47.400Z,4.384,-75.705,1.0,2.9,ml,,,,,us,usp00092x9,2014-11-07T01:07:02.042Z,"2 km WSW of Córdoba, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-17T04:57:59.020Z,4.455,-75.748,10.0,2.9,ml,,,,1.05,us,usp00092yk,2014-11-07T01:07:02.183Z,"4 km E of La Tebaida, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-02-19T09:54:15.320Z,4.497,-75.686,6.0,2.9,ml,,,,,us,usp0009327,2014-11-07T01:07:02.769Z,"4 km S of Armenia, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-21T05:32:09.910Z,4.471,-75.744,3.0,3.6,ml,,,,,us,usp000935d,2014-11-07T01:07:03.181Z,"5 km ENE of La Tebaida, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-21T05:57:42.790Z,4.458,-75.672,5.0,2.7,ml,,,,,us,usp000935e,2014-11-07T01:07:03.182Z,"7 km NNE of Córdoba, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-21T10:09:03.050Z,4.457,-75.729,4.0,2.6,ml,,,,,us,usp000935m,2014-11-07T01:07:03.192Z,"6 km E of La Tebaida, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-24T03:33:11.050Z,4.389,-75.765,10.0,2.6,ml,,,,0.61,us,usp00093az,2014-11-07T01:07:04.481Z,"4 km NW of Buenavista, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-02-24T12:06:54.250Z,4.517,-75.69,6.0,2.6,ml,,,,,us,usp00093bp,2014-11-07T01:07:04.653Z,"2 km SSW of Armenia, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-02-25T15:38:39.930Z,4.442,-75.666,8.0,4.4,ml,,,,,us,usp00093dr,2014-11-07T01:07:04.910Z,"6 km NNE of Córdoba, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-03-02T07:42:13.830Z,4.399,-75.701,4.0,3.3,ml,,,,,us,usp00093qf,2014-11-07T01:07:08.731Z,"1 km WNW of Córdoba, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-03-06T03:24:32.380Z,4.503,-75.68,4.0,3.3,ml,,,,,us,usp00093yf,2014-11-07T01:07:10.897Z,Colombia,earthquake,,,,,reviewed,rsnc,rsnc
+1999-03-08T15:18:47.080Z,5.137,-74.949,33.0,3.4,ml,,,,1.55,us,usp000943q,2014-11-07T01:07:12.102Z,"1 km NNE of Falan, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-03-11T13:07:23.760Z,4.502,-75.664,3.0,3.5,ml,,,,,us,usp00094a9,2014-11-07T01:07:13.011Z,"3 km SW of Calarcá, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-03-17T01:04:37.050Z,4.475,-75.779,10.0,3.4,ml,,,,1.21,us,usp00094n0,2014-11-07T01:07:14.144Z,"2 km NNE of La Tebaida, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-03-21T22:14:40.100Z,4.502,-75.658,4.0,2.8,ml,,,,,us,usp00094xq,2014-11-07T01:07:15.523Z,"3 km SSW of Calarcá, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-03-23T03:56:58.810Z,4.486,-75.64,9.0,3.4,ml,,,,,us,usp000950n,2014-11-07T01:07:15.778Z,"4 km S of Calarcá, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-03-25T07:12:21.040Z,4.39,-75.7,10.0,2.8,ml,,,,0.96,us,usp000954r,2014-11-07T01:07:16.159Z,"1 km W of Córdoba, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-03-29T15:46:02.670Z,4.617,-75.634,4.0,2.7,ml,,,,,us,usp00095ee,2014-11-07T01:07:17.551Z,"0 km SE of Circasia, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-03-30T18:43:10.800Z,4.482,-75.749,10.0,3.4,ml,,,,1.26,us,usp00095gh,2014-11-07T01:07:17.757Z,"5 km NE of La Tebaida, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-04-01T09:54:50.910Z,4.611,-75.678,10.0,2.6,ml,,,,0.49,us,usp00095kk,2014-11-07T01:07:19.833Z,"4 km W of Circasia, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-04-20T18:08:52.860Z,4.484,-75.559,21.0,2.5,ml,,,,,us,usp00096mh,2014-11-07T01:07:29.424Z,"10 km ESE of Calarcá, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-04-26T23:10:09.980Z,4.395,-75.158,2.0,2.6,ml,,,,,us,usp00096xg,2014-11-07T01:07:30.899Z,"9 km ESE of Ibagué, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-05-02T17:48:14.240Z,4.775,-76.415,123.2,4.1,mb,,,,1.03,us,usp0009788,2014-11-07T01:07:36.315Z,"21 km W of El Cairo, Colombia",earthquake,,17.4,,8.0,reviewed,us,us
+1999-05-05T22:05:14.150Z,4.557,-75.618,2.0,2.5,ml,,,,,us,usp00097dp,2014-11-07T01:07:37.728Z,"3 km NE of Calarcá, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-05-07T22:47:50.580Z,4.495,-75.646,4.0,2.5,ml,,,,,us,usp00097j0,2014-11-07T01:07:38.617Z,"3 km S of Calarcá, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-05-13T14:31:15.390Z,4.476,-75.77,4.0,2.7,ml,,,,,us,usp00097w6,2014-11-07T01:07:40.252Z,"3 km NE of La Tebaida, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-05-15T02:01:55.380Z,3.384,-76.606,10.0,3.2,ml,,,,0.93,us,usp00097zd,2014-11-07T01:07:40.573Z,"10 km WSW of Cali, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-05-15T10:20:37.840Z,4.668,-74.755,18.0,4.1,mb,,,,,us,usp0009808,2014-11-07T01:07:40.649Z,"4 km WSW of Pulí, Colombia",earthquake,,,,3.0,reviewed,rsnc,us
+1999-05-15T14:08:20.580Z,4.507,-75.642,5.0,2.5,ml,,,,,us,usp000980w,2014-11-07T01:07:40.702Z,"2 km S of Calarcá, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-06-01T21:42:14.040Z,4.343,-73.616,33.0,4.7,mb,,,,1.03,us,usp000995d,2014-11-07T01:07:48.085Z,"10 km E of El Calvario, Colombia",earthquake,,,,32.0,reviewed,us,us
+1999-06-10T03:21:58.360Z,4.471,-73.697,33.0,4.2,mb,,,,0.94,us,usp00099ky,2014-11-07T01:07:52.911Z,"13 km N of El Calvario, Colombia",earthquake,,,,1.0,reviewed,us,us
+1999-07-05T10:39:34.040Z,4.826,-74.618,13.0,3.4,ml,,,,,us,usp0009b3t,2014-11-07T01:08:03.115Z,"8 km SW of Vianí, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-07-16T00:15:25.740Z,4.697,-74.697,1.0,3.7,ml,,,,,us,usp0009bp9,2014-11-07T01:08:06.221Z,"2 km NE of Pulí, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-07-16T00:30:58.370Z,4.7,-74.715,4.0,2.7,ml,,,,,us,usp0009bpb,2014-11-07T01:08:06.224Z,"2 km N of Pulí, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-07-19T16:13:16.090Z,4.197,-76.385,139.5,4.5,mb,,,,0.97,us,usp0009bv1,2014-11-07T01:08:07.126Z,"7 km WSW of Trujillo, Colombia",earthquake,,,,38.0,reviewed,us,us
+1999-07-22T19:59:52.070Z,3.827,-75.732,65.4,4.3,mb,,,,1.48,us,usp0009bzf,2014-11-07T01:08:07.678Z,"24 km SW of Roncesvalles, Colombia",earthquake,,10.8,,2.0,reviewed,us,us
+1999-08-25T17:03:52.000Z,4.96,-74.65,30.0,4.2,ml,,,,,us,usp0009dmp,2014-11-07T01:08:19.939Z,"6 km WNW of Chaguaní, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-09-18T11:19:37.300Z,6.462,-76.165,62.2,4.4,mb,,,,0.95,us,usp0009ekm,2014-11-07T01:08:29.970Z,"16 km NNW of Urrao, Colombia",earthquake,,13.4,,10.0,reviewed,us,us
+1999-09-26T21:15:23.300Z,4.473,-76.43,104.3,4.1,mb,,,,0.91,us,usp0009f2r,2014-11-07T01:08:32.585Z,"21 km W of El Dovio, Colombia",earthquake,,5.6,,2.0,reviewed,us,us
+1999-10-04T06:43:06.960Z,6.585,-73.682,204.1,4.0,mb,,,,1.51,us,usp0009fe9,2014-11-07T01:08:39.716Z,"22 km WSW of El Carmen de Chucurí, Colombia",earthquake,,11.5,,2.0,reviewed,us,us
+1999-10-09T12:02:52.000Z,5.53,-74.55,30.0,4.3,ml,,,,,us,usp0009fmq,2014-11-07T01:08:41.052Z,"13 km ENE of Puerto Salgar, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-10-13T13:10:56.000Z,4.31,-75.71,30.0,3.8,mb,,,,,us,usp0009fsx,2014-11-07T01:08:41.672Z,"2 km SSW of Pijao, Colombia",earthquake,,,,1.0,reviewed,rsnc,us
+1999-10-19T15:17:33.000Z,4.32,-73.76,10.0,3.1,ml,,,,,us,usp0009g87,2014-11-07T01:08:44.544Z,"6 km SW of El Calvario, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-10-21T00:46:19.000Z,4.46,-75.71,30.0,3.7,ml,,,,,us,usp0009gb1,2014-11-07T01:08:45.172Z,"7 km NNW of Córdoba, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-10-21T15:50:43.000Z,4.49,-75.7,30.0,3.7,ml,,,,,us,usp0009gce,2014-11-07T01:08:45.341Z,"5 km SSW of Armenia, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-10-21T16:38:58.000Z,5.09,-76.41,100.0,4.2,md,,,,,us,usp0009gcg,2014-11-07T01:08:45.345Z,"25 km SE of Tadó, Colombia",earthquake,,,,,reviewed,rsnc,upa
+1999-10-22T00:46:19.000Z,4.46,-75.71,30.0,3.7,ml,,,,,us,usp0009gcw,2014-11-07T01:08:45.399Z,"7 km NNW of Córdoba, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+1999-10-29T14:05:48.060Z,3.56,-75.805,200.0,4.2,mb,,,,0.84,us,usp0009gs8,2014-11-07T01:08:47.090Z,"18 km W of Rioblanco, Colombia",earthquake,,5.1,,20.0,reviewed,us,us
+1999-11-09T15:31:21.860Z,4.348,-75.728,10.0,3.7,ml,,,,1.14,us,usp0009han,2014-11-07T01:08:56.315Z,"1 km SE of Buenavista, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-12-03T07:28:03.680Z,4.694,-74.663,10.0,3.9,ml,,,,1.29,us,usp0009je6,2014-11-07T01:09:05.416Z,"5 km ENE of Pulí, Colombia",earthquake,,,,,reviewed,us,rsnc
+1999-12-13T16:07:04.110Z,4.519,-75.693,10.0,2.6,ml,,,,1.17,us,usp0009ju5,2014-11-07T01:09:09.367Z,"2 km SW of Armenia, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-01-16T21:13:18.230Z,5.774,-76.102,33.0,3.5,mb,,,,0.83,us,usp0009m87,2014-11-07T01:09:20.028Z,"12 km SW of Ciudad Bolívar, Colombia",earthquake,,,,1.0,reviewed,us,us
+2000-01-20T07:56:52.970Z,3.292,-74.417,33.0,3.5,ml,,,,1.36,us,usp0009mdc,2014-11-07T01:09:20.944Z,"42 km WSW of Mesetas, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-01-24T00:14:03.800Z,4.103,-75.7,33.0,2.7,ml,,,,1.44,us,usp0009mkk,2014-11-07T01:09:21.729Z,"15 km NW of Roncesvalles, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-01-24T18:20:48.580Z,3.882,-74.819,33.0,3.1,ml,,,,0.94,us,usp0009mmb,2014-11-07T01:09:21.837Z,"12 km W of Tres Esquinas, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-02-16T17:32:29.190Z,4.856,-77.213,33.0,4.2,mb,,,,0.63,us,usp0009nj5,2014-11-07T01:09:31.183Z,"20 km ESE of Pizarro, Colombia",earthquake,,,,3.0,reviewed,us,us
+2000-03-11T01:07:11.800Z,4.587,-76.208,140.8,3.8,mb,,,,1.42,us,usp0009phw,2014-11-07T01:09:40.673Z,"1 km NW of Versalles, Colombia",earthquake,,17.1,,2.0,reviewed,us,us
+2000-03-19T18:18:53.630Z,4.245,-77.359,71.9,4.2,mb,,,,1.08,us,usp0009pxf,2014-11-07T01:09:43.426Z,"1 km SSE of Santa Genoveva de Docordó, Colombia",earthquake,,22.3,,6.0,reviewed,us,us
+2000-03-20T09:08:35.780Z,5.524,-77.122,33.0,4.0,mb,,,,1.13,us,usp0009pye,2014-11-07T01:09:43.589Z,"16 km W of Pie de Pató, Colombia",earthquake,,,,2.0,reviewed,us,us
+2000-04-03T09:52:45.440Z,3.615,-75.885,184.9,4.9,mb,,,,0.85,us,usp0009qrj,2014-11-07T01:09:50.921Z,"19 km SE of La Cumbre, Colombia",earthquake,,,,83.0,reviewed,us,us
+2000-04-05T11:03:46.290Z,5.469,-77.191,10.0,4.6,mb,,,,1.12,us,usp0009quq,2014-11-07T01:09:51.697Z,"24 km WSW of Pie de Pató, Colombia",earthquake,,,,27.0,reviewed,us,us
+2000-07-30T23:29:16.550Z,5.592,-73.605,158.1,4.4,mb,52.0,,,0.87,us,usp0009xg9,2014-11-07T01:10:43.134Z,"2 km SSE of Sutamarchán, Colombia",earthquake,,7.3,,17.0,reviewed,us,us
+2000-08-10T16:58:12.930Z,5.384,-76.055,33.0,3.4,ml,5.0,,,0.96,us,usp0009y8m,2014-11-07T01:10:50.926Z,"18 km N of Pueblo Rico, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-08-28T16:48:17.350Z,4.589,-74.873,10.0,4.3,ml,7.0,,,0.92,us,usp0009za8,2014-11-07T01:10:55.909Z,"5 km N of Piedras, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-08-31T01:13:18.490Z,3.966,-76.564,31.6,2.8,ml,6.0,,,0.43,us,usp0009zec,2014-11-07T01:10:56.595Z,"9 km WNW of Darien, Colombia",earthquake,,14.8,,,reviewed,us,rsnc
+2000-09-07T12:34:58.140Z,4.867,-74.641,10.0,3.6,ml,5.0,,,0.89,us,usp0009zur,2014-11-07T01:11:03.261Z,"8 km W of Vianí, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-11-02T19:35:00.320Z,3.579,-74.403,33.0,4.1,ml,5.0,,,1.25,us,usp000a2vx,2014-11-07T01:11:24.746Z,"42 km W of Lejanías, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-11-19T00:20:57.440Z,6.091,-74.066,10.0,4.0,ml,6.0,,,0.63,us,usp000a4b9,2014-11-07T01:11:31.594Z,"27 km NNW of La Belleza, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-11-19T13:30:50.290Z,3.989,-75.013,10.0,4.4,ml,6.0,,,1.17,us,usp000a4de,2014-11-07T01:11:31.842Z,"6 km N of Saldaña, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-11-20T00:20:58.520Z,6.12,-74.43,33.0,4.1,mb,7.0,,,0.53,us,usp000a4f9,2014-11-07T01:11:31.989Z,"23 km NE of Puerto Boyacá, Colombia",earthquake,,,,1.0,reviewed,us,us
+2000-12-04T02:11:24.390Z,3.726,-76.009,193.7,4.4,mb,97.0,,,0.89,us,usp000a5fn,2014-11-07T01:11:39.807Z,"1 km ENE of La Cumbre, Colombia",earthquake,,7.4,,47.0,reviewed,us,us
+2000-12-18T20:03:25.300Z,5.221,-75.583,128.7,3.7,mb,13.0,,,1.52,us,usp000a69t,2014-11-07T01:11:44.687Z,"8 km SSW of Filadelfia, Colombia",earthquake,,8.9,,1.0,reviewed,us,us
+2000-12-19T19:03:34.070Z,5.378,-76.091,10.0,3.7,ml,11.0,,,0.89,us,usp000a6c7,2014-11-07T01:11:44.926Z,"18 km NNW of Pueblo Rico, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-12-21T20:07:24.920Z,6.336,-73.922,33.0,4.0,ml,7.0,,,1.04,us,usp000a6h3,2014-11-07T01:11:45.637Z,"3 km NE of Cimitarra, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-12-29T14:58:26.750Z,4.368,-76.505,33.0,3.3,ml,6.0,,,0.94,us,usp000a6w6,2014-11-07T01:11:47.310Z,"26 km NW of Trujillo, Colombia",earthquake,,,,,reviewed,us,rsnc
+2000-12-31T02:10:43.270Z,3.456,-74.953,33.0,4.5,ml,5.0,,,0.67,us,usp000a6yy,2014-11-07T01:11:47.742Z,"12 km NNE of Santa Isabel, Colombia",earthquake,,,,,reviewed,us,rsnc
+2001-01-31T17:14:58.570Z,3.956,-76.061,161.5,4.3,mb,61.0,,,1.05,us,usp000a8sh,2014-11-07T01:12:00.450Z,"19 km ESE of San Pedro, Colombia",earthquake,,,,27.0,reviewed,us,us
+2001-03-16T14:49:05.580Z,3.924,-75.802,199.4,3.2,mb,14.0,,,1.11,us,usp000abhd,2014-11-07T01:12:21.628Z,"23 km WSW of Roncesvalles, Colombia",earthquake,,6.3,,1.0,reviewed,us,us
+2001-04-15T15:22:46.620Z,3.754,-76.556,108.5,3.9,mb,18.0,,,1.04,us,usp000ada6,2014-11-07T01:12:35.060Z,"8 km SSW of Restrepo, Colombia",earthquake,,11.2,,4.0,reviewed,us,us
+2001-04-21T23:28:45.260Z,3.971,-76.451,68.1,4.5,mb,39.0,,,0.75,us,usp000ads3,2014-11-07T01:12:37.382Z,"5 km NE of Darien, Colombia",earthquake,,,,10.0,reviewed,us,us
+2001-07-05T09:46:43.100Z,6.82,-75.876,78.8,4.5,mb,67.0,,,1.02,us,usp000aj12,2014-11-07T01:13:14.955Z,"7 km WSW of Sabanalarga, Colombia",earthquake,,14.3,,40.0,reviewed,us,us
+2001-08-02T04:02:53.620Z,5.91,-73.824,152.8,3.9,mb,12.0,,,1.16,us,usp000akqa,2014-11-07T01:13:27.607Z,"3 km WSW of Sucre, Colombia",earthquake,,12.7,,1.0,reviewed,us,us
+2001-08-16T02:12:36.780Z,6.392,-77.223,33.0,4.0,mb,10.0,,,0.99,us,usp000amhz,2014-11-07T01:13:33.978Z,"27 km NE of Bahía Solano, Colombia",earthquake,,,,1.0,reviewed,us,us
+2001-09-22T03:23:38.220Z,3.873,-75.968,178.6,5.9,mwc,471.0,,,0.84,us,usp000apk7,2022-04-29T19:35:01.179Z,"17 km NNE of La Cumbre, Colombia",earthquake,,,,,reviewed,us,hrv
+2001-11-30T14:34:15.650Z,4.638,-76.895,33.0,4.5,mb,7.0,,,0.73,us,usp000atrm,2014-11-07T01:14:20.113Z,"27 km W of Sipí, Colombia",earthquake,,,,2.0,reviewed,us,us
+2002-01-11T19:02:44.930Z,6.757,-74.276,33.0,3.9,mb,5.0,,,1.37,us,usp000aw8k,2014-11-07T01:14:40.698Z,"26 km WNW of Puerto Parra, Colombia",earthquake,,,,2.0,reviewed,us,us
+2002-04-06T22:03:38.710Z,4.427,-75.592,172.8,4.0,mb,17.0,,,1.14,us,usp000b1w7,2014-11-07T01:15:22.030Z,"11 km ENE of Córdoba, Colombia",earthquake,,14.8,,7.0,reviewed,us,us
+2002-04-14T09:10:29.570Z,5.728,-76.102,61.5,4.3,mb,39.0,,,1.12,us,usp000b2cj,2014-11-07T01:15:25.145Z,"13 km W of Betania, Colombia",earthquake,,,,15.0,reviewed,us,us
+2002-04-26T01:36:25.590Z,6.639,-73.61,33.0,5.2,mwc,229.0,,,1.04,us,usp000b36h,2022-05-02T15:51:40.657Z,"12 km WSW of El Carmen de Chucurí, Colombia",earthquake,,,,,reviewed,us,hrv
+2002-07-24T19:38:06.790Z,4.57,-74.181,33.0,4.0,mb,11.0,,,0.95,us,usp000b8q7,2014-11-07T01:16:06.517Z,"4 km ESE of Soacha, Colombia",earthquake,,,,3.0,reviewed,us,us
+2002-09-11T16:58:49.800Z,5.683,-77.351,33.0,5.0,mb,23.0,,,0.97,us,usp000bc0e,2014-11-07T01:16:29.967Z,"9 km WSW of Nuquí, Colombia",earthquake,,,,13.0,reviewed,us,us
+2002-09-11T18:36:42.730Z,5.972,-77.248,33.0,4.4,mb,25.0,,,1.36,us,usp000bc0n,2014-11-07T01:16:29.979Z,"28 km N of Nuquí, Colombia",earthquake,,,,20.0,reviewed,us,us
+2002-09-28T17:40:16.770Z,3.957,-75.549,104.0,4.1,mb,18.0,,,1.42,us,usp000bdbq,2014-11-07T01:16:35.505Z,"8 km SE of Roncesvalles, Colombia",earthquake,,58.6,,5.0,reviewed,us,us
+2002-11-23T23:56:43.020Z,3.288,-74.476,63.7,5.1,mwc,110.0,,,0.93,us,usp000bj8z,2022-05-02T16:17:55.924Z,"37 km ESE of Colombia, Colombia",earthquake,,7.5,,,reviewed,us,hrv
+2003-01-08T14:29:10.310Z,6.036,-77.388,33.0,5.7,mwc,126.0,,,1.0,us,usp000bn8j,2022-05-02T16:21:45.563Z,"21 km S of Bahía Solano, Colombia",earthquake,,,,,reviewed,us,hrv
+2003-01-08T14:35:58.450Z,6.032,-77.231,33.0,4.8,mb,68.0,,,1.09,us,usp000bn8m,2022-05-02T16:21:46.784Z,"28 km SE of Bahía Solano, Colombia",earthquake,,,,37.0,reviewed,us,us
+2003-01-08T15:42:07.710Z,6.185,-76.857,33.0,4.1,mb,15.0,,,1.37,us,usp000bn8p,2014-11-07T01:17:33.715Z,"41 km S of Bellavista, Colombia",earthquake,,,,3.0,reviewed,us,us
+2003-01-14T05:52:11.670Z,4.894,-76.309,104.7,4.3,mb,54.0,,,0.92,us,usp000bnhh,2014-11-07T01:17:35.231Z,"8 km W of San José del Palmar, Colombia",earthquake,,,,24.0,reviewed,us,us
+2003-01-22T15:55:33.930Z,3.642,-74.369,33.0,4.5,mb,51.0,,,1.15,us,usp000bnzz,2014-11-07T01:17:37.228Z,"40 km SSE of Cabrera, Colombia",earthquake,,,,27.0,reviewed,us,us
+2003-03-30T01:47:20.880Z,4.666,-75.724,33.0,4.1,mb,11.0,193.3,,1.09,us,usp000btuu,2014-11-07T01:18:10.000Z,"4 km SSE of Ulloa, Colombia",earthquake,,,,4.0,reviewed,us,us
+2003-05-11T07:22:37.100Z,5.875,-76.904,79.2,3.9,mb,9.0,130.0,,0.58,us,usp000bx0n,2014-11-07T01:18:36.155Z,"33 km NW of Quibdó, Colombia",earthquake,,15.7,,2.0,reviewed,us,us
+2003-05-23T05:17:25.620Z,5.657,-73.622,144.9,3.9,mb,28.0,115.0,,0.91,us,usp000bxxa,2014-11-07T01:18:41.317Z,"4 km N of Sutamarchán, Colombia",earthquake,,,,9.0,reviewed,us,us
+2003-07-14T00:59:57.290Z,4.091,-76.604,67.2,4.5,mb,87.0,69.6,,0.94,us,usp000c2ej,2014-11-07T01:19:12.279Z,"22 km NW of Darien, Colombia",earthquake,,,,32.0,reviewed,us,us
+2003-09-27T02:48:20.140Z,6.688,-74.067,33.0,4.4,mb,55.0,79.7,,0.77,us,usp000c8rv,2014-11-07T01:19:57.545Z,"4 km NNW of Puerto Parra, Colombia",earthquake,,,,32.0,reviewed,us,us
+2003-10-30T13:09:05.350Z,4.79,-76.284,124.1,4.7,mb,85.0,93.0,,0.93,us,usp000cbmq,2014-11-07T01:20:17.352Z,"7 km WNW of El Cairo, Colombia",earthquake,,8.6,,41.0,reviewed,us,us
+2003-11-02T16:04:07.090Z,4.489,-76.552,99.3,4.5,mb,26.0,66.9,,1.25,us,usp000cbwz,2014-11-07T01:20:23.284Z,"20 km SSE of Sipí, Colombia",earthquake,,,,1.0,reviewed,us,us
+2003-11-06T09:32:53.170Z,6.871,-76.436,33.0,4.0,mb,12.0,150.8,,1.29,us,usp000cc6p,2014-11-07T01:20:25.168Z,"23 km SW of Dabeiba, Colombia",earthquake,,,,5.0,reviewed,us,us
+2003-12-14T10:11:38.220Z,5.208,-77.192,68.6,3.9,mb,12.0,75.2,,1.38,us,usp000cf88,2014-11-07T01:20:45.129Z,"34 km NE of Pizarro, Colombia",earthquake,,18.2,,1.0,reviewed,us,us
+2004-01-15T00:25:05.010Z,4.14,-76.113,154.5,4.7,mb,138.0,75.2,,0.75,us,usp000chwz,2014-11-07T01:21:04.393Z,"6 km ESE of Andalucía, Colombia",earthquake,,,,68.0,reviewed,us,us
+2004-02-12T15:23:06.650Z,4.446,-76.244,142.5,4.5,mb,11.0,155.9,,0.86,us,usp000cm1w,2014-11-07T01:21:20.730Z,"6 km S of El Dovio, Colombia",earthquake,,23.8,,2.0,reviewed,us,us
+2004-03-29T06:27:21.670Z,3.935,-75.7,67.5,4.6,mb,93.0,75.6,,0.76,us,usp000cr6g,2014-11-07T01:21:48.578Z,"13 km SW of Roncesvalles, Colombia",earthquake,,6.2,,33.0,reviewed,us,us
+2004-03-31T05:51:17.940Z,5.473,-76.602,40.7,3.9,mb,25.0,58.9,,1.24,us,usp000crbc,2014-11-07T01:21:48.994Z,"6 km WSW of Lloró, Colombia",earthquake,,11.2,,4.0,reviewed,us,us
+2004-04-27T05:38:41.140Z,6.053,-76.267,57.9,4.1,mb,13.0,72.9,,1.3,us,usp000cthh,2014-11-07T01:22:06.643Z,"32 km WSW of Betulia, Colombia",earthquake,,,,2.0,reviewed,us,us
+2004-05-04T16:12:34.020Z,6.529,-74.37,27.2,3.6,mb,11.0,96.1,,0.91,us,usp000cu5m,2014-11-07T01:22:14.608Z,"5 km NE of Puerto Berrío, Colombia",earthquake,,27.2,,1.0,reviewed,us,us
+2004-08-11T13:59:06.380Z,3.562,-76.487,44.2,3.5,mb,5.0,180.0,,1.31,us,usp000d1yc,2014-11-07T01:23:11.167Z,"2 km SSE of Yumbo, Colombia",earthquake,,16.7,,1.0,reviewed,us,us
+2004-08-22T23:35:52.750Z,4.501,-76.019,113.2,4.3,mb,36.0,63.5,,1.08,us,usp000d2pd,2014-11-07T01:23:15.200Z,"3 km SE of La Victoria, Colombia",earthquake,,8.0,,15.0,reviewed,us,us
+2004-09-16T06:53:19.540Z,3.944,-76.894,103.3,4.2,mb,29.0,68.8,,0.83,us,usp000d4ca,2014-11-07T01:23:29.635Z,"16 km ENE of Buenaventura, Colombia",earthquake,,6.8,,9.0,reviewed,us,us
+2004-10-14T05:04:33.430Z,6.713,-77.136,56.2,4.2,mb,19.0,77.2,,1.55,us,usp000d6c1,2014-11-07T01:23:45.135Z,"29 km WNW of Vigía del Fuerte, Colombia",earthquake,,19.2,,5.0,reviewed,us,us
+2004-11-16T01:57:55.280Z,4.865,-77.177,15.0,3.8,mb,12.0,78.9,,1.34,us,usp000d8je,2014-11-07T01:24:01.397Z,"23 km ESE of Pizarro, Colombia",earthquake,,,,4.0,reviewed,us,us
+2004-11-16T21:32:41.240Z,5.135,-76.906,84.3,4.2,mb,12.0,154.1,,0.83,us,usp000d8m0,2014-11-07T01:24:01.594Z,"24 km W of Istmina, Colombia",earthquake,,60.1,,3.0,reviewed,us,us
+2004-12-01T14:06:24.460Z,4.833,-77.375,10.0,3.4,mb,11.0,76.5,,1.07,us,usp000d9qt,2014-11-07T01:24:10.803Z,"13 km S of Pizarro, Colombia",earthquake,,,,2.0,reviewed,us,us
+2004-12-15T15:18:56.170Z,6.273,-73.98,112.7,4.1,mb,14.0,92.7,,0.87,us,usp000das5,2014-11-07T01:24:17.577Z,"5 km SW of Cimitarra, Colombia",earthquake,,8.4,,4.0,reviewed,us,us
+2004-12-19T20:50:08.490Z,5.871,-74.27,116.2,4.0,mb,6.0,119.6,,1.56,us,usp000db1p,2014-11-07T01:24:19.489Z,"25 km NNW of Otanche, Colombia",earthquake,,13.9,,1.0,reviewed,us,us
+2005-02-18T12:56:05.680Z,5.007,-76.298,113.8,4.5,mb,10.0,76.3,,0.77,us,usp000dgew,2014-11-07T01:25:01.051Z,"14 km NNW of San José del Palmar, Colombia",earthquake,,11.2,,2.0,reviewed,us,us
+2005-02-18T13:52:14.920Z,5.198,-73.621,160.4,3.8,mb,13.0,104.6,,0.83,us,usp000dgf0,2014-11-07T01:25:01.057Z,"3 km SW of Villapinzón, Colombia",earthquake,,6.9,,2.0,reviewed,us,us
+2005-02-18T18:44:45.530Z,4.642,-77.347,73.6,4.4,mb,31.0,76.5,,0.65,us,usp000dgff,2014-11-07T01:25:01.112Z,"34 km S of Pizarro, Colombia",earthquake,,10.8,,13.0,reviewed,us,us
+2005-03-08T15:59:43.870Z,4.42,-75.946,65.9,5.0,mwc,149.0,52.4,,1.02,us,usp000dhtn,2025-12-19T23:21:03.021Z,"14 km ENE of Zarzal, Colombia",earthquake,,,,,reviewed,us,hrv
+2005-04-21T03:39:24.120Z,5.014,-76.269,102.6,5.2,mwc,293.0,57.4,,0.86,us,usp000dnw4,2025-12-19T23:22:08.136Z,"13 km NNW of San José del Palmar, Colombia",earthquake,,,,,reviewed,us,hrv
+2005-05-21T08:37:18.740Z,4.484,-75.613,158.3,4.4,mb,15.0,140.1,,1.1,us,usp000dr98,2014-11-07T01:25:56.617Z,"5 km SSE of Calarcá, Colombia",earthquake,,11.4,,1.0,reviewed,us,us
+2005-06-06T00:52:07.820Z,3.937,-76.396,135.2,3.6,mb,16.0,82.2,,0.72,us,usp000dsaw,2014-11-07T01:26:07.938Z,"8 km N of Yotoco, Colombia",earthquake,,7.7,,4.0,reviewed,us,us
+2005-06-11T01:56:01.020Z,5.142,-76.104,114.9,4.0,mb,14.0,78.8,,1.38,us,usp000dspv,2014-11-07T01:26:10.185Z,"12 km SW of Pueblo Rico, Colombia",earthquake,,11.2,,1.0,reviewed,us,us
+2005-06-22T08:07:56.870Z,4.039,-75.291,10.1,3.4,mb,8.0,111.2,,0.95,us,usp000dtnu,2014-11-07T01:26:16.269Z,"13 km E of Playarrica, Colombia",earthquake,,15.7,,1.0,reviewed,us,us
+2005-07-13T14:49:26.080Z,6.773,-76.571,56.6,4.1,mb,13.0,77.8,,1.11,us,usp000dv4k,2014-11-07T01:26:29.148Z,"35 km SE of Murindó, Colombia",earthquake,,14.1,,4.0,reviewed,us,us
+2005-08-14T16:49:51.660Z,6.864,-76.314,53.0,4.2,mb,18.0,69.3,,1.15,us,usp000dxax,2014-11-07T01:26:49.038Z,"15 km SSW of Dabeiba, Colombia",earthquake,,11.2,,2.0,reviewed,us,us
+2005-08-14T17:47:13.230Z,6.828,-76.325,37.8,4.6,mb,85.0,59.0,,0.77,us,usp000dxb2,2014-11-07T01:26:49.045Z,"18 km WSW of Uramita, Colombia",earthquake,,8.3,,47.0,reviewed,us,us
+2005-09-21T11:06:23.460Z,6.864,-76.406,40.1,4.5,mb,40.0,71.0,,0.99,us,usp000dzv7,2014-11-07T01:27:06.868Z,"21 km SW of Dabeiba, Colombia",earthquake,,12.4,,14.0,reviewed,us,us
+2005-10-02T22:07:22.930Z,4.417,-76.532,98.9,4.7,mb,155.0,65.2,,0.99,us,usp000e0ru,2014-11-07T01:27:15.890Z,"29 km SSE of Sipí, Colombia",earthquake,,,,64.0,reviewed,us,us
+2005-10-11T01:10:55.510Z,6.285,-77.371,85.8,3.9,mb,9.0,86.9,,0.8,us,usp000e1js,2014-11-07T01:27:22.242Z,"7 km NNE of Bahía Solano, Colombia",earthquake,,35.8,,1.0,reviewed,us,us
+2005-11-15T15:51:01.730Z,5.963,-77.068,35.0,4.4,mb,18.0,154.2,,1.06,us,usp000e47z,2014-11-07T01:27:39.644Z,"35 km NE of Nuquí, Colombia",earthquake,,,,10.0,reviewed,us,us
+2005-12-22T11:17:53.820Z,4.704,-76.105,117.3,3.9,mb,16.0,94.9,,1.21,us,usp000e6m6,2014-11-07T01:27:55.714Z,"2 km SE of Argelia, Colombia",earthquake,,10.9,,5.0,reviewed,us,us
+2005-12-26T14:17:32.300Z,5.286,-73.667,156.8,4.0,mb,8.0,114.1,,1.44,us,usp000e6ys,2014-11-07T01:27:57.264Z,"5 km ESE of Lenguazaque, Colombia",earthquake,,10.5,,4.0,reviewed,us,us
+2005-12-26T23:37:30.060Z,5.083,-75.867,123.8,4.6,mb,84.0,59.8,,0.82,us,usp000e6zv,2014-11-07T01:27:57.366Z,"2 km NNE of Viterbo, Colombia",earthquake,,5.3,,42.0,reviewed,us,us
+2006-01-04T10:40:19.540Z,6.77,-76.883,55.5,4.0,mb,11.0,116.9,,0.7,us,usp000e7jx,2014-11-07T01:28:03.716Z,"20 km N of Vigía del Fuerte, Colombia",earthquake,,28.7,,1.0,reviewed,us,us
+2006-01-17T18:13:50.380Z,6.414,-73.617,127.9,3.4,mb,13.0,116.4,,0.89,us,usp000e8cg,2014-11-07T01:28:06.808Z,"20 km NW of Contratación, Colombia",earthquake,,9.8,,1.0,reviewed,us,us
+2006-01-21T21:10:39.980Z,3.712,-73.981,14.1,4.7,mb,25.0,114.5,,1.43,us,usp000e8mh,2014-11-07T01:28:08.145Z,"18 km WSW of Cubarral, Colombia",earthquake,,,,4.0,reviewed,us,us
+2006-02-13T15:06:53.400Z,6.283,-76.589,108.4,3.8,mb,11.0,90.9,,1.3,us,usp000ea0k,2014-11-07T01:28:18.292Z,"44 km SE of Bellavista, Colombia",earthquake,,29.9,,1.0,reviewed,us,us
+2006-03-11T15:40:30.770Z,6.855,-76.667,44.6,4.6,mb,20.0,98.0,,1.46,us,usp000ebyn,2014-11-07T01:28:30.829Z,"21 km SE of Murindó, Colombia",earthquake,,12.8,,12.0,reviewed,us,us
+2006-03-15T01:17:35.230Z,4.797,-75.319,35.9,3.8,mb,11.0,76.9,,0.77,us,usp000ec63,2014-11-07T01:28:31.737Z,"18 km WSW of Murillo, Colombia",earthquake,,11.5,,1.0,reviewed,us,us
+2006-04-17T16:23:31.210Z,4.928,-76.035,140.8,3.9,mb,10.0,116.0,,0.98,us,usp000eesn,2014-11-07T01:28:51.293Z,"1 km NNE of El Águila, Colombia",earthquake,,10.2,,2.0,reviewed,us,us
+2006-04-28T17:39:14.370Z,6.893,-76.258,57.9,3.9,mb,15.0,97.6,,1.41,us,usp000efq7,2014-11-07T01:28:55.867Z,"9 km W of Uramita, Colombia",earthquake,,26.8,,2.0,reviewed,us,us
+2006-04-30T11:41:54.200Z,4.024,-76.512,96.9,4.3,mb,64.0,67.4,,0.8,us,usp000efub,2014-11-07T01:28:56.464Z,"10 km NNW of Darien, Colombia",earthquake,,6.6,,36.0,reviewed,us,us
+2006-05-28T15:47:11.710Z,4.508,-76.551,118.8,4.4,mb,6.0,123.1,,1.26,us,usp000ej60,2014-11-07T01:29:12.299Z,"19 km SSE of Sipí, Colombia",earthquake,,28.8,,1.0,reviewed,us,us
+2006-06-25T11:13:05.650Z,3.994,-76.488,111.9,3.5,mb,11.0,84.3,,1.22,us,usp000em8g,2014-11-07T01:29:27.787Z,"6 km N of Darien, Colombia",earthquake,,20.9,,1.0,reviewed,us,us
+2006-07-19T03:53:13.810Z,3.322,-74.371,65.7,3.3,mb,7.0,103.9,,1.1,us,usp000ep25,2014-11-07T01:29:43.053Z,"36 km W of Mesetas, Colombia",earthquake,,14.8,,3.0,reviewed,us,us
+2006-12-03T17:32:11.250Z,4.185,-76.239,76.2,3.0,mb,8.0,101.7,,0.55,us,usp000ezeu,2014-11-07T01:31:04.594Z,"6 km ENE of Riofrío, Colombia",earthquake,,11.1,,1.0,reviewed,us,us
+2006-12-03T19:41:21.180Z,4.879,-77.372,67.2,3.6,mb,9.0,100.4,,0.89,us,usp000ezf0,2014-11-07T01:31:04.616Z,"8 km S of Pizarro, Colombia",earthquake,,13.2,,1.0,reviewed,us,us
+2006-12-04T04:39:13.240Z,5.634,-73.752,143.5,3.7,mb,7.0,153.8,,1.38,us,usp000ezfr,2014-11-07T01:31:04.852Z,"7 km SSE of Saboyá, Colombia",earthquake,,19.5,,1.0,reviewed,us,us
+2007-01-19T03:16:33.500Z,4.504,-75.154,55.6,3.8,mb,15.0,85.9,,0.94,us,usp000f2yt,2014-11-07T01:31:24.483Z,"11 km NE of Ibagué, Colombia",earthquake,,20.0,,5.0,reviewed,us,us
+2007-02-04T17:08:07.600Z,5.006,-76.455,111.1,4.2,mb,72.0,61.5,,0.8,us,usp000f49a,2014-11-07T01:31:34.300Z,"17 km ENE of Nóvita, Colombia",earthquake,,,,31.0,reviewed,us,us
+2007-03-12T05:31:46.960Z,5.324,-73.761,156.2,4.1,mb,14.0,73.4,,0.93,us,usp000f6j0,2014-11-07T01:31:51.666Z,"5 km WNW of Lenguazaque, Colombia",earthquake,,6.7,,3.0,reviewed,us,us
+2007-03-12T09:17:19.410Z,3.889,-74.726,54.0,4.6,mb,44.0,61.7,,1.17,us,usp000f6jc,2014-11-07T01:31:51.709Z,"3 km NW of Tres Esquinas, Colombia",earthquake,,,,11.0,reviewed,us,us
+2007-04-09T14:14:32.200Z,5.482,-76.702,150.0,4.3,mb,6.0,130.7,,1.16,us,usp000f962,2014-11-07T01:32:09.302Z,"16 km NNE of El Cantón de San Pablo, Colombia",earthquake,,,,1.0,reviewed,us,us
+2007-04-10T00:33:38.440Z,4.03,-76.974,120.4,3.9,mb,9.0,161.0,,0.78,us,usp000f97c,2014-11-07T01:32:09.457Z,"17 km NNE of Buenaventura, Colombia",earthquake,,17.5,,2.0,reviewed,us,us
+2007-04-24T08:53:34.030Z,5.626,-75.891,52.6,5.1,mwc,181.0,50.8,,1.11,us,usp000fafp,2022-05-02T20:12:02.437Z,"3 km SSW of Andes, Colombia",earthquake,,,,,reviewed,us,gcmt
+2007-05-08T22:03:08.150Z,4.609,-76.155,134.5,4.0,mb,28.0,75.6,,0.93,us,usp000fbj9,2014-11-07T01:32:25.877Z,"6 km NE of Versalles, Colombia",earthquake,,8.0,,7.0,reviewed,us,us
+2007-05-13T02:30:27.970Z,6.765,-76.926,48.8,4.0,mb,24.0,91.7,,0.97,us,usp000fbvr,2014-11-07T01:32:27.669Z,"19 km N of Vigía del Fuerte, Colombia",earthquake,,10.0,,9.0,reviewed,us,us
+2007-05-17T00:56:59.310Z,4.796,-75.931,153.3,4.1,mb,15.0,61.6,,0.79,us,usp000fc44,2014-11-07T01:32:28.790Z,"5 km NNW of Cartago, Colombia",earthquake,,9.3,,5.0,reviewed,us,us
+2007-05-27T07:55:58.690Z,3.714,-75.62,15.4,4.7,mb,158.0,46.6,,1.08,us,usp000fcv4,2014-11-07T01:32:32.265Z,"15 km W of Chaparral, Colombia",earthquake,,,,51.0,reviewed,us,us
+2007-07-10T05:25:37.000Z,3.84,-75.64,3.0,4.4,mb,64.0,38.1,,,us,usp000ffwy,2014-11-07T01:32:56.214Z,"19 km SSW of Roncesvalles, Colombia",earthquake,,,,25.0,reviewed,rsnc,us
+2007-07-15T19:30:00.080Z,3.8,-75.589,35.0,4.8,mb,143.0,38.2,,0.94,us,usp000fg95,2014-11-07T01:32:58.096Z,"14 km NW of Chaparral, Colombia",earthquake,,,,61.0,reviewed,us,us
+2007-08-07T22:08:18.600Z,4.63,-76.31,120.0,3.3,mb,15.0,82.0,,,us,usp000fj4e,2014-11-07T01:33:13.010Z,"13 km WNW of Versalles, Colombia",earthquake,,,,1.0,reviewed,rsnc,us
+2007-08-24T17:45:50.110Z,4.178,-76.333,140.8,4.8,mb,9.0,130.9,,1.43,us,usp000fkm3,2014-11-07T01:33:22.553Z,"4 km SSW of Trujillo, Colombia",earthquake,,10.8,,1.0,reviewed,us,us
+2007-08-31T23:05:41.970Z,5.059,-76.567,95.3,4.7,mb,16.0,80.6,,1.14,us,usp000fm3s,2014-11-07T01:33:25.109Z,"9 km ESE of Condoto, Colombia",earthquake,,9.4,,2.0,reviewed,us,us
+2007-10-22T22:43:04.000Z,3.83,-76.85,65.3,4.3,mb,24.0,51.6,,,us,usp000fr31,2014-11-07T01:33:58.537Z,"20 km ESE of Buenaventura, Colombia",earthquake,,,,2.0,reviewed,rsnc,us
+2007-11-01T12:20:23.420Z,6.778,-76.292,25.2,4.8,mb,131.0,49.5,,0.95,us,usp000frru,2014-11-07T01:34:04.701Z,"17 km W of Frontino, Colombia",earthquake,,,,62.0,reviewed,us,us
+2008-01-02T01:27:39.880Z,6.856,-76.161,68.1,3.8,mb,10.0,88.5,,0.96,us,usp000fvtu,2014-11-07T01:34:35.453Z,"5 km SSE of Uramita, Colombia",earthquake,,15.4,,1.0,reviewed,us,us
+2008-01-23T00:24:37.260Z,4.043,-76.698,62.6,3.9,mb,15.0,78.0,,1.07,us,usp000fx8s,2014-11-07T01:34:45.171Z,"26 km WNW of Darien, Colombia",earthquake,,12.7,,3.0,reviewed,us,us
+2008-03-18T13:20:30.980Z,6.116,-73.732,128.9,4.4,mb,12.0,85.2,,0.79,us,usp000g1r4,2014-11-07T01:35:16.506Z,"12 km WNW of Chipatá, Colombia",earthquake,,7.3,,1.0,reviewed,us,us
+2008-03-25T07:38:13.960Z,5.123,-74.359,27.6,4.7,mb,108.0,57.0,,0.84,us,usp000g2aw,2022-07-13T20:37:28.760Z,"1 km WNW of Vergara, Colombia",earthquake,,,,66.0,reviewed,us,us
+2008-03-31T23:15:24.930Z,4.515,-75.787,85.1,4.4,mb,59.0,62.9,,0.96,us,usp000g2uq,2014-11-07T01:35:22.711Z,"6 km N of La Tebaida, Colombia",earthquake,,6.1,,12.0,reviewed,us,us
+2008-04-12T20:13:24.630Z,6.634,-76.516,39.6,4.2,mb,18.0,71.0,,1.62,us,usp000g3sw,2014-11-07T01:35:36.454Z,"41 km ENE of Bellavista, Colombia",earthquake,,13.4,,4.0,reviewed,us,us
+2008-04-15T22:28:51.620Z,5.312,-76.845,69.9,4.3,mb,22.0,60.5,,1.1,us,usp000g411,2014-11-07T01:35:37.725Z,"12 km WSW of El Cantón de San Pablo, Colombia",earthquake,,7.2,,2.0,reviewed,us,us
+2008-05-24T17:08:15.530Z,4.39,-73.74,10.0,4.1,mb,16.0,76.6,,1.4,us,usp000g7ny,2014-11-07T01:36:05.370Z,"5 km NW of El Calvario, Colombia",earthquake,,,,3.0,reviewed,us,us
+2008-05-24T19:20:42.490Z,4.33,-73.764,8.9,5.9,mwc,466.0,26.4,,0.96,us,usp000g7p6,2022-07-13T18:58:34.251Z,"6 km WSW of El Calvario, Colombia",earthquake,,6.2,,,reviewed,us,us
+2008-05-24T20:08:02.100Z,4.319,-73.807,22.6,4.3,mb,31.0,83.0,,0.99,us,usp000g7pc,2014-11-07T01:36:05.446Z,"6 km ESE of Quetame, Colombia",earthquake,,10.3,,9.0,reviewed,us,us
+2008-05-24T20:21:30.610Z,4.271,-73.875,16.8,4.3,mb,25.0,87.0,,0.92,us,usp000g7pe,2014-11-07T01:36:05.450Z,"6 km SSW of Quetame, Colombia",earthquake,,9.7,,10.0,reviewed,us,us
+2008-05-24T20:36:05.820Z,4.317,-73.802,10.0,4.3,mb,15.0,107.9,,1.62,us,usp000g7pg,2014-11-07T01:36:05.455Z,"6 km ESE of Quetame, Colombia",earthquake,,,,4.0,reviewed,us,us
+2008-05-24T21:04:07.660Z,4.363,-73.88,10.0,3.5,mb,6.0,150.0,,1.51,us,usp000g7pj,2014-11-07T01:36:05.460Z,"3 km NNW of Quetame, Colombia",earthquake,,,,1.0,reviewed,us,us
+2008-05-25T09:39:54.780Z,4.509,-73.779,25.1,3.8,mb,11.0,70.9,,1.48,us,usp000g7rb,2014-11-07T01:36:06.176Z,"13 km E of Fómeque, Colombia",earthquake,,16.1,,1.0,reviewed,us,us
+2008-05-28T03:12:07.000Z,4.38,-73.83,4.0,4.0,ml,14.0,69.0,,,us,usp000g7yb,2014-11-07T01:36:07.219Z,"6 km NNE of Quetame, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+2008-06-02T23:50:25.000Z,4.42,-73.72,0.0,4.2,mb,36.0,70.9,,,us,usp000g8ef,2014-11-07T01:36:13.801Z,"7 km N of El Calvario, Colombia",earthquake,,,,9.0,reviewed,rsnc,us
+2008-06-03T02:48:35.200Z,4.46,-73.76,3.4,3.4,ml,10.0,91.2,,,us,usp000g8es,2014-11-07T01:36:13.850Z,"12 km NNW of El Calvario, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+2008-06-07T03:50:09.810Z,4.36,-73.943,26.6,4.0,mb,13.0,83.6,,1.05,us,usp000g8sn,2014-11-07T01:36:15.738Z,"2 km NNW of Fosca, Colombia",earthquake,,12.4,,2.0,reviewed,us,us
+2008-06-07T13:34:13.100Z,4.37,-73.82,0.0,3.6,ml,5.0,133.9,,,us,usp000g8tx,2014-11-07T01:36:15.877Z,"6 km NE of Quetame, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+2008-07-13T13:45:55.930Z,4.493,-74.87,47.5,4.5,mb,22.0,86.1,,1.17,us,usp000gc24,2014-11-07T01:36:37.411Z,"5 km S of Piedras, Colombia",earthquake,,9.7,,1.0,reviewed,us,us
+2008-09-03T02:21:38.710Z,5.499,-73.981,124.6,3.9,mb,31.0,86.5,,0.57,us,usp000gg9r,2014-11-07T01:37:07.011Z,"6 km SSE of Maripí, Colombia",earthquake,,4.5,,16.0,reviewed,us,us
+2008-09-13T09:32:01.490Z,4.79,-75.517,132.9,5.7,mwb,456.0,38.6,,0.82,us,usp000ggze,2022-05-02T21:03:08.596Z,"14 km SE of Santa Rosa de Cabal, Colombia",earthquake,,,,,reviewed,us,us
+2008-10-23T21:19:57.070Z,5.556,-74.271,106.7,3.9,mb,15.0,86.5,,0.89,us,usp000gkw9,2014-11-07T01:37:31.848Z,"11 km WNW of Quípama, Colombia",earthquake,,6.7,,2.0,reviewed,us,us
+2008-10-31T20:07:45.860Z,3.994,-76.293,53.5,4.6,mb,90.0,65.3,,1.05,us,usp000gmhx,2014-11-07T01:37:34.820Z,"7 km W of San Pedro, Colombia",earthquake,,7.6,,42.0,reviewed,us,us
+2008-11-09T08:00:56.710Z,4.503,-75.312,2.7,4.5,mb,86.0,83.6,,1.08,us,usp000gn9r,2014-11-07T01:37:42.585Z,"11 km N of Coello, Colombia",earthquake,,7.1,,46.0,reviewed,us,us
+2008-11-19T22:56:23.890Z,3.522,-76.943,72.5,3.4,mb,13.0,76.4,,0.97,us,usp000gp2j,2014-11-07T01:37:46.204Z,"9 km SE of Buenaventura, Colombia",earthquake,,9.8,,1.0,reviewed,us,us
+2008-12-24T21:31:41.270Z,5.169,-73.603,159.9,3.4,mb,8.0,105.0,,1.26,us,usp000grdc,2014-11-07T01:38:02.339Z,"5 km S of Villapinzón, Colombia",earthquake,,9.4,,1.0,reviewed,us,us
+2009-01-13T19:47:52.270Z,5.772,-76.135,58.4,4.7,mb,86.0,52.6,,1.09,us,usp000gsjc,2022-07-15T03:23:03.432Z,"15 km SW of Ciudad Bolívar, Colombia",earthquake,,,,46.0,reviewed,us,us
+2009-01-18T03:13:54.750Z,4.82,-77.317,53.5,4.4,mb,21.0,64.9,,1.16,us,usp000gss7,2014-11-07T01:38:13.289Z,"15 km SSE of Pizarro, Colombia",earthquake,,8.9,,3.0,reviewed,us,us
+2009-05-01T15:26:28.030Z,6.292,-74.316,21.2,4.9,mb,29.0,140.6,,0.81,us,usp000gwr0,2014-11-07T01:38:53.680Z,"24 km SSE of Puerto Berrío, Colombia",earthquake,,22.0,,16.0,reviewed,us,us
+2009-05-01T15:44:33.010Z,6.809,-76.357,30.3,4.9,mb,100.0,44.4,,1.04,us,usp000gwr2,2022-07-15T09:18:06.366Z,"22 km WSW of Uramita, Colombia",earthquake,,,,56.0,reviewed,us,us
+2009-07-03T10:04:57.640Z,3.737,-75.642,51.9,5.2,mb,213.0,41.6,,0.84,us,usp000gywm,2022-07-15T13:03:23.214Z,"17 km W of Chaparral, Colombia",earthquake,,3.9,,116.0,reviewed,us,us
+2009-07-23T20:18:35.400Z,4.65,-76.81,26.0,4.5,mb,56.0,64.5,,,us,usp000gzjf,2014-11-07T01:39:21.055Z,"18 km W of Sipí, Colombia",earthquake,,,,22.0,reviewed,rsnc,us
+2009-09-08T08:26:01.800Z,4.655,-76.624,90.6,4.8,mwc,266.0,52.1,,0.75,us,usp000h1b5,2022-07-15T17:32:05.126Z,"2 km E of Sipí, Colombia",earthquake,,4.2,,,reviewed,us,gcmt
+2009-10-22T15:56:48.100Z,3.711,-76.517,134.4,4.6,mb,50.0,69.1,,0.88,us,usp000h393,2014-11-07T01:39:57.760Z,"8 km W of Vijes, Colombia",earthquake,,5.6,,21.0,reviewed,us,us
+2009-11-02T12:18:50.540Z,4.589,-76.04,101.9,5.0,mb,217.0,63.0,,0.84,us,usp000h3nw,2022-07-15T20:23:50.764Z,"5 km ESE of Toro, Colombia",earthquake,,4.6,,99.0,reviewed,us,us
+2009-12-18T14:30:03.390Z,3.047,-76.234,165.4,5.1,mwc,328.0,67.2,,0.93,us,usp000h55e,2025-12-22T15:42:31.990Z,"10 km NNE of Toribío, Colombia",earthquake,,,,,reviewed,us,gcmt
+2010-01-11T18:48:35.960Z,4.229,-75.756,180.1,4.8,mb,105.0,54.1,,0.89,us,usp000h5yy,2014-11-07T01:40:26.488Z,"9 km S of Génova, Colombia",earthquake,,,,56.0,reviewed,us,us
+2010-01-29T17:52:23.040Z,4.726,-75.971,131.5,4.9,mwc,227.0,52.5,,0.95,us,usp000h6s2,2022-07-16T01:38:25.589Z,"6 km WSW of Cartago, Colombia",earthquake,,,,,reviewed,us,gcmt
+2010-03-04T22:09:13.100Z,4.89,-75.49,130.9,4.9,mb,102.0,46.4,,,us,usp000h8qn,2022-07-16T04:57:29.780Z,"14 km E of Santa Rosa de Cabal, Colombia",earthquake,,,,47.0,reviewed,rsnc,us
+2010-03-18T13:47:01.000Z,3.18,-74.68,24.0,4.3,ml,8.0,101.3,,,us,usp000h9mt,2014-11-07T01:41:03.167Z,"25 km SSE of Colombia, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+2010-04-13T16:51:35.400Z,4.627,-76.445,102.7,4.5,mb,16.0,81.7,,,us,usp000hbb0,2022-07-16T10:39:24.426Z,"22 km E of Sipí, Colombia",earthquake,,,,5.0,reviewed,rsnc,us
+2010-07-26T03:48:17.010Z,4.483,-75.368,10.0,4.1,ml,11.0,76.3,,1.1,us,usp000hgu4,2014-11-07T01:42:01.908Z,"8 km ENE of Cajamarca, Colombia",earthquake,,,,,reviewed,us,rsnc
+2010-07-29T19:34:46.490Z,3.924,-74.999,51.4,5.1,mwc,165.0,64.7,,1.07,us,usp000hh42,2022-07-18T17:18:13.500Z,"1 km ESE of Saldaña, Colombia",earthquake,,4.2,,,reviewed,us,gcmt
+2010-08-30T19:28:00.900Z,3.798,-76.143,32.1,3.8,ml,10.0,140.8,,,us,usp000hjym,2014-11-07T01:42:18.880Z,"15 km WNW of La Cumbre, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+2010-10-01T00:20:12.070Z,3.382,-75.574,32.1,4.5,mb,37.0,93.1,,1.27,us,usp000hme2,2014-11-07T01:42:33.591Z,"3 km ESE of Santiago Pérez, Colombia",earthquake,,22.2,,26.0,reviewed,us,us
+2011-01-23T07:50:58.340Z,5.229,-76.184,109.6,4.5,mb,15.0,76.3,,1.32,us,usp000hthu,2014-11-07T01:43:28.793Z,"17 km W of Pueblo Rico, Colombia",earthquake,,10.5,,4.0,reviewed,us,us
+2011-01-27T14:06:47.000Z,4.39,-73.68,4.0,3.9,ml,7.0,107.7,,,us,usp000htqc,2014-11-07T01:43:30.479Z,"5 km NE of El Calvario, Colombia",earthquake,,,,,reviewed,rsnc,rsnc
+2011-01-29T00:05:16.760Z,4.791,-76.001,121.6,4.5,mb,132.0,52.6,,0.89,us,usp000htss,2014-11-07T01:43:30.916Z,"0 km SW of Ansermanuevo, Colombia",earthquake,,5.1,,86.0,reviewed,us,us
+2011-01-31T07:13:42.600Z,3.941,-76.395,97.5,4.9,mb,253.0,53.3,,0.92,us,usp000htwj,2022-07-19T03:18:25.227Z,"8 km N of Yotoco, Colombia",earthquake,,3.6,,153.0,reviewed,us,us
+2011-02-21T11:31:24.330Z,4.605,-76.762,90.8,4.6,mb,31.0,64.7,,1.21,us,usp000huuy,2014-11-07T01:43:41.939Z,"14 km WSW of Sipí, Colombia",earthquake,,8.0,,1.0,reviewed,us,us
+2011-03-20T13:39:59.620Z,4.883,-76.046,132.5,4.6,mb,149.0,61.0,,0.85,us,usp000hy1z,2022-07-19T09:24:46.179Z,"3 km S of El Águila, Colombia",earthquake,,5.4,,95.0,reviewed,us,us
+2011-06-01T22:58:01.050Z,4.79,-75.767,79.5,5.0,mb,249.0,61.2,,0.95,us,usp000j2jj,2022-07-19T16:34:26.677Z,"8 km WSW of Pereira, Colombia",earthquake,,4.4,,168.0,reviewed,us,us
+2011-07-06T04:16:15.000Z,5.67,-76.09,36.0,4.7,mb,166.0,58.6,,,us,usp000j47n,2022-07-19T19:29:05.371Z,"15 km SW of Betania, Colombia",earthquake,,,,112.0,reviewed,rsnc,us
+2011-07-09T10:57:35.030Z,3.329,-75.882,182.8,4.3,mb,36.0,97.5,,0.94,us,usp000j4eh,2014-11-07T01:45:18.986Z,"21 km NNW of Gaitania, Colombia",earthquake,,5.7,,26.0,reviewed,us,us
+2011-10-07T16:42:13.830Z,3.754,-76.105,180.1,4.6,mb,15.0,91.6,,1.15,us,usp000j91t,2015-03-24T01:21:37.596Z,"9 km WNW of La Cumbre, Colombia",earthquake,,8.0,,5.0,reviewed,us,us
+2012-02-08T09:38:14.540Z,5.333,-74.586,16.0,3.9,ml,22.0,66.4,,1.18,us,usp000jepa,2014-11-07T01:46:59.303Z,"7 km NNW of Cachipay, Colombia",earthquake,,11.0,,,reviewed,us,rsnc
+2012-03-01T01:41:11.220Z,4.214,-76.539,117.1,4.7,mb,87.0,55.5,,0.96,us,usp000jfmm,2015-03-24T01:46:56.025Z,"24 km W of Trujillo, Colombia",earthquake,,3.7,,39.0,reviewed,us,us
+2012-05-30T00:57:50.540Z,5.279,-73.71,156.3,4.2,mb,66.0,58.4,,0.88,us,usp000jm3w,2014-11-07T01:47:55.058Z,"3 km S of Lenguazaque, Colombia",earthquake,,3.8,,29.0,reviewed,us,us
+2012-06-20T17:38:31.890Z,6.47,-74.011,57.6,4.2,mb,36.0,59.3,,0.63,us,usp000jn0g,2014-11-07T01:48:07.353Z,"18 km NNW of Cimitarra, Colombia",earthquake,,5.5,,3.0,reviewed,us,us
+2012-06-27T03:47:52.000Z,3.755,-76.343,142.8,4.5,mb,106.0,64.6,,,us,usp000jn9m,2015-03-24T02:01:29.410Z,"1 km SW of Guacarí, Colombia",earthquake,,,,67.0,reviewed,rsnc,us
+2012-07-31T01:26:39.810Z,4.555,-75.918,63.1,4.5,mb,130.0,86.8,,0.71,us,usp000jpny,2015-03-24T02:01:32.649Z,"6 km ESE of Obando, Colombia",earthquake,,4.0,,104.0,reviewed,us,us
+2013-01-02T16:50:39.480Z,4.101,-76.274,145.4,4.6,mb,105.0,66.4,,0.86,us,usp000jxrc,2015-03-24T02:14:28.183Z,"6 km SSE of Riofrío, Colombia",earthquake,,,,60.0,reviewed,us,us
+2013-05-08T20:55:31.940Z,5.608,-77.211,10.0,4.6,mb,16.0,78.2,,1.22,us,usp000k0mp,2014-11-07T01:50:45.721Z,"13 km SSE of Nuquí, Colombia",earthquake,,,,1.0,reviewed,us,us
+2013-05-16T13:29:00.000Z,5.767,-77.262,28.6,4.6,mb,30.0,73.9,,1.07,us,usb000gwzj,2014-11-07T01:50:48.949Z,"6 km N of Nuquí, Colombia",earthquake,,15.9,,13.0,reviewed,us,us
+2013-05-23T16:32:09.090Z,4.206,-76.21,77.0,4.4,mb,21.0,112.6,,0.8,us,usb000h5xz,2014-11-07T01:50:53.366Z,"6 km W of Bugalagrande, Colombia",earthquake,,8.1,,16.0,reviewed,us,us
+2013-06-01T06:44:26.790Z,3.963,-76.251,111.2,4.0,mb,28.0,57.0,,0.84,us,usb000hb94,2014-11-07T01:50:58.086Z,"4 km SW of San Pedro, Colombia",earthquake,,12.9,,24.0,reviewed,us,us
+2013-08-27T23:22:06.450Z,3.806,-76.6281,81.12,4.8,mb,,69.0,2.517,0.82,us,usb000jcf8,2022-07-25T21:16:52.349Z,"11 km W of Restrepo, Colombia",earthquake,,3.5,0.046,,reviewed,us,us
+2013-10-08T02:20:08.240Z,4.181,-76.5791,81.66,4.0,mb,,121.0,2.34,0.67,us,usb000kcj2,2013-12-24T01:42:56.000Z,"29 km W of Trujillo, Colombia",earthquake,,10.0,0.149,,reviewed,us,us
+2013-11-17T15:18:01.590Z,4.4999,-75.806,177.5,4.5,mb,,83.0,1.513,1.39,us,usb000l4eg,2014-01-31T21:22:26.000Z,"5 km NNW of La Tebaida, Colombia",earthquake,,3.4,0.191,,reviewed,us,us
+2014-01-05T03:36:40.590Z,4.557,-76.644,53.91,5.5,mwb,,21.0,2.332,0.65,us,usc000lx2l,2022-07-26T04:38:32.590Z,"10 km S of Sipí, Colombia",earthquake,,3.8,0.059,28.0,reviewed,us,us
+2014-01-16T13:46:15.930Z,6.8138,-76.3581,5.66,4.2,mb,,65.0,0.99,1.19,us,usb000m25w,2014-03-22T00:05:17.000Z,"22 km WSW of Uramita, Colombia",earthquake,,6.2,0.373,2.0,reviewed,us,us
+2014-01-18T03:04:02.730Z,3.8636,-77.3899,9.63,4.3,mb,,106.0,2.416,0.57,us,usb000m3jk,2014-03-22T00:05:20.000Z,"39 km W of Buenaventura, Colombia",earthquake,,3.0,0.154,16.0,reviewed,us,us
+2014-04-17T18:12:32.080Z,6.4994,-76.4215,44.93,4.5,mb,,136.0,2.658,1.17,us,usb000pp7s,2014-07-04T01:33:26.000Z,"37 km WNW of Urrao, Colombia",earthquake,,5.8,0.145,16.0,reviewed,us,us
+2014-05-14T19:05:02.010Z,6.8535,-75.4474,71.31,4.2,mb,,69.0,2.288,1.05,us,usc000radb,2014-08-09T02:53:42.000Z,"12 km SSW of Yarumal, Colombia",earthquake,,8.6,0.235,5.0,reviewed,us,us
+2014-06-04T18:53:49.200Z,3.2111,-76.2763,163.69,4.5,mb,,137.0,1.454,0.75,us,usc000razu,2014-08-30T17:02:53.000Z,"4 km ESE of Padilla, Colombia",earthquake,,8.4,0.059,85.0,reviewed,us,us
+2014-06-12T06:30:42.470Z,4.2284,-73.8904,42.39,4.2,mb,,74.0,0.748,0.74,us,usc000redn,2022-07-26T16:56:24.933Z,"8 km W of Guayabetal, Colombia",earthquake,,7.9,0.215,7.0,reviewed,us,us
+2014-06-21T12:31:28.890Z,4.461,-75.3232,192.26,4.4,mb,,95.0,0.869,1.1,us,usc000rpwl,2014-09-19T17:24:18.000Z,"7 km NNW of Coello, Colombia",earthquake,,6.0,0.12,21.0,reviewed,us,us
+2014-09-20T03:59:50.660Z,3.6983,-77.0039,98.37,4.0,mb,,68.0,2.907,0.99,us,usb000shcg,2014-12-19T00:05:22.040Z,"12 km N of Buenaventura, Colombia",earthquake,7.5,6.2,0.299,7.0,reviewed,us,us
+2014-10-19T02:20:34.390Z,4.9021,-75.8767,131.28,4.4,mb,,61.0,1.551,0.96,us,usb000sny7,2015-01-15T20:03:32.040Z,"0 km ENE of La Virginia, Colombia",earthquake,7.5,6.0,0.064,94.0,reviewed,us,us
+2014-10-31T21:24:30.200Z,4.8804,-76.2802,120.79,4.5,mb,,62.0,1.952,0.97,us,usc000st8z,2015-01-20T09:03:07.040Z,"5 km WSW of San José del Palmar, Colombia",earthquake,8.2,6.0,0.04,193.0,reviewed,us,us
+2015-02-21T22:26:45.600Z,4.67,-76.18,95.0,5.1,mb,,,,0.94,us,usc000ts6w,2025-12-22T17:03:57.356Z,"8 km SW of Argelia, Colombia",earthquake,6.9,4.4,0.035,279.0,reviewed,rsnc,us
+2015-04-07T14:00:20.320Z,5.4632,-76.5652,89.71,4.5,mb,,57.0,2.317,0.77,us,us10001vc2,2015-06-16T01:00:31.040Z,"4 km SSW of Lloró, Colombia",earthquake,8.1,7.1,0.093,34.0,reviewed,us,us
+2015-08-21T14:16:22.200Z,4.4812,-75.666,42.37,4.3,mb,,105.0,1.388,1.37,us,us100034d6,2022-07-31T23:14:43.983Z,"6 km SSW of Calarcá, Colombia",earthquake,7.2,9.2,0.119,20.0,reviewed,us,us
+2015-09-05T23:14:53.500Z,3.9474,-76.358,134.76,4.6,mb,,33.0,1.474,1.07,us,us20003guc,2022-08-01T03:41:48.041Z,"8 km NW of Guadalajara de Buga, Colombia",earthquake,6.3,4.7,0.046,138.0,reviewed,us,us
+2015-09-18T04:35:09.680Z,4.1776,-75.7522,15.52,4.7,mb,,64.0,0.974,1.08,us,us20003l3i,2022-08-01T06:13:33.586Z,"15 km S of Génova, Colombia",earthquake,5.0,3.8,0.038,210.0,reviewed,us,us
+2015-09-19T20:45:45.960Z,6.0444,-74.2489,18.49,4.7,mb,,37.0,1.169,1.18,us,us20003lzl,2022-08-01T06:32:24.561Z,"37 km WNW of La Belleza, Colombia",earthquake,3.9,3.6,0.057,92.0,reviewed,us,us
+2015-12-29T02:54:06.000Z,6.862,-76.701,5.7,5.0,mwr,,,,0.91,us,us10004a6p,2022-08-02T01:28:27.556Z,"18 km SE of Murindó, Colombia",earthquake,5.2,3.7,,,reviewed,rsnc,rsnc
+2016-01-10T10:33:51.930Z,5.9528,-76.4526,45.07,4.4,mb,,53.0,0.942,1.06,us,us10004d9z,2016-03-30T02:27:52.040Z,"36 km NE of Quibdó, Colombia",earthquake,5.9,6.4,0.126,18.0,reviewed,us,us
+2016-03-13T13:17:49.310Z,3.5663,-74.4325,52.64,4.5,mb,,82.0,1.275,1.14,us,us10004x75,2016-05-21T00:05:28.040Z,"44 km SSE of Villarrica, Colombia",earthquake,8.1,6.8,0.089,37.0,reviewed,us,us
+2016-03-17T08:46:03.160Z,5.4641,-74.4619,44.39,4.0,mb,,87.0,0.63,1.13,us,us20005aep,2022-08-02T17:35:41.417Z,"13 km NNE of Caparrapí, Colombia",earthquake,5.2,20.4,0.259,4.0,reviewed,us,us
+2016-07-09T12:55:51.000Z,6.541,-74.1,15.4,4.5,mb,,,,1.31,us,us20006ewa,2016-09-08T01:50:24.040Z,"13 km SSW of Puerto Parra, Colombia",earthquake,6.9,4.9,0.151,13.0,reviewed,rsnc,us
+2016-07-11T00:50:38.580Z,3.7039,-76.7513,101.6,4.3,mb,,56.0,2.708,0.9,us,us20006fq2,2016-09-08T01:50:27.040Z,"8 km NW of Dagua, Colombia",earthquake,4.1,11.0,0.096,32.0,reviewed,us,us
+2016-07-13T02:15:43.930Z,5.3471,-73.6464,148.76,4.2,mb,,69.0,2.086,0.96,us,us20006ftf,2016-09-08T01:50:29.040Z,"6 km SE of Guachetá, Colombia",earthquake,8.3,7.2,0.056,89.0,reviewed,us,us
+2016-08-21T21:17:57.370Z,3.873,-77.3886,75.82,3.7,mwr,,139.0,3.207,0.85,us,us20006tx8,2016-11-19T04:58:34.040Z,"39 km W of Buenaventura, Colombia",earthquake,8.8,16.9,,,reviewed,us,rsnc
+2016-10-31T00:20:11.640Z,3.4466,-74.4951,33.0,5.6,mww,,35.0,1.399,0.98,us,us1000735j,2022-05-03T18:56:14.765Z,"34 km ENE of Colombia, Colombia",earthquake,1.3,1.7,,,reviewed,us,us
+2016-10-31T02:05:58.040Z,3.4027,-74.5019,36.16,5.0,mww,,73.0,1.444,0.97,us,us1000735x,2022-05-03T18:03:06.469Z,"33 km E of Colombia, Colombia",earthquake,6.1,3.5,,,reviewed,us,us
+2016-11-26T19:32:38.630Z,5.5127,-73.9445,124.03,4.3,mb,,52.0,0.762,0.56,us,us10007cl9,2017-02-23T00:11:49.040Z,"8 km ESE of Maripí, Colombia",earthquake,8.4,6.6,0.089,36.0,reviewed,us,us
+2016-11-30T17:42:26.000Z,6.3,-75.86,28.0,3.6,mwr,,,,1.93,us,us10007dvx,2022-08-07T11:26:32.628Z,"10 km WSW of Ebéjico, Colombia",earthquake,9.0,6.9,,,reviewed,rsnc,rsnc
+2016-12-06T04:51:01.910Z,4.7443,-77.2476,36.23,4.7,mwr,,62.0,2.561,0.82,us,us10007f3m,2017-03-03T07:06:04.040Z,"26 km SSE of Pizarro, Colombia",earthquake,6.4,4.6,,,reviewed,us,rsnc
+2016-12-16T19:45:20.340Z,3.3938,-74.2744,61.75,4.5,mb,,65.0,1.442,0.99,us,us200081nl,2017-03-16T02:31:23.040Z,"25 km W of Mesetas, Colombia",earthquake,5.5,9.7,0.132,19.0,reviewed,us,us
+2016-12-22T08:59:29.290Z,4.7048,-77.2213,48.33,4.9,mb,,55.0,2.893,0.89,us,us10007ly9,2017-03-16T02:31:33.040Z,"31 km SSE of Pizarro, Colombia",earthquake,7.0,7.6,0.062,82.0,reviewed,us,us
+2017-01-19T12:01:04.900Z,5.899,-76.1462,64.45,4.7,mb,,79.0,2.097,1.25,us,us10007u36,2017-12-16T02:00:46.494Z,"14 km WNW of Ciudad Bolívar, Colombia",earthquake,7.0,7.3,0.078,50.0,reviewed,us,us
+2017-01-21T06:34:05.780Z,4.509,-74.1107,31.99,4.0,mb,,72.0,0.394,1.29,us,us10007ula,2023-03-27T04:27:53.895Z,"10 km NW of Chipaque, Colombia",earthquake,7.5,5.9,0.212,6.0,reviewed,us,us
+2017-01-24T19:35:38.100Z,4.0115,-76.7031,101.4,4.3,mb,,57.0,2.515,1.04,us,us10007v8x,2017-04-19T18:30:58.040Z,"25 km WNW of Darien, Colombia",earthquake,1.9,7.6,0.068,61.0,reviewed,us,us
+2017-01-28T15:49:35.240Z,6.6236,-76.9979,10.0,4.4,mb,,102.0,3.196,1.24,us,us10007vy1,2017-05-15T02:07:49.638Z,"11 km WNW of Vigía del Fuerte, Colombia",earthquake,2.6,1.9,0.131,17.0,reviewed,us,us
+2017-02-06T13:02:45.140Z,3.4493,-74.6715,37.95,5.5,mww,,47.0,1.429,1.04,us,us20008hx7,2022-05-03T18:10:51.164Z,"16 km ENE of Colombia, Colombia",earthquake,6.3,3.3,0.044,49.0,reviewed,us,us
+2017-04-29T10:06:33.260Z,3.816,-75.9283,58.65,4.8,mww,,64.0,1.9,1.22,us,us10008lzv,2017-07-21T02:32:11.040Z,"14 km NE of La Cumbre, Colombia",earthquake,5.0,4.9,0.098,10.0,reviewed,us,us
+2017-05-03T16:45:37.940Z,6.892,-76.3217,7.88,4.3,mb,,44.0,1.009,0.75,us,us10008nw5,2017-07-29T03:16:18.040Z,"13 km SSW of Dabeiba, Colombia",earthquake,5.9,1.4,0.187,8.0,reviewed,us,us
+2017-05-06T02:52:40.680Z,3.7583,-76.7291,74.95,4.4,mb,,84.0,2.632,0.85,us,us10008pzu,2017-07-29T03:16:24.040Z,"12 km NNW of Dagua, Colombia",earthquake,7.8,11.8,0.09,36.0,reviewed,us,us
+2017-06-19T20:02:34.460Z,4.9142,-76.7041,99.14,4.3,mb,,102.0,1.744,0.85,us,us20009nm7,2017-08-23T16:35:45.040Z,"11 km WSW of Nóvita, Colombia",earthquake,6.7,11.9,0.16,11.0,reviewed,us,us
+2017-07-02T19:26:28.710Z,3.5937,-73.9848,27.64,5.1,mb,,64.0,1.287,0.98,us,us1000969j,2022-05-03T18:32:38.292Z,"8 km NNE of Lejanías, Colombia",earthquake,6.5,4.2,0.028,429.0,reviewed,us,us
+2017-07-30T05:40:41.090Z,4.8565,-74.9998,10.0,4.7,mb,,80.0,0.676,1.19,us,us2000a2mh,2022-08-07T13:12:16.291Z,"8 km NNE of Junín, Colombia",earthquake,5.1,1.8,0.04,194.0,reviewed,us,us
+2017-07-30T05:57:05.060Z,4.7693,-75.1486,10.0,4.5,mb,,80.0,0.827,0.87,us,us2000a2mj,2017-10-18T01:54:09.040Z,"11 km SSE of Murillo, Colombia",earthquake,4.6,1.9,0.055,98.0,reviewed,us,us
+2017-11-15T02:12:17.850Z,3.7278,-76.1191,162.11,4.4,mb,,78.0,1.215,0.98,us,us2000bnnm,2018-02-06T02:45:34.040Z,"10 km W of La Cumbre, Colombia",earthquake,6.7,5.2,0.086,39.0,reviewed,us,us
+2017-11-16T00:56:07.710Z,4.7377,-76.1183,105.19,4.5,mb,,80.0,1.595,0.72,us,us2000bpce,2018-02-06T02:45:36.040Z,"1 km N of Argelia, Colombia",earthquake,4.3,7.2,0.061,80.0,reviewed,us,us
+2017-11-26T13:45:51.140Z,4.4736,-76.2508,131.99,4.3,mb,,94.0,1.958,0.79,us,us2000buhq,2018-02-20T09:06:03.040Z,"4 km SSW of El Dovio, Colombia",earthquake,7.2,5.9,0.058,85.0,reviewed,us,us
+2017-12-21T19:26:40.150Z,4.1427,-76.2035,156.27,4.6,mb,,91.0,2.002,0.76,us,us1000bung,2018-03-14T00:58:26.040Z,"5 km SW of Andalucía, Colombia",earthquake,7.8,6.3,0.051,114.0,reviewed,us,us
+2018-02-19T01:50:36.640Z,4.0967,-76.6247,103.17,4.8,mb,,52.0,2.413,1.0,us,us2000d4he,2018-05-22T02:00:16.040Z,Colombia,earthquake,7.3,3.5,0.033,280.0,reviewed,us,us
+2018-04-01T15:16:58.700Z,4.2525,-76.3511,98.22,4.3,mb,,53.0,3.794,1.35,us,us1000dc4l,2022-08-08T01:45:47.278Z,"5 km NW of Trujillo, Colombia",earthquake,8.8,5.4,0.125,22.0,reviewed,us,us
+2018-04-23T15:42:09.790Z,5.1865,-75.5438,110.03,5.3,mww,,21.0,1.264,0.95,us,us1000dqpz,2025-12-22T17:46:24.209Z,"3 km NW of Neira, Colombia",earthquake,6.8,4.1,0.048,42.0,reviewed,us,us
+2018-04-24T23:25:30.340Z,5.3035,-75.9188,10.0,3.7,mb,,101.0,1.655,0.46,us,us1000drr4,2018-07-25T21:36:31.040Z,"3 km WNW of Mistrató, Colombia",earthquake,8.1,2.0,0.504,1.0,reviewed,us,us
+2018-04-29T01:08:17.130Z,5.41,-76.1413,119.61,4.1,mb,,102.0,1.897,0.85,us,us1000du57,2018-07-25T21:37:48.040Z,"24 km NNW of Pueblo Rico, Colombia",earthquake,4.6,17.1,0.185,8.0,reviewed,us,us
+2018-05-01T19:19:51.510Z,3.3148,-74.1082,46.79,4.4,mb,,81.0,1.534,0.91,us,us1000dvhz,2018-07-27T20:20:32.040Z,"10 km SW of Mesetas, Colombia",earthquake,6.5,11.4,0.087,38.0,reviewed,us,us
+2018-06-22T20:08:53.150Z,3.8892,-76.2331,81.78,4.4,mb,,93.0,2.129,0.98,us,us1000ez04,2022-08-08T05:09:00.355Z,"7 km E of Guadalajara de Buga, Colombia",earthquake,7.4,7.9,0.074,52.0,reviewed,us,us
+2018-07-06T22:02:50.140Z,6.4556,-73.9347,99.64,4.0,mb,,127.0,1.645,0.7,us,us2000g2zl,2018-09-27T14:03:47.040Z,"15 km N of Cimitarra, Colombia",earthquake,7.5,10.4,0.212,6.0,reviewed,us,us
+2018-07-19T05:39:34.580Z,3.4257,-74.5982,47.77,5.1,mb,,40.0,1.436,0.83,us,us2000g8gz,2018-10-04T14:15:30.040Z,"23 km ENE of Colombia, Colombia",earthquake,5.4,6.0,0.023,609.0,reviewed,us,us
+2018-07-24T01:59:14.240Z,4.8949,-76.0266,128.08,4.4,mb,,93.0,1.7,0.73,us,us2000gf70,2018-10-09T16:43:32.040Z,"2 km SE of El Águila, Colombia",earthquake,8.4,7.0,0.071,58.0,reviewed,us,us
+2018-07-24T20:15:58.570Z,4.2587,-73.662,49.03,4.3,mb,,81.0,0.878,1.33,us,us2000gf7t,2018-10-09T16:43:27.040Z,"11 km W of Restrepo, Colombia",earthquake,3.4,14.3,0.177,9.0,reviewed,us,us
+2018-08-22T13:06:20.890Z,6.2832,-74.1118,10.0,4.5,mb,,106.0,1.094,1.33,us,us1000gftc,2018-11-01T17:50:55.040Z,"18 km W of Cimitarra, Colombia",earthquake,4.1,1.9,0.15,13.0,reviewed,us,us
+2018-10-24T20:02:45.100Z,4.7859,-76.2596,96.71,4.7,mb,,77.0,3.348,0.76,us,us1000hgnp,2022-08-08T09:27:14.509Z,"4 km WNW of El Cairo, Colombia",earthquake,8.0,7.5,0.082,45.0,reviewed,us,us
+2018-11-05T22:45:00.680Z,5.0188,-75.4271,133.68,4.4,mb,,42.0,1.115,1.14,us,us1000hqxx,2019-01-21T16:42:59.040Z,"10 km ESE of Villamaría, Colombia",earthquake,6.5,6.7,0.126,18.0,reviewed,us,us
+2019-01-26T12:32:26.830Z,3.0345,-75.7383,10.0,5.6,mww,,67.0,1.444,0.82,us,us2000j967,2025-12-22T17:53:40.482Z,"13 km NW of Santa María, Colombia",earthquake,6.4,1.8,0.046,46.0,reviewed,us,us
+2019-01-28T21:07:09.960Z,3.0835,-75.6461,13.06,5.5,mww,,73.0,1.49,1.13,us,us2000j9um,2025-12-22T17:53:42.138Z,"12 km S of Planadas, Colombia",earthquake,5.3,3.4,0.05,39.0,reviewed,us,us
+2019-02-10T02:21:48.270Z,4.7911,-75.4567,151.94,4.6,mb,,103.0,1.132,1.33,us,us2000jnh7,2019-04-25T15:32:02.040Z,"20 km ESE of Santa Rosa de Cabal, Colombia",earthquake,8.5,9.1,0.141,15.0,reviewed,us,us
+2019-02-14T21:09:47.720Z,5.7132,-76.1371,68.11,4.5,mb,,102.0,2.003,1.09,us,us2000ji5i,2019-05-01T22:00:44.040Z,"18 km WSW of Betania, Colombia",earthquake,6.1,8.9,0.096,32.0,reviewed,us,us
+2019-02-19T11:06:30.290Z,4.1984,-76.781,69.32,4.6,mb,,105.0,2.535,0.68,us,us2000jjyi,2019-05-11T17:40:39.040Z,"44 km NW of Darien, Colombia",earthquake,8.5,7.9,0.048,131.0,reviewed,us,us
+2019-03-23T19:21:17.998Z,4.5595,-76.223,122.0,6.1,mww,,20.0,1.916,1.09,us,us1000jkrq,2025-12-22T18:56:25.569Z,"3 km WSW of Versalles, Colombia",earthquake,5.4,1.8,0.057,30.0,reviewed,us,us
+2019-05-12T07:28:08.579Z,3.9341,-73.9292,10.0,4.5,mb,,65.0,0.985,1.14,us,us70003jzm,2019-08-01T17:15:13.040Z,"18 km NNW of Cubarral, Colombia",earthquake,5.7,1.9,0.087,39.0,reviewed,us,us
+2019-10-26T01:01:26.789Z,5.7484,-75.9089,73.29,4.8,mb,,62.0,1.818,1.04,us,us60006330,2020-01-11T21:26:40.040Z,"5 km S of Hispania, Colombia",earthquake,3.1,5.8,0.038,215.0,reviewed,us,us
+2019-11-10T09:50:58.345Z,5.3086,-75.6187,126.88,4.6,mb,,87.0,1.372,1.34,us,us600069x0,2020-02-01T23:22:16.040Z,"6 km WNW of Filadelfia, Colombia",earthquake,8.4,8.8,0.146,14.0,reviewed,us,us
+2019-12-24T19:03:52.492Z,3.5359,-74.0176,11.0,6.0,mww,,36.0,1.335,0.68,us,us70006qnn,2025-12-22T18:24:35.093Z,"1 km NE of Lejanías, Colombia",earthquake,6.5,1.7,0.041,58.0,reviewed,us,us
+2019-12-24T19:11:01.700Z,3.542,-73.9247,10.0,5.1,mb,,54.0,1.353,0.94,us,us70006x57,2025-12-22T19:05:21.825Z,"11 km E of Lejanías, Colombia",earthquake,8.1,1.8,0.082,55.0,reviewed,us,us
+2019-12-24T19:15:43.628Z,3.4917,-74.1248,10.0,5.0,mb,,77.0,1.358,0.86,us,us70006x58,2025-12-22T18:26:28.262Z,"11 km WSW of Lejanías, Colombia",earthquake,7.1,1.8,0.082,58.0,reviewed,us,us
+2019-12-24T19:19:03.273Z,3.4502,-74.1034,10.0,5.7,mww,,51.0,1.402,0.7,us,us70006qp1,2025-12-22T18:24:36.318Z,"9 km NW of Mesetas, Colombia",earthquake,7.1,1.7,0.046,46.0,reviewed,us,us
+2019-12-24T20:11:15.897Z,3.6387,-74.0515,10.0,4.5,mb,,78.0,1.228,0.84,us,us70006qq5,2020-03-14T22:25:09.040Z,"12 km NNW of Lejanías, Colombia",earthquake,7.0,1.8,0.069,61.0,reviewed,us,us
+2019-12-25T00:25:01.178Z,3.4416,-74.098,10.0,4.6,mb,,77.0,1.411,0.91,us,us70006qs6,2020-03-14T22:25:06.040Z,"8 km NW of Mesetas, Colombia",earthquake,6.0,1.6,0.046,141.0,reviewed,us,us
+2019-12-25T02:11:23.210Z,3.419,-73.9867,10.0,5.0,mb,,65.0,1.455,0.78,us,us70006qsp,2020-03-14T22:25:05.040Z,"7 km ENE of Mesetas, Colombia",earthquake,6.4,1.8,0.048,142.0,reviewed,us,us
+2019-12-25T10:25:55.027Z,3.5986,-74.0042,10.0,4.5,mb,,70.0,1.277,0.75,us,us70006qwx,2020-03-14T22:24:56.040Z,"8 km NNE of Lejanías, Colombia",earthquake,7.3,1.8,0.074,54.0,reviewed,us,us
+2019-12-25T10:39:56.729Z,3.4938,-74.0286,10.0,4.4,mb,,78.0,1.373,1.11,us,us70006qx0,2020-03-14T22:24:55.040Z,"3 km S of Lejanías, Colombia",earthquake,7.1,1.8,0.062,74.0,reviewed,us,us
+2019-12-26T03:48:29.883Z,3.3722,-74.0915,10.0,4.8,mb,,62.0,1.48,0.89,us,us70006r41,2020-03-14T22:24:37.040Z,"5 km WSW of Mesetas, Colombia",earthquake,5.1,1.7,0.031,333.0,reviewed,us,us
+2019-12-26T05:03:56.849Z,3.4785,-73.9698,10.0,4.3,mb,,103.0,1.401,0.91,us,us70006xq1,2020-03-14T22:24:36.040Z,"8 km SE of Lejanías, Colombia",earthquake,6.7,2.0,0.201,7.0,reviewed,us,us
+2019-12-26T06:27:48.961Z,5.5346,-75.3256,66.06,4.4,mb,,54.0,1.212,0.61,us,us70006r4u,2020-03-14T22:24:35.040Z,"14 km E of Pácora, Colombia",earthquake,5.4,7.5,0.065,69.0,reviewed,us,us
+2019-12-26T10:52:21.267Z,3.3922,-74.0302,10.0,4.4,mb,,79.0,1.472,1.04,us,us70006r6t,2022-08-08T17:42:11.537Z,"1 km ENE of Mesetas, Colombia",earthquake,7.7,1.8,0.077,49.0,reviewed,us,us
+2019-12-27T03:20:39.716Z,3.4594,-73.9925,10.0,4.6,mb,,78.0,1.414,1.08,us,us70006rer,2020-03-14T22:24:18.040Z,"8 km SSE of Lejanías, Colombia",earthquake,7.5,1.8,0.056,95.0,reviewed,us,us
+2020-01-05T13:47:51.979Z,4.3433,-76.1039,154.34,4.3,mb,,66,1.845,0.62,us,us600079ay,2020-03-21T17:13:27.040Z,"6 km SSW of Zarzal, Colombia",earthquake,10.5,6.5,0.07,58,reviewed,us,us
+2020-02-13T15:29:11.058Z,3.5396,-74.0313,9.29,4.4,mb,,102,1.328,0.69,us,us70007tmz,2020-05-02T22:10:27.040Z,"1 km NNW of Lejanías, Colombia",earthquake,8.1,7.4,0.22,6,reviewed,us,us
+2020-04-02T03:15:51.206Z,5.724,-76.0317,86.86,4.8,mww,,37,1.914,0.96,us,us70008l6q,2020-06-21T00:54:37.040Z,"6 km WSW of Betania, Colombia",earthquake,7.6,4.9,0.093,11,reviewed,us,us
+2020-04-03T18:52:47.964Z,5.0023,-76.3416,134.53,4.0,mb,,92,2.019,1.0,us,us70008rr0,2020-06-21T00:54:52.040Z,"16 km NW of San José del Palmar, Colombia",earthquake,7.8,15.3,0.183,8,reviewed,us,us
+2020-04-11T03:34:46.771Z,6.5113,-73.991,59.28,4.3,mb,,122,1.687,0.63,us,us70008yja,2020-06-30T14:03:13.040Z,"17 km SSE of Puerto Parra, Colombia",earthquake,10.2,4.3,0.169,10,reviewed,us,us
+2020-04-13T20:44:19.546Z,4.0085,-76.2402,156.54,4.6,mb,,115,2.086,0.93,us,us700090hk,2020-06-30T14:03:17.040Z,"2 km NW of San Pedro, Colombia",earthquake,8.1,4.9,0.122,20,reviewed,us,us
+2020-08-14T02:34:37.500Z,4.2369,-73.6232,10.0,4.4,mb,,73,0.921,0.97,us,us6000beig,2021-01-23T21:56:25.260Z,"7 km WSW of Restrepo, Colombia",earthquake,5.3,1.8,0.108,25,reviewed,us,us
+2020-09-28T22:59:45.625Z,5.1128,-76.7076,78.11,4.6,mb,,55,2.392,1.17,us,us6000c4r3,2020-12-05T21:03:11.040Z,"5 km SSW of Istmina, Colombia",earthquake,7.9,8.6,0.114,23,reviewed,us,us
+2020-11-16T13:59:21.031Z,4.7244,-76.5228,72.99,4.8,mb,,58,1.761,1.13,us,us7000cfn8,2021-01-27T17:29:55.040Z,"15 km ENE of Sipí, Colombia",earthquake,7.0,7.2,0.082,48,reviewed,us,us
+2020-12-28T21:47:36.989Z,3.4478,-77.253,88.49,4.4,mb,,109,3.221,1.14,us,us6000d3tl,2021-03-06T23:20:01.040Z,"31 km WSW of Buenaventura, Colombia",earthquake,5.5,8.0,0.085,41,reviewed,us,us
+2021-01-06T03:58:21.932Z,5.1321,-76.2115,105.23,4.3,mb,,61,1.252,0.77,us,us7000d0b7,2021-03-13T23:00:26.040Z,"22 km WSW of Pueblo Rico, Colombia",earthquake,6.8,7.2,0.119,20,reviewed,us,us
+2021-01-09T18:34:54.562Z,5.3231,-73.7168,158.64,4.1,mb,,66,0.766,1.1,us,us7000d154,2021-03-20T21:23:24.040Z,"1 km NNW of Lenguazaque, Colombia",earthquake,4.1,4.8,0.303,3,reviewed,us,us
+2021-01-23T21:12:18.130Z,3.1222,-74.8254,25.07,4.9,mww,,66,1.783,0.88,us,us7000d2ra,2021-04-13T17:05:14.040Z,"25 km E of Baraya, Colombia",earthquake,8.1,4.3,0.086,13,reviewed,us,us
+2021-01-27T07:57:33.358Z,4.4075,-75.856,159.4,4.9,mb,,86,1.59,0.88,us,us7000d3m3,2025-12-22T18:48:59.829Z,"8 km NNW of Caicedonia, Colombia",earthquake,6.9,6.7,0.026,452,reviewed,us,us
+2021-02-07T23:05:20.195Z,6.0518,-74.3282,104.65,4.1,mb,,133,1.199,0.68,us,us6000dh2f,2021-04-22T21:51:14.040Z,"29 km ENE of Puerto Boyacá, Colombia",earthquake,9.1,20.5,0.301,3,reviewed,us,us
+2021-02-19T15:55:40.380Z,3.4642,-74.3272,10.0,4.4,mb,,138,1.371,1.16,us,us6000dkrn,2021-05-04T14:15:00.040Z,"32 km WNW of Mesetas, Colombia",earthquake,9.3,1.9,0.071,58,reviewed,us,us
+2021-02-24T07:55:08.057Z,5.022,-76.0609,93.13,4.5,mb,,94,1.276,1.15,us,us6000dkm1,2021-05-04T14:16:51.040Z,"6 km WNW of La Celia, Colombia",earthquake,3.9,11.1,0.156,12,reviewed,us,us
+2021-03-01T22:57:40.994Z,6.2035,-76.254,10.0,5.1,mww,,65,0.721,1.04,us,us7000deqh,2025-12-22T18:51:51.303Z,"18 km SW of Urrao, Colombia",earthquake,6.0,1.8,0.071,19,reviewed,us,us
+2021-03-14T18:14:25.073Z,6.4702,-74.4627,79.01,4.8,mb,,59,1.095,1.14,us,us7000djca,2021-05-26T22:07:18.040Z,"7 km WSW of Puerto Berrío, Colombia",earthquake,4.8,6.7,0.036,241,reviewed,us,us
+2021-03-21T00:08:40.448Z,6.0469,-76.8215,45.64,4.3,mb,,95,1.293,0.65,us,us6000dxer,2021-06-02T15:23:10.040Z,"43 km NNW of Quibdó, Colombia",earthquake,6.8,9.2,0.187,8,reviewed,us,us
+2021-08-12T12:08:33.564Z,5.6461,-73.9576,122.74,4.3,mb,,62,0.874,0.69,us,us6000f4h9,2021-10-23T15:46:09.040Z,"3 km ESE of Pauna, Colombia",earthquake,4.1,6.1,0.067,63,reviewed,us,us
+2021-08-18T12:36:03.721Z,5.0726,-76.3165,91.81,4.4,mb,,84,1.359,0.68,us,us6000f7xk,2021-10-29T14:46:27.040Z,"21 km NNW of San José del Palmar, Colombia",earthquake,7.1,9.3,0.114,22,reviewed,us,us
+2021-11-27T12:05:18.532Z,5.841,-75.9875,34.83,4.1,mb,,101,0.573,0.49,us,us6000g8ey,2022-02-05T23:03:49.040Z,"4 km ESE of Ciudad Bolívar, Colombia",earthquake,3.8,10.2,0.233,6,reviewed,us,us
+2021-11-29T07:53:37.665Z,3.6391,-74.0114,10.0,4.4,mb,,67,1.237,0.62,us,us7000fxxc,2022-02-05T23:04:32.040Z,"12 km N of Lejanías, Colombia",earthquake,4.1,1.9,0.084,44,reviewed,us,us
+2021-11-29T20:33:32.090Z,4.2503,-76.3426,123.06,4.9,mb,,72,2.091,0.9,us,us6000g7q7,2022-02-23T12:58:18.253Z,"4 km NNW of Trujillo, Colombia",earthquake,6.8,5.1,0.072,60,reviewed,us,us
+2021-12-09T00:07:17.507Z,4.4212,-73.6567,35.97,4.6,mb,,67,0.784,0.58,us,us6000gasf,2022-08-06T17:45:21.410Z,"9 km NE of El Calvario, Colombia",earthquake,6.0,7.8,0.081,46,reviewed,us,us
+2022-02-07T00:31:23.897Z,3.448,-74.7357,62.48,4.4,mb,,91,1.447,0.89,us,us7000gipv,2022-05-12T21:34:52.783Z,"10 km NE of Colombia, Colombia",earthquake,6.7,7.5,0.067,64,reviewed,us,us
+2022-03-24T01:34:04.202Z,4.9824,-76.3122,93.71,4.7,mb,,68,1.431,0.52,us,us7000gwqz,2022-05-28T18:35:28.040Z,"12 km NW of San José del Palmar, Colombia",earthquake,7.2,2.6,0.079,49,reviewed,us,us
+2022-04-23T09:56:57.526Z,6.8684,-76.4688,10.0,4.4,mb,23.0,55,1.151,0.5,us,us6000hftr,2022-07-05T03:39:38.040Z,"26 km WSW of Dabeiba, Colombia",earthquake,5.9,1.9,0.17,11,reviewed,us,us
+2022-04-28T07:57:56.167Z,5.4306,-76.5299,71.91,4.3,mb,34.0,76,1.249,0.49,us,us7000h5ku,2022-07-05T03:41:40.040Z,"7 km SSE of Lloró, Colombia",earthquake,4.1,8.4,0.137,16,reviewed,us,us
+2022-05-12T21:23:29.680Z,4.014,-76.4472,69.18,5.0,mww,220.0,52,2.274,0.94,us,us6000hkph,2022-07-22T18:30:52.040Z,"10 km NNE of Darien, Colombia",earthquake,5.6,4.3,0.086,13,reviewed,us,us
+2022-06-08T23:12:51.902Z,6.8286,-74.1788,92.26,4.6,mb,101.0,63,1.432,0.66,us,us7000hg1t,2022-08-13T21:51:43.040Z,"23 km NW of Puerto Parra, Colombia",earthquake,5.4,7.2,0.06,82,reviewed,us,us
+2022-06-30T23:37:46.794Z,4.9528,-76.0895,114.035,4.5,mb,82.0,93,1.351,0.62,us,us6000hyzh,2022-09-03T21:03:23.040Z,"7 km NW of El Águila, Colombia",earthquake,4.4,6.29,0.045,143,reviewed,us,us
+2022-08-17T15:46:51.547Z,4.8445,-76.0511,128.811,4.6,mb,33.0,81,1.435,0.78,us,us7000i2l7,2022-10-28T02:28:00.040Z,"7 km S of El Águila, Colombia",earthquake,11.08,6.655,0.096,32,reviewed,us,us
+2022-08-30T19:17:46.874Z,5.1534,-76.2303,100.779,4.5,mb,28.0,116,1.246,0.74,us,us7000i614,2022-11-06T04:37:19.040Z,"23 km WSW of Pueblo Rico, Colombia",earthquake,7.33,8.545,0.135,17,reviewed,us,us
+2022-09-06T10:14:01.115Z,6.6308,-74.3658,83.582,4.2,mb,50.0,70,1.236,0.62,us,us7000i5ma,2022-11-15T19:06:10.040Z,"15 km NNE of Puerto Berrío, Colombia",earthquake,5.16,6.074,0.098,29,reviewed,us,us
+2022-11-28T13:37:13.142Z,6.8133,-76.113,22.187,4.7,mb,44.0,49,0.848,0.87,us,us7000isz1,2023-02-05T23:24:41.040Z,"5 km NNE of Frontino, Colombia",earthquake,3.28,5.562,0.11,27,reviewed,us,us
+2022-12-12T14:49:13.270Z,3.9986,-76.7154,101.355,4.5,mb,23.0,146,2.478,0.27,us,us6000j9qp,2023-02-18T22:04:16.040Z,"26 km WNW of Darien, Colombia",earthquake,5.04,7.475,0.192,9,reviewed,us,us
+2022-12-14T17:39:03.979Z,3.3517,-74.1224,8.071,4.5,mb,31.0,78,1.496,0.86,us,us6000jac8,2023-02-18T22:04:19.040Z,"9 km WSW of Mesetas, Colombia",earthquake,4.85,4.702,0.121,20,reviewed,us,us
+2023-01-27T04:34:39.050Z,5.0309,-76.2007,106.371,4.5,mb,56.0,59,1.332,0.94,us,us6000jjlq,2023-04-11T18:51:35.040Z,"15 km NNE of San José del Palmar, Colombia",earthquake,3.99,5.929,0.078,48,reviewed,us,us
+2023-02-07T00:44:14.350Z,4.3409,-74.2762,8.529,3.8,mb,8.0,153,0.503,0.85,us,us6000jm8v,2023-04-15T21:39:31.040Z,"4 km NE of Pasca, Colombia",earthquake,6.07,4.805,0.506,1,reviewed,us,us
+2023-02-16T22:19:01.256Z,6.2484,-74.4491,35.0,4.5,mb,7.0,92,1.075,0.32,us,us6000jr8y,2024-01-18T19:21:51.308Z,"27 km S of Puerto Berr?o, Colombia",earthquake,5.43,2.006,0.151,13,reviewed,us,us
+2023-03-15T21:50:42.459Z,3.9045,-76.0855,177.822,4.5,mb,63.0,83,1.992,0.85,us,us7000jka7,2023-05-20T23:20:28.040Z,"18 km ESE of San Pedro, Colombia",earthquake,7.24,2.13,0.085,41,reviewed,us,us
+2023-04-15T20:52:53.218Z,3.3662,-74.2162,10.0,4.5,mb,37.0,129,1.473,0.91,us,us6000k4sq,2023-06-17T21:36:57.040Z,"19 km W of Mesetas, Colombia",earthquake,8.17,1.922,0.076,51,reviewed,us,us
+2023-05-07T08:05:32.757Z,3.0134,-74.7041,182.956,4.3,mb,13.0,175,1.859,0.51,us,us6000ka69,2023-07-22T19:16:16.040Z,"41 km SSE of Colombia, Colombia",earthquake,5.12,11.796,0.308,3,reviewed,us,us
+2023-05-14T06:04:17.791Z,4.0397,-73.7077,10.0,4.8,mb,97.0,131,1.007,0.6,us,us6000kbsg,2023-07-24T01:17:05.040Z,Colombia,earthquake,8.38,1.907,0.029,364,reviewed,us,us
+2023-05-21T19:19:27.492Z,6.0107,-73.62,129.645,4.2,mb,40.0,108,0.547,0.77,us,us7000k48g,2023-07-29T22:00:41.040Z,"5 km WSW of Güepsa, Colombia",earthquake,5.12,6.793,0.102,27,reviewed,us,us
+2023-05-22T17:14:14.864Z,4.3829,-76.2681,120.179,4.5,mb,56.0,64,1.941,1.01,us,us6000kdxg,2023-07-29T22:00:28.040Z,"10 km WNW of Bolívar, Colombia",earthquake,7.28,6.094,0.056,94,reviewed,us,us
+2023-06-10T06:53:57.656Z,3.8178,-76.489,146.602,4.3,mb,37.0,98,2.39,0.79,us,us7000k7li,2023-08-12T17:15:15.040Z,"3 km E of Restrepo, Colombia",earthquake,7.72,9.868,0.119,20,reviewed,us,us
+2023-08-03T22:09:36.236Z,3.5131,-76.2356,161.146,5.1,mww,95.0,75,2.323,0.5,us,us6000kxnn,2024-01-19T13:14:23.295Z,Colombia,earthquake,4.63,5.306,0.08,15,reviewed,us,us
+2023-08-17T17:04:48.770Z,4.3463,-73.6199,10.0,6.1,mww,111.0,64,0.857,0.87,us,us7000kp2i,2026-08-21T18:29:57.904Z,"10 km E of El Calvario, Colombia",earthquake,9.0,1.789,0.063,24,reviewed,us,us
+2023-08-17T17:40:16.241Z,4.2285,-73.6849,10.0,4.9,mb,95.0,70,0.882,1.04,us,us7000kp2s,2023-10-27T21:39:03.040Z,"11 km NW of Villavicencio, Colombia",earthquake,5.82,1.804,0.068,67,reviewed,us,us
+2023-08-27T21:45:00.683Z,5.3394,-76.6839,24.036,5.7,mww,304.0,54,1.427,0.64,us,us7000kre0,2024-01-19T11:55:17.433Z,"5 km E of El Cantón de San Pablo, Colombia",earthquake,6.0,3.015,0.039,62,reviewed,us,us
+2023-09-01T02:19:07.271Z,5.1836,-76.6737,10.0,4.9,mb,72.0,66,1.516,0.88,us,us7000ksjh,2023-11-04T21:36:08.040Z,"2 km NNE of Istmina, Colombia",earthquake,6.63,1.85,0.073,59,reviewed,us,us
+2023-09-14T14:25:06.579Z,5.2515,-76.7301,10.0,5.2,mww,101.0,59,1.516,0.85,us,us7000kvqy,2023-11-18T22:29:34.040Z,"9 km S of El Cantón de San Pablo, Colombia",earthquake,6.02,1.808,0.06,27,reviewed,us,us
+2023-10-31T09:52:02.489Z,4.4451,-76.2619,141.956,4.2,mb,37.0,97,1.882,0.36,us,us7000l7qm,2024-01-18T21:10:46.257Z,"7 km SSW of El Dovio, Colombia",earthquake,8.68,6.065,0.104,28,reviewed,us,us
+2023-11-06T20:58:32.027Z,4.3276,-76.4337,85.061,4.3,mb,26.0,65,2.059,0.91,us,us7000la32,2024-01-13T23:11:09.040Z,"17 km NW of Trujillo, Colombia",earthquake,7.77,7.361,0.218,6,reviewed,us,us
+2023-11-26T14:30:56.609Z,4.2967,-76.0903,145.003,4.2,mb,24.0,77,1.963,0.96,us,us6000lqvk,2024-02-06T21:53:52.040Z,"11 km S of Zarzal, Colombia",earthquake,6.86,6.677,0.128,17,reviewed,us,us
+2024-01-07T08:20:29.606Z,6.8916,-75.9386,10.0,3.6,ml,16.0,87,0.806,0.59,us,us6000m41c,2024-03-09T21:40:53.040Z,"14 km WNW of Sabanalarga, Colombia",earthquake,5.91,1.993,0.128,8,reviewed,us,us
+2024-01-19T11:26:03.598Z,4.7429,-75.8481,65.067,5.6,mww,196.0,37,1.473,0.73,us,us6000m4n2,2026-08-28T21:29:52.065Z,"7 km E of Cartago, Colombia",earthquake,7.03,4.294,0.047,43,reviewed,us,us
+2024-01-19T11:47:28.023Z,4.8447,-75.9969,76.307,4.3,mb,22.0,121,1.416,0.59,us,us6000m4n6,2024-03-29T17:37:53.040Z,"5 km N of Ansermanuevo, Colombia",earthquake,4.67,7.347,0.308,3,reviewed,us,us
+2024-02-10T13:57:06.911Z,4.786,-75.9499,89.291,4.2,mb,13.0,121,1.457,0.89,us,us7000lyam,2024-04-20T19:35:11.040Z,"5 km ESE of Ansermanuevo, Colombia",earthquake,7.77,8.455,0.263,4,reviewed,us,us
+2024-02-25T07:51:09.149Z,6.8709,-76.2307,49.262,4.5,mb,53.0,75,0.971,0.47,us,us7000m1gm,2024-05-02T15:50:14.040Z,"7 km WSW of Uramita, Colombia",earthquake,7.55,7.42,0.08,49,reviewed,us,us
+2024-02-27T22:41:52.312Z,6.3284,-76.7456,51.878,4.5,mb,20.0,124,1.217,0.78,us,us6000mfie,2024-05-10T21:25:54.040Z,"29 km SSE of Bellavista, Colombia",earthquake,3.85,8.718,0.192,8,reviewed,us,us
+2024-02-28T07:05:15.187Z,6.3253,-75.5912,17.79,4.6,mb,56.0,101,0.147,0.81,us,us6000mfkh,2025-06-08T13:21:03.370Z,"3 km WSW of Bello, Colombia",earthquake,6.23,4.32,0.085,43,reviewed,us,us
+2024-03-04T22:25:56.002Z,6.7417,-76.2688,37.524,4.4,mb,19.0,142,0.916,0.49,us,us7000m46g,2024-05-15T17:35:06.040Z,"15 km WSW of Frontino, Colombia",earthquake,7.97,9.172,0.17,10,reviewed,us,us
+2024-03-29T04:38:41.170Z,5.4232,-77.1372,41.556,4.4,mb,27.0,136,1.772,0.47,us,us7000m8pn,2024-06-01T21:55:48.040Z,"20 km WSW of Pie de Pató, Colombia",earthquake,5.24,8.141,0.112,23,reviewed,us,us
+2024-04-30T15:44:52.095Z,4.9949,-76.0626,126.48,4.6,mb,27.0,64,1.301,0.6,us,us6000mv7u,2024-07-15T03:58:44.040Z,"6 km W of La Celia, Colombia",earthquake,9.73,7.747,0.125,21,reviewed,us,us
+2024-05-21T09:58:18.662Z,6.8392,-76.5066,48.925,4.3,mb,32.0,155,1.165,0.78,us,us6000n00i,2024-08-06T02:09:50.040Z,"31 km SW of Dabeiba, Colombia",earthquake,4.77,10.1,0.099,29,reviewed,us,us
+2024-06-07T07:55:57.321Z,4.3193,-75.9119,11.719,4.5,mb,49.0,92,1.898,1.0,us,us7000mqwq,2024-08-16T21:59:25.040Z,"6 km NNE of Sevilla, Colombia",earthquake,7.87,5.061,0.081,44,reviewed,us,us
+2024-06-25T19:03:26.123Z,6.848,-77.0329,41.197,4.6,mwr,96.0,39,1.631,0.72,us,us6000n84y,2024-09-04T21:57:40.040Z,"27 km WSW of Murindó, Colombia",earthquake,6.16,6.039,0.078,16,reviewed,us,us
+2024-07-30T05:32:17.757Z,3.3996,-74.3109,10.0,4.2,mb,15.0,129,2.762,1.27,us,us6000ngu2,2024-10-11T19:39:06.040Z,"29 km W of Mesetas, Colombia",earthquake,5.93,1.737,0.186,8,reviewed,us,us
+2024-09-12T08:34:33.240Z,6.6837,-74.8171,76.378,4.4,mwr,51.0,61,0.86,0.79,us,us7000nd8m,2024-11-21T22:58:55.040Z,"2 km ENE of Yalí, Colombia",earthquake,7.98,9.233,0.089,12,reviewed,us,us
+2024-09-22T00:58:34.333Z,5.3148,-73.6778,163.486,4.3,mb,38.0,104,0.824,0.97,us,us7000ngk9,2024-11-23T23:27:41.040Z,"3 km ENE of Lenguazaque, Colombia",earthquake,8.84,7.216,0.116,21,reviewed,us,us
+2024-12-04T18:02:38.894Z,5.2739,-73.6689,158.03,4.2,mb,50.0,122,0.847,0.66,us,us7000nvyp,2025-02-15T18:29:31.040Z,"5 km SE of Lenguazaque, Colombia",earthquake,8.01,5.715,0.094,32,reviewed,us,us
+2024-12-24T20:33:34.670Z,6.3181,-74.8321,73.999,4.9,mb,80.0,59,0.704,0.75,us,us6000pfhr,2025-03-08T22:39:09.040Z,"13 km SW of Caracolí, Colombia",earthquake,7.93,5.683,0.037,222,reviewed,us,us
+2025-01-04T08:17:24.376Z,4.5472,-76.3159,51.986,4.7,mb,83.0,110,1.811,0.7,us,us6000phtp,2025-03-17T21:34:34.040Z,"9 km WNW of El Dovio, Colombia",earthquake,7.85,7.78,0.065,71,reviewed,us,us
+2025-03-10T07:57:09.421Z,4.5564,-76.6012,122.305,4.5,mb,54.0,61,1.943,0.58,us,us6000pxx4,2025-05-16T17:30:04.040Z,"11 km SSE of Sipí, Colombia",earthquake,7.6,8.6,0.079,47,reviewed,us,us
+2025-04-01T02:04:04.952Z,4.7022,-76.0962,99.649,4.5,mb,89.0,99,4.136,0.76,us,us7000pp5r,2025-06-06T21:12:29.040Z,"3 km SE of Argelia, Colombia",earthquake,8.65,7.939,0.061,79,reviewed,us,us
+2025-04-09T12:41:00.584Z,4.4562,-75.6179,164.813,4.2,mb,13.0,121,4.301,0.28,us,us6000q4wr,2025-06-14T18:26:38.040Z,"8 km SSE of Calarcá, Colombia",earthquake,11.13,10.64,0.305,3,reviewed,us,us
+2025-04-24T02:53:00.256Z,4.5494,-77.2849,35.0,4.3,mb,23.0,121,2.968,1.04,us,us7000pumw,2025-07-11T15:46:19.040Z,"33 km NNE of Santa Genoveva de Docordó, Colombia",earthquake,8.17,1.943,0.106,25,reviewed,us,us
+2025-05-18T06:17:26.554Z,4.0695,-75.4801,10.0,4.3,mb,35.0,100,1.389,1.24,us,us7000pzz7,2025-07-25T17:06:18.040Z,"7 km W of Playarrica, Colombia",earthquake,8.34,1.883,0.098,29,reviewed,us,us
+2025-07-10T09:27:28.554Z,5.2089,-73.6458,146.8,4.4,mb,37.0,155,0.764,0.75,us,us6000qu6u,2025-09-20T22:27:05.040Z,"5 km W of Villapinzón, Colombia",earthquake,9.12,7.733,0.112,23,reviewed,us,us
+2025-08-11T00:16:32.147Z,4.3578,-76.1928,150.107,4.7,mww,74.0,106,1.927,0.87,us,us6000qzq9,2025-10-25T13:40:39.040Z,"2 km NNW of Bolívar, Colombia",earthquake,8.24,6.887,0.11,8,reviewed,us,us
+2025-09-14T07:12:12.402Z,6.8248,-76.1391,10.0,5.4,mww,96.0,96,2.672,0.76,us,us7000qw4k,2025-12-03T03:58:29.040Z,"5 km N of Frontino, Colombia",earthquake,6.52,1.797,0.046,45,reviewed,us,us
+2025-09-21T20:17:56.883Z,6.5236,-76.2637,10.0,4.9,mb,64.0,86,2.553,1.1,us,us7000qxqs,2025-12-06T16:00:27.040Z,"25 km WSW of Abriaquí, Colombia",earthquake,7.21,1.883,0.031,319,reviewed,us,us
+2025-11-01T19:52:42.346Z,3.8376,-76.5812,136.419,4.3,mb,20.0,95,2.466,0.74,us,us6000rpet,2026-01-27T17:59:10.040Z,"6 km WNW of Restrepo, Colombia",earthquake,8.46,3.87,0.202,7,reviewed,us,us
+2025-12-21T14:05:26.416Z,3.0699,-75.1055,10.0,4.4,mb,43.0,73,1.929,0.7,us,us7000rpwp,2026-03-19T13:56:10.040Z,"3 km E of Tello, Colombia",earthquake,8.56,1.931,0.101,28,reviewed,us,us
+2026-02-07T20:46:52.880Z,4.4858,-76.331,129.689,4.1,mb,19.0,98,2.035,0.64,us,us6000sahj,2026-05-01T14:35:53.040Z,"10 km WSW of El Dovio, Colombia",earthquake,9.52,11.869,0.158,11,reviewed,us,us
+2026-02-13T11:40:53.798Z,4.8655,-76.4465,103.958,4.9,mb,78.0,110,2.118,0.77,us,us6000s8qy,2026-05-06T17:53:49.040Z,"20 km ESE of Nóvita, Colombia",earthquake,8.99,7.804,0.043,165,reviewed,us,us
+2026-03-09T22:11:22.450Z,4.6844,-76.0839,114.525,4.6,mb,43.0,109,1.764,0.53,us,us7000s39a,2026-05-22T21:58:43.040Z,"5 km SE of Argelia, Colombia",earthquake,9.07,7.991,0.048,131,reviewed,us,us
+2026-03-22T15:15:11.215Z,5.4203,-76.285,104.871,4.2,mb,14.0,112,2.038,0.33,us,us7000s9eh,2026-06-04T18:38:11.040Z,"14 km E of Bagadó, Colombia",earthquake,8.68,13.076,0.175,9,reviewed,us,us
+2026-05-02T13:37:23.591Z,5.2447,-76.2871,104.42,4.5,mb,50.0,104,1.998,0.83,us,us6000swxr,2026-07-15T15:25:46.040Z,"23 km SE of Bagadó, Colombia",earthquake,4.34,8.614,0.082,46,reviewed,us,us
+2026-05-14T12:48:21.593Z,4.1341,-76.6659,112.725,5.3,mww,122.0,66,2.442,0.94,us,us6000sxn9,2026-08-28T21:38:13.391Z,"30 km NW of Darien, Colombia",earthquake,7.2,4.73,0.058,29,reviewed,us,us
+2026-06-26T08:31:45.349Z,4.0074,-76.5596,10.0,4.2,mb,25.0,111,3.492,1.02,us,us6000t9y4,2026-09-15T23:40:38.040Z,"11 km NW of Darien, Colombia",earthquake,11.93,1.947,0.124,18,reviewed,us,us
+2026-06-28T08:39:25.720Z,5.1217,-76.2727,96.893,4.4,mb,44.0,115,4.63,0.77,us,us6000t8sr,2026-09-15T23:40:59.040Z,"25 km N of San José del Palmar, Colombia",earthquake,9.51,8.909,0.07,58,reviewed,us,us
+2026-08-10T12:34:28.828Z,4.8601,-76.2558,116.13,7.4,mww,151.0,33,1.507,0.91,us,us6000tjl2,2026-12-07T20:19:59.355Z,"4 km SSW of San José del Palmar, Colombia",earthquake,6.54,4.483,0.026,147,reviewed,us,us
+2026-08-10T13:18:09.581Z,4.877,-76.3246,91.129,5.0,mb,119.0,49,1.527,0.76,us,us6000tjm4,2026-10-30T03:16:22.040Z,"10 km WSW of San José del Palmar, Colombia",earthquake,6.91,3.164,0.044,165,reviewed,us,us
+2026-08-10T15:01:31.472Z,4.9924,-76.3671,97.87,4.3,mb,29.0,102,1.454,1.07,us,us6000tjms,2026-10-30T03:16:22.040Z,"18 km NW of San José del Palmar, Colombia",earthquake,7.82,9.985,0.148,13,reviewed,us,us
+2026-08-11T15:43:41.168Z,4.9121,-76.33,101.646,4.1,mb,35.0,113,1.5,0.61,us,us6000tjzx,2026-10-30T03:16:38.040Z,"10 km W of San José del Palmar, Colombia",earthquake,7.24,8.9,0.112,23,reviewed,us,us
+2026-08-11T22:29:34.063Z,6.2416,-73.7019,116.733,4.5,mb,26.0,61,0.706,0.84,us,us6000tkql,2026-10-30T03:17:03.040Z,"12 km ENE of Landázuri, Colombia",earthquake,6.43,7.293,0.191,8,reviewed,us,us
+2026-08-13T14:42:32.286Z,4.8948,-76.2213,103.362,4.3,mb,36.0,100,1.46,0.96,us,us6000tkha,2026-10-31T17:09:51.040Z,"1 km E of San José del Palmar, Colombia",earthquake,7.45,10.051,0.148,13,reviewed,us,us
+2026-08-14T03:21:46.170Z,4.9268,-76.414,96.66,4.3,mb,32.0,101,1.534,0.62,us,us6000tkl4,2026-10-31T17:09:54.040Z,"20 km W of San José del Palmar, Colombia",earthquake,6.49,11.48,0.125,18,reviewed,us,us
+2026-08-24T02:28:07.236Z,4.4655,-76.7355,86.705,4.2,mb,19.0,92,2.093,0.57,us,us6000tn1w,2026-11-03T16:09:09.040Z,"23 km SSW of Sipí, Colombia",earthquake,6.77,5.103,0.187,8,reviewed,us,us
+2026-08-24T02:41:00.522Z,4.4825,-76.8266,78.299,4.4,mb,19.0,94,2.133,0.86,us,us6000tn1x,2026-11-03T16:09:09.040Z,"27 km SW of Sipí, Colombia",earthquake,3.11,11.686,0.19,8,reviewed,us,us
+2026-08-24T18:55:28.009Z,4.3503,-76.7599,73.956,4.4,mb,48.0,102,2.201,0.62,us,us6000tn7y,2026-11-03T16:09:10.040Z,"35 km SSW of Sipí, Colombia",earthquake,4.86,9.619,0.075,51,reviewed,us,us
+2026-08-27T15:25:29.013Z,4.5126,-76.7491,61.381,4.7,mb,59.0,104,2.063,1.12,us,us7000tc9s,2026-11-18T23:24:35.040Z,"19 km SW of Sipí, Colombia",earthquake,6.92,7.476,0.053,108,reviewed,us,us
+2026-08-27T16:21:22.850Z,4.5588,-76.6859,63.685,4.5,mb,50.0,103,1.989,1.12,us,us7000tca5,2026-11-18T23:24:35.040Z,"11 km SSW of Sipí, Colombia",earthquake,7.52,6.954,0.084,42,reviewed,us,us
+2026-08-29T10:50:23.751Z,4.5132,-76.7395,60.635,4.5,mb,42.0,99,2.057,0.79,us,us7000tcth,2026-11-18T23:24:38.040Z,"18 km SW of Sipí, Colombia",earthquake,8.08,5.61,0.064,71,reviewed,us,us
+2026-09-03T05:17:15.307Z,4.3985,-76.7157,71.437,4.5,mb,50.0,97,2.137,0.86,us,us7000tdu1,2026-11-28T20:43:50.040Z,"29 km SSW of Sipí, Colombia",earthquake,7.6,7.882,0.066,67,reviewed,us,us
+2026-09-06T22:15:38.927Z,4.568,-76.7599,67.922,4.4,mb,26.0,101,2.025,0.95,us,us7000tes0,2026-11-28T20:43:59.040Z,"15 km SW of Sipí, Colombia",earthquake,7.62,8.96,0.139,15,reviewed,us,us
+2026-09-08T02:01:34.651Z,4.5576,-76.7752,71.326,4.4,mb,39.0,101,2.043,0.94,us,us7000tfql,2026-11-28T20:44:00.040Z,"17 km SW of Sipí, Colombia",earthquake,7.0,8.277,0.103,27,reviewed,us,us
+2026-09-11T16:42:31.376Z,4.4626,-76.8003,68.328,4.7,mb,49.0,90,2.133,1.3,us,us7000tgpu,2026-12-04T17:22:00.040Z,"27 km SW of Sipí, Colombia",earthquake,5.32,7.327,0.063,76,reviewed,us,us
+2026-09-12T11:16:12.322Z,4.4328,-76.7471,77.125,4.7,mb,50.0,96,2.126,0.87,us,us7000tgyx,2026-12-04T17:22:02.040Z,"26 km SSW of Sipí, Colombia",earthquake,6.93,7.541,0.037,217,reviewed,us,us
+2026-09-13T07:10:28.766Z,4.6073,-76.8281,76.445,4.3,mb,22.0,104,2.037,1.27,us,us7000th4s,2026-12-04T17:22:04.040Z,"21 km WSW of Sipí, Colombia",earthquake,3.41,10.695,0.137,15,reviewed,us,us
+2026-09-14T14:57:10.300Z,4.5173,-76.6989,65.22,4.5,mb,66.0,54,2.03,0.84,us,us7000thdw,2026-12-04T17:22:06.040Z,"16 km SSW of Sipí, Colombia",earthquake,6.89,6.46,0.073,55,reviewed,us,us
+2026-09-14T20:02:04.673Z,4.5034,-76.7177,63.624,4.9,mww,78.0,98,2.052,0.77,us,us7000thge,2026-12-04T17:22:06.040Z,"18 km SSW of Sipí, Colombia",earthquake,7.09,5.188,0.083,14,reviewed,us,us
+2026-09-14T20:04:50.939Z,4.5069,-76.6921,71.459,4.4,mb,32.0,100,2.035,0.65,us,us7000tica,2026-12-04T17:22:06.040Z,"17 km SSW of Sipí, Colombia",earthquake,7.62,9.532,0.134,16,reviewed,us,us
+2026-09-14T20:08:04.768Z,4.4634,-76.8214,52.692,4.6,mb,76.0,91,2.145,0.74,us,us7000thgj,2026-12-04T17:22:06.040Z,"28 km SW of Sipí, Colombia",earthquake,6.97,7.31,0.049,127,reviewed,us,us
+2026-09-14T21:13:16.363Z,4.5305,-76.8274,52.707,4.9,mww,72.0,87,2.096,0.68,us,us7000thh2,2026-12-04T17:22:06.040Z,"24 km SW of Sipí, Colombia",earthquake,6.98,6.94,0.11,8,reviewed,us,us
+2026-09-14T22:39:03.955Z,4.4807,-76.7835,69.4,4.5,mb,49.0,100,2.109,0.66,us,us7000thht,2026-12-04T17:22:06.040Z,"24 km SW of Sipí, Colombia",earthquake,4.71,7.702,0.048,129,reviewed,us,us
+2026-09-16T06:18:04.823Z,4.4322,-76.8119,63.356,4.6,mb,71.0,89,2.164,1.36,us,us7000thse,2026-12-04T17:22:10.040Z,"30 km SW of Sipí, Colombia",earthquake,6.26,8.094,0.046,140,reviewed,us,us
+2026-09-16T20:12:52.358Z,4.5473,-76.8441,65.803,4.9,mww,153.0,67,2.093,0.5,us,us7000thxc,2026-12-04T17:22:11.040Z,"25 km WSW of Sipí, Colombia",earthquake,6.0,5.275,0.11,8,reviewed,us,us
+2026-09-16T20:14:30.623Z,4.4937,-76.8127,62.251,4.5,mb,55.0,100,2.116,0.78,us,us6000twwu,2026-12-04T17:22:11.040Z,"25 km SW of Sipí, Colombia",earthquake,7.36,7.857,0.077,50,reviewed,us,us
+2026-09-16T20:55:01.454Z,4.4631,-76.8196,56.619,4.7,mb,106.0,91,2.144,0.97,us,us7000thxm,2026-12-04T17:22:11.040Z,"28 km SW of Sipí, Colombia",earthquake,5.79,7.478,0.047,140,reviewed,us,us
+2026-09-17T01:12:49.694Z,4.5186,-76.788,63.112,4.4,mb,54.0,101,2.081,0.84,us,us7000thyk,2026-10-07T01:58:23.040Z,"21 km SW of Sipí, Colombia",earthquake,6.92,8.448,0.087,38,reviewed,us,us
+2026-09-17T21:10:25.543Z,4.4632,-76.8127,57.258,4.9,mww,78.0,90,2.14,1.14,us,us7000ti5y,2026-10-23T03:01:11.040Z,"28 km SW of Sipí, Colombia",earthquake,5.95,5.895,0.11,8,reviewed,us,us
+2026-09-18T06:17:03.958Z,4.3576,-76.827,71.756,4.7,mb,55.0,100,2.233,1.32,us,us7000ti7x,2026-10-14T13:47:21.247Z,"38 km SSW of Sipí, Colombia",earthquake,7.24,7.381,0.045,149,reviewed,us,us
+2026-09-18T18:41:23.319Z,4.3989,-76.6893,83.3,4.5,mb,54.0,96,2.122,0.41,us,us7000tie4,2026-09-26T15:46:39.040Z,"28 km S of Sipí, Colombia",earthquake,7.45,7.646,0.074,53,reviewed,us,us
+2026-09-18T19:19:17.348Z,4.4476,-76.7537,62.712,4.4,mb,33.0,98,2.118,0.65,us,us6000txf0,2026-10-14T18:47:04.040Z,"25 km SSW of Sipí, Colombia",earthquake,6.06,8.792,0.127,19,reviewed,us,us
+2026-09-19T05:01:49.345Z,4.484,-76.7735,76.051,4.3,mb,55.0,90,2.1,1.05,us,us7000tihg,2026-10-12T15:59:36.040Z,"23 km SW of Sipí, Colombia",earthquake,7.45,8.747,0.1,28,reviewed,us,us
+2026-09-19T13:44:35.883Z,4.5125,-76.8689,59.506,4.7,mwr,179.0,92,2.135,0.86,us,us7000tijs,2026-10-27T16:33:22.040Z,"29 km WSW of Sipí, Colombia",earthquake,6.54,8.806,0.098,10,reviewed,us,us
+2026-09-19T22:28:51.599Z,4.442,-76.8788,73.699,4.4,mb,22.0,92,2.196,0.75,us,us7000tim0,2026-10-09T01:00:04.040Z,"34 km SW of Sipí, Colombia",earthquake,6.75,6.903,0.179,9,reviewed,us,us
+2026-09-19T23:20:15.326Z,4.4429,-76.6617,78.959,4.3,mb,22.0,94,2.071,1.21,us,us7000timg,2026-10-06T04:31:20.040Z,"23 km S of Sipí, Colombia",earthquake,5.96,8.689,0.201,7,reviewed,us,us
+2026-09-21T16:23:20.229Z,3.8443,-75.6871,10.0,4.3,mb,37.0,96,1.686,1.07,us,us7000tiz7,2026-09-26T16:58:07.286Z,"20 km SSW of Roncesvalles, Colombia",earthquake,5.94,1.927,0.133,16,reviewed,us,us
+2026-09-21T18:48:44.872Z,3.9032,-75.4687,10.0,4.5,mb,46.0,103,1.478,0.75,us,us7000tizt,2026-09-26T16:53:44.078Z,"1 km SE of San Antonio, Colombia",earthquake,5.8,1.893,0.094,33,reviewed,us,us
+2026-09-21T22:58:21.971Z,4.0089,-75.5843,10.0,4.2,mb,17.0,147,1.508,0.71,us,us7000tj1f,2026-09-26T04:09:30.040Z,"2 km E of Roncesvalles, Colombia",earthquake,5.26,1.993,0.236,5,reviewed,us,us
+2026-09-21T23:15:33.276Z,3.8317,-75.6631,9.99,4.3,mb,17.0,82,1.674,1.02,us,us7000tj1k,2026-10-14T21:39:48.040Z,"20 km SSW of Roncesvalles, Colombia",earthquake,6.32,5.286,0.142,14,reviewed,us,us
+2026-09-22T04:42:58.021Z,3.9224,-75.717,10.304,4.0,mb,19.0,86,1.666,0.34,us,us7000tj3c,2026-11-28T06:22:38.040Z,"15 km SW of Roncesvalles, Colombia",earthquake,5.68,6.624,0.231,5,reviewed,us,us
+2026-09-22T10:38:41.844Z,3.8284,-75.7584,10.0,4.1,mb,23.0,98,1.753,0.6,us,us7000tj4x,2026-10-15T12:39:36.040Z,"26 km SW of Roncesvalles, Colombia",earthquake,4.95,1.951,0.262,4,reviewed,us,us
+2026-09-22T22:12:26.626Z,3.9539,-75.8291,10.0,4.6,mb,28.0,115,1.745,0.71,us,us6000twzi,2026-09-28T21:56:09.040Z,"25 km WSW of Roncesvalles, Colombia",earthquake,6.56,1.947,0.172,10,reviewed,us,us
+2026-09-23T04:36:36.621Z,3.7317,-75.7776,10.0,4.2,mb,31.0,79,1.825,0.58,us,us6000tx0s,2026-10-04T03:55:10.040Z,"26 km NNW of Rioblanco, Colombia",earthquake,5.99,1.947,0.128,17,reviewed,us,us
+2026-09-23T04:46:40.514Z,3.8154,-75.7193,10.0,4.2,mb,42.0,80,1.729,0.88,us,us6000tx0t,2026-10-04T05:11:32.040Z,"25 km SSW of Roncesvalles, Colombia",earthquake,5.77,1.903,0.098,29,reviewed,us,us
+2026-09-23T07:59:33.985Z,3.793,-75.7094,10.0,4.0,mb,34.0,150,1.734,1.12,us,us6000tx1m,2026-10-29T13:32:12.040Z,"26 km WNW of Chaparral, Colombia",earthquake,6.79,1.969,0.172,9,reviewed,us,us
+2026-09-23T09:04:13.053Z,3.9316,-75.7193,10.0,4.3,mb,64.0,90,1.663,0.45,us,us6000tx28,2026-10-15T12:44:45.040Z,"15 km SW of Roncesvalles, Colombia",earthquake,5.62,1.864,0.094,32,reviewed,us,us
+2026-09-23T20:09:44.004Z,3.8357,-75.5254,62.774,4.6,mb,74.0,75,1.564,0.58,us,us6000tx60,2026-10-27T15:55:34.040Z,"10 km SSW of San Antonio, Colombia",earthquake,16.84,18.291,0.056,95,reviewed,us,us
+2026-09-24T07:39:08.396Z,4.474,-76.7393,73.074,4.1,mb,37.0,100,2.088,0.76,us,us6000tx9s,2026-10-21T06:32:06.040Z,"22 km SSW of Sipí, Colombia",earthquake,5.49,8.506,0.109,23,reviewed,us,us
+2026-09-24T16:46:31.643Z,3.7112,-75.7489,10.0,4.6,mb,43.0,77,1.815,1.25,us,us6000txdb,2026-10-04T19:26:49.040Z,"23 km NNW of Rioblanco, Colombia",earthquake,7.56,1.605,0.071,59,reviewed,us,us
+2026-09-24T17:14:34.608Z,3.896,-75.8681,10.0,4.1,mb,24.0,100,1.808,0.67,us,us6000txdx,2026-10-06T16:23:47.040Z,"25 km NE of La Cumbre, Colombia",earthquake,4.91,1.902,0.135,15,reviewed,us,us
+2026-09-25T00:57:07.701Z,4.4951,-76.907,55.883,4.6,mb,39.0,78,2.173,0.84,us,us6000txhs,2026-10-12T00:08:58.040Z,"34 km WSW of Sipí, Colombia",earthquake,6.34,7.467,0.122,20,reviewed,us,us
+2026-09-25T03:57:06.181Z,3.7756,-75.6859,10.0,4.2,mb,22.0,79,1.726,1.06,us,us6000txif,2026-10-19T17:53:36.040Z,"23 km WNW of Chaparral, Colombia",earthquake,3.34,1.944,0.153,12,reviewed,us,us
+2026-09-25T07:19:39.980Z,3.8068,-75.7577,10.0,4.4,mb,31.0,110,1.765,0.97,us,us6000txjb,2026-10-19T18:07:37.040Z,"28 km SW of Roncesvalles, Colombia",earthquake,6.99,1.929,0.075,52,reviewed,us,us
+2026-09-26T06:38:21.724Z,3.8786,-75.7531,38.262,4.2,mwr,64.0,79,1.72,0.48,us,us6000txrj,2026-11-29T15:22:43.040Z,"22 km SW of Roncesvalles, Colombia",earthquake,7.19,6.64,0.073,18,reviewed,us,us
+2026-09-27T21:57:52.848Z,4.516,-76.7957,71.347,4.6,mb,47.0,89,2.088,0.79,us,us6000ty0u,2026-10-21T00:36:43.040Z,"22 km SW of Sipí, Colombia",earthquake,7.24,7.922,0.092,35,reviewed,us,us
+2026-09-28T08:39:55.324Z,3.7713,-75.7307,10.0,4.3,mb,72.0,112,1.764,0.76,us,us6000ty3z,2026-10-22T12:04:17.040Z,"28 km W of Chaparral, Colombia",earthquake,2.91,1.848,0.067,63,reviewed,us,us
+2026-09-29T21:50:29.954Z,3.8889,-75.6348,10.0,4.4,mb,27.0,80,1.618,0.79,us,us6000tyfk,2026-10-22T05:10:51.040Z,"13 km SSW of Roncesvalles, Colombia",earthquake,6.09,1.94,0.179,9,reviewed,us,us
+2026-09-30T01:38:45.776Z,4.6264,-76.9659,66.722,4.2,mb,17.0,104,2.112,0.41,us,us6000tygt,2026-10-14T00:08:08.040Z,"35 km W of Sipí, Colombia",earthquake,8.19,12.756,0.215,6,reviewed,us,us
+2026-10-04T02:26:38.685Z,4.5221,-76.7853,71.021,4.4,mb,24.0,86,2.077,1.39,us,us6000tzg5,2026-12-09T23:52:05.040Z,"21 km SW of Sipí, Colombia",earthquake,7.16,5.355,0.162,11,reviewed,us,us
+2026-10-04T02:29:43.747Z,4.4903,-76.8238,66.081,4.4,mb,38.0,94,2.125,0.99,us,us6000u229,2026-10-22T23:15:57.040Z,"26 km SW of Sipí, Colombia",earthquake,5.97,8.729,0.112,23,reviewed,us,us
+2026-10-06T19:13:35.917Z,3.9021,-75.6003,10.0,4.1,mb,19.0,135,1.582,0.78,us,us6000u0k5,2026-10-15T16:15:11.040Z,"12 km S of Roncesvalles, Colombia",earthquake,7.48,1.999,0.522,1,reviewed,us,us
+2026-10-07T01:29:45.852Z,3.868,-75.727,10.0,4.4,mb,19.0,104,1.705,1.3,us,us6000u0n5,2026-10-23T01:56:11.040Z,"20 km SW of Roncesvalles, Colombia",earthquake,4.26,1.949,0.204,7,reviewed,us,us
+2026-10-10T05:45:59.592Z,5.2697,-75.624,117.812,4.5,mb,58.0,105,0.92,0.67,us,us6000u1cx,2026-11-01T22:13:55.040Z,"7 km WSW of Filadelfia, Colombia",earthquake,6.73,6.885,0.079,47,reviewed,us,us
+2026-10-17T07:25:13.786Z,3.6101,-76.3256,155.243,4.4,mb,54.0,97,2.345,0.87,us,us6000u2yx,2026-11-07T12:59:13.040Z,"8 km NNW of Palmira, Colombia",earthquake,7.53,7.815,0.065,69,reviewed,us,us
+2026-10-24T02:47:12.121Z,4.3372,-76.1341,166.218,4.7,mb,24.0,106,1.876,1.09,us,us6000u4j7,2026-11-07T23:56:36.040Z,"5 km E of Bolívar, Colombia",earthquake,8.2,8.809,0.138,16,reviewed,us,us
+2026-10-26T04:25:32.352Z,4.3347,-76.842,81.57,4.4,mb,31.0,116,2.26,1.09,us,us6000u4xx,2026-11-17T03:15:01.530Z,"41 km SSW of Sipí, Colombia",earthquake,6.92,9.357,0.126,18,reviewed,us,us
+2026-10-30T07:27:59.276Z,3.6939,-75.7276,10.0,4.3,mb,31.0,143,1.81,0.62,us,us7000tu6y,2026-11-23T22:32:30.040Z,"20 km NNW of Rioblanco, Colombia",earthquake,8.0,1.948,0.102,27,reviewed,us,us
+2026-11-03T09:13:16.085Z,3.8003,-75.5876,17.022,5.4,mww,184.0,39,1.635,0.54,us,us7000tv4i,2026-12-04T08:22:01.340Z,"14 km NW of Chaparral, Colombia",earthquake,8.12,3.169,0.055,32,reviewed,us,us
+2026-11-03T09:27:12.909Z,3.8816,-75.8309,10.0,4.3,mb,26.0,114,1.784,0.64,us,us7000txle,2026-11-24T17:09:40.040Z,"27 km NE of La Cumbre, Colombia",earthquake,6.43,1.915,0.133,16,reviewed,us,us
+2026-11-13T19:43:17.860Z,3.754,-75.5466,10.0,4.5,mb,32.0,83,1.633,1.15,us,us7000ty3x,2026-12-08T20:09:24.040Z,"7 km WNW of Chaparral, Colombia",earthquake,5.6,1.893,0.15,15,reviewed,us,us
+2026-11-13T20:01:41.733Z,3.9194,-75.699,8.126,4.4,mb,32.0,103,1.653,0.82,us,us7000ty44,2026-12-08T20:14:58.040Z,"14 km SW of Roncesvalles, Colombia",earthquake,5.06,4.865,0.117,21,reviewed,us,us
+2026-12-01T15:27:16.225Z,5.3481,-76.3128,111.631,4.6,mb,35.0,58,1.144,0.57,us,us6000ueu0,2026-12-01T18:09:15.868Z,"13 km ESE of Bagadó, Colombia",earthquake,7.07,7.451,0.125,19,reviewed,us,us

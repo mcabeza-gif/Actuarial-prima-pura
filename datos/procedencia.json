@@ -1,0 +1,32 @@
+{
+  "sismos_base.csv": {
+    "fuente": "USGS ANSS ComCat, servicio FDSN de eventos",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "caja": {
+      "minlatitud": 4.0,
+      "maxlatitud": 5.9,
+      "minlongitud": -76.4,
+      "maxlongitud": -74.6
+    },
+    "desde": "1900-01-01",
+    "corte": "2026-12-12",
+    "magnitud_minima": 2.5,
+    "descargado": "2026-12-12T13:55:23+00:00",
+    "md5": "d17a5b050a7b274c1adb8a4dd100a4d5"
+  },
+  "sismos_ampliada.csv": {
+    "fuente": "USGS ANSS ComCat, servicio FDSN de eventos",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "caja": {
+      "minlatitud": 3.0,
+      "maxlatitud": 6.9,
+      "minlongitud": -77.4,
+      "maxlongitud": -73.6
+    },
+    "desde": "1900-01-01",
+    "corte": "2026-12-12",
+    "magnitud_minima": 2.5,
+    "descargado": "2026-12-12T13:55:32+00:00",
+    "md5": "4b4e1464050e62cb841b06eb50871210"
+  }
+}
