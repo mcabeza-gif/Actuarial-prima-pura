@@ -5,7 +5,7 @@ Proyecto final · Taller en Ciencia de Datos y Aprendizaje Automático · Especi
 
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mcabeza-gif/Actuarial-prima-pura/blob/main/proyectos/final/p10_sismos.ipynb)
 · Enunciado: [Enunciado_10_sismos.pdf](https://github.com/cmorregof/taller-cd-ml-2026-2/blob/main/documentos/proyecto_final/Enunciado_10_sismos.pdf)
-· Tablero: *enlace público de Streamlit (pendiente de despliegue)*
+· Tablero: https://actuarial-prima-pura-hfy7bguvafzgesdtpgxptj.streamlit.app/
 
 ## La decisión en tres frases
 
